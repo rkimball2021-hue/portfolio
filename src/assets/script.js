@@ -33,7 +33,7 @@ if (links.length) {
   dlg.innerHTML = '<button class="lb-close" type="button" aria-label="Close">Close ✕</button>' +
     '<button class="lb-prev" type="button" aria-label="Previous image">←</button>' +
     '<button class="lb-next" type="button" aria-label="Next image">→</button>' +
-    '<figure style="margin:0"><img alt=""><p></p></figure>';
+    '<figure><img alt=""><p></p></figure>';
   document.body.append(dlg);
   const img = dlg.querySelector("img"), cap = dlg.querySelector("p");
   let i = 0;

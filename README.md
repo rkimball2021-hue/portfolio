@@ -48,7 +48,7 @@ python -m pip install pillow
 python build.py
 ```
 
-The build writes `site/`: `index.html`, one page per project in `projects/`, `404.html`, `sitemap.xml`, `robots.txt`, the favicon, and resized images (600 px and 1600 px, JPEG + WebP). EXIF data, including phone GPS locations, is removed from every image. Unchanged images are skipped, so rebuilds are fast.
+The build writes `site/`: `index.html`, one page per project in `projects/`, `404.html`, `sitemap.xml`, `robots.txt`, `_headers` (security headers Cloudflare Pages sends with every page; the content policy only allows the site's own files, so new external scripts, fonts or embeds must be added there), the favicon, and resized images (600 px and 1600 px, JPEG + WebP). EXIF data, including phone GPS locations, is removed from every image. Unchanged images are skipped, so rebuilds are fast.
 
 ## 3. Preview locally
 

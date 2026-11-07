@@ -150,6 +150,7 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 6px; }
 /* Lightbox */
 .lightbox { border: 0; padding: 0; max-width: 96vw; max-height: 96vh; background: transparent; overflow: visible; }
 .lightbox::backdrop { background: rgba(10,12,18,0.88); }
+.lightbox figure { margin: 0; }
 .lightbox img { max-width: 92vw; max-height: 82vh; width: auto; margin: 0 auto; border-radius: 6px; background: #fff; }
 .lightbox p { color: #e5e7eb; text-align: center; margin: 10px 0 0; }
 .lightbox button { position: fixed; font: 600 1rem var(--sans); color: #fff; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; padding: 10px 14px; cursor: pointer; }
