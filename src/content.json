@@ -404,7 +404,7 @@
    "home": "featured",
    "card": "My part of a 5-person design: frame stress and Goodman fatigue that set the frame steel, the frame-to-brace bolt, and the team's part CAD.",
    "stat": "Fatigue → 1006 steel",
-   "card_image": false,
+   "card_image": true,
    "summary": {
     "Problem": "Design a folding picnic table whose legs fold out with a hand crank and gearbox (no motor).",
     "Date": "Summer 2026",
