@@ -1,0 +1,65 @@
+[
+  {
+    "opening_mm": 9.0,
+    "wall_mm": 2.2,
+    "overlap_mm3": 192.191064,
+    "clearance_mm": 0.0,
+    "clearance_met": false,
+    "wall_check": "Clear",
+    "meets_both": false
+  },
+  {
+    "opening_mm": 9.5,
+    "wall_mm": 1.95,
+    "overlap_mm3": 96.191064,
+    "clearance_mm": 0.0,
+    "clearance_met": false,
+    "wall_check": "Clear",
+    "meets_both": false
+  },
+  {
+    "opening_mm": 10.0,
+    "wall_mm": 1.7,
+    "overlap_mm3": 0.191064,
+    "clearance_mm": 0.0,
+    "clearance_met": false,
+    "wall_check": "Clear",
+    "meets_both": false
+  },
+  {
+    "opening_mm": 10.5,
+    "wall_mm": 1.45,
+    "overlap_mm3": 0.0,
+    "clearance_mm": 0.211763,
+    "clearance_met": false,
+    "wall_check": "Clear",
+    "meets_both": false
+  },
+  {
+    "opening_mm": 11.0,
+    "wall_mm": 1.2,
+    "overlap_mm3": 0.0,
+    "clearance_mm": 0.458619,
+    "clearance_met": true,
+    "wall_check": "Clear",
+    "meets_both": true
+  },
+  {
+    "opening_mm": 11.5,
+    "wall_mm": 0.95,
+    "overlap_mm3": 0.0,
+    "clearance_mm": 0.704915,
+    "clearance_met": true,
+    "wall_check": "Minor",
+    "meets_both": false
+  },
+  {
+    "opening_mm": 12.0,
+    "wall_mm": 0.7,
+    "overlap_mm3": 0.0,
+    "clearance_mm": 0.95049,
+    "clearance_met": true,
+    "wall_check": "Major",
+    "meets_both": false
+  }
+]

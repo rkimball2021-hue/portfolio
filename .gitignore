@@ -4,6 +4,7 @@ __pycache__/
 
 # Exported zips of the site
 *.zip
+!/assets/cad/ClaudeSW-CNC-study.zip
 
 # Private working notes and source material (not part of the website)
 raw/

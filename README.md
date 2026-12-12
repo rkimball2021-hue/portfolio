@@ -20,9 +20,11 @@ portfolio/
 
 ## 1. Edit content
 
-Edit `src/content.json` and rebuild. The first four entries in `projects` are selected work. The rest appear when visitors open the full index. Each project keeps its original slug so old links work. The same order drives previous and next links.
+Edit `src/content.json` and rebuild. Each project uses `featured` for the selected list and `category` for the filters. An archived experiment appears only in All work and stays out of the sitemap. Each project keeps its original slug so old links work. The same order drives previous and next links.
 
-- `profile` holds the introduction, availability, contact information and photos. `education`, `skills` and `experience` hold the résumé sections. Use a project slug for each skill group's `example`. Each job displays its `highlight` first and keeps the full `bullets` and related project links in a disclosure.
+- `profile` holds the introduction, availability, contact information and photos. `education`, `skills` and `experience` hold the resume sections. Use a project slug for each skill group's `example`. Each job displays its `highlight` first and keeps the full `bullets` and related project links in a disclosure.
+- The studio diagram lives in `src/studio.svg`. Its comparison grid uses the aggregate counts in `src/ballot.json`.
+- The archived CAD study uses `src/cnc.json`, `src/tool-trace.json`, `src/housing.json` and `src/widths.json`. Its download is `assets/cad/ClaudeSW-CNC-study.zip`.
 - The homepage drawing uses the first three images of `animatronic-eye-mech` in assembly, section and gear order. If their framing changes, check the SVG leaders in `drawing()` in `build.py`.
 - Each project uses `title`, `kind` and `card` in the work list. The case study opens with `meta`, `lead`, `result` and `cover`. Add an optional `intro` for a separate note. `story` holds two short explanations with an optional shared `illustration`.
 - Reference images and videos with zero-based positions, e.g. `{"image": 1}` for the second image or `{"video": 0}` for the first video. Covers may instead use `impact` or `readings` for text-only results. Remaining media become a gallery or a single image in Project details.

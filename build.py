@@ -162,7 +162,7 @@ def project_link(p):
 
 def resume_link(css="link"):
     return (f'<a href="/{SITE["resume_pdf"]}" class="{css}" target="_blank" rel="noopener" '
-            f'aria-label="Résumé (PDF, opens in a new tab)">Résumé {icon("out", 15)}</a>')
+            f'aria-label="Resume (PDF, opens in a new tab)">Resume {icon("out", 15)}</a>')
 
 
 def viewer():
@@ -181,9 +181,11 @@ def page(path, title, desc, body, og="assets/img/og.jpg", extra=""):
     url = BASE + "/" + path.removesuffix("index.html").removesuffix(".html")
     home = "" if path == "index.html" else "/"
     nav = "".join(f'<a href="{home}#{anchor}">{title}</a>' for anchor, title in
-                  [("projects", "Work"), ("experience", "Experience"), ("about", "About"), ("contact", "Contact")])
+                  [("projects", "Work"), ("ai-test", "AI test"), ("experience", "Experience"), ("about", "About"), ("contact", "Contact")])
     brand = (SRC / "favicon.svg").read_text("utf-8").replace('<svg ', '<svg class="rk" aria-hidden="true" ')
     metadata = '<meta name="robots" content="noindex">' if path == "404.html" else f'<link rel="canonical" href="{url}">'
+    if any(p["category"] == "archive" and path == f'projects/{p["slug"]}.html' for p in PROJECTS):
+        metadata += '<meta name="robots" content="noindex">'
     html_ = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -215,13 +217,13 @@ def page(path, title, desc, body, og="assets/img/og.jpg", extra=""):
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast bound">
-<a class="brand" href="/" aria-label="{e(PRO['name'])}, home">{brand}<span>Mechanical<br>Engineering</span></a>
+<a class="brand" href="/" aria-label="{e(PRO['name'])}, home">{brand}<span>Mechanical design<br>+ Applied AI</span></a>
 <nav aria-label="Main"><div id="nav-links">{nav}</div>{resume_link('resume')}
 <button type="button" id="menu" aria-controls="nav-links" aria-expanded="false" aria-label="Menu" hidden>
 {icon("menu", 23)}{icon("close", 21)}</button></nav>
 </header>
 <main id="main">{body}</main>
-<footer class="foot bound"><p>{e(PRO['name'])} <span>Mechanical engineering / {e(PRO['location'])}</span></p>
+<footer class="foot bound"><p>{e(PRO['name'])} <span>Mechanical design &amp; applied AI / {e(PRO['location'])}</span></p>
 <div><a href="{home}#about">About</a><a href="{home}#contact">Contact</a>{resume_link()}
 <a class="link" href="#top" aria-label="Back to top">{icon("up")}</a></div></footer>
 {viewer() if 'class="zoom' in body else ''}
@@ -260,7 +262,9 @@ def figure(p, ref, placement):
     im = p["images"][ref["image"]]
     sizes = ("(min-width: 1100px) 435px, (min-width: 741px) 44vw, 92vw"
              if placement == "gallery" else "(min-width: 1500px) 660px, (min-width: 741px) 44vw, 92vw")
-    style = "cad" if im["src"].endswith(".png") else "photo"
+    style = "cad" if im["src"].endswith(".png") and "/ai/" not in im["src"] else "photo"
+    if im['src'].endswith('pixel-studio.png'):
+        style += ' editor-view'
     if placement == "cover":
         with Image.open(ROOT / im["src"]) as original:
             if original.width > original.height * 2:
@@ -269,7 +273,7 @@ def figure(p, ref, placement):
             f'<figcaption>{e(im["caption"])}</figcaption></figure>')
 
 
-def drawing(eye):
+def drawing(eye, *, detail=False):
     """Registration marks and leaders in the same 660 × 470 coordinate space as the CAD views."""
     views = [
         ("Assembly", [(419, 58, 492, 31, 629, "Curved linkage"), (469, 269, 534, 316, 629, "12T gear pair")]),
@@ -287,6 +291,8 @@ def drawing(eye):
         panels.append(f'<div id="view-{i}" class="view"{"" if i == 0 else " hidden"}>{pic}'
                       f'<svg class="leaders" viewBox="0 0 660 470" aria-hidden="true">{leaders}</svg></div>')
         buttons.append(f'<button type="button" aria-pressed="{str(i == 0).lower()}" aria-controls="view-{i}">{label}</button>')
+    label = ('<span class="drawing-name">CAD views</span>' if detail else
+             f'<a class="drawing-name" href="{project_link(eye)}"><b>01</b> {e(eye["title"])} {icon(size=15)}</a>')
     return f"""<figure class="drawing">
 <div class="sheet" aria-live="polite">
 <svg class="draft" viewBox="0 0 660 470" aria-hidden="true">
@@ -294,31 +300,268 @@ def drawing(eye):
 <path d="M24 229H636M330 0V464" stroke-dasharray="13 4 2 4"/>
 <path d="M8 16h12m-6 -6v12 M640 16h12m-6 -6v12 M8 450h12m-6 -6v12 M640 450h12m-6 -6v12"/>
 </svg>{''.join(panels)}</div>
-<figcaption><a class="drawing-name" href="{project_link(eye)}"><b>01</b> {e(eye["title"])} {icon(size=15)}</a>
+<figcaption>{label}
 <div class="options" role="group" aria-label="Eye drawing view" hidden>{''.join(buttons)}</div></figcaption>
 </figure>"""
+
+
+def model_data():
+    return e(json.dumps(json.loads((SRC/'cnc.json').read_text('utf8')),separators=(',',':')))
+
+
+
+def replay():
+    calls=json.loads((SRC/'tool-trace.json').read_text('utf8'))
+    return f"""<div class="replay" data-replay="{e(json.dumps(calls,ensure_ascii=False,separators=(',',':')))}" hidden>
+<div class="track" role="group" aria-label="Replay reconstructed from the recorded SOLIDWORKS run">
+<button type="button" class="run-play" aria-label="Play tool calls">{icon("play",21)}<svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17"><path fill="currentColor" d="M4 2h4v16H4ZM12 2h4v16h-4Z"/></svg></button>
+<button type="button" class="run-prev" aria-label="Previous tool call">{icon("left",17)}</button>
+<span class="readout">01 / 14</span>
+<input type="range" aria-label="Recorded tool call" min="1" max="{len(calls)}" value="1">
+<button type="button" class="run-next" aria-label="Next tool call">{icon("right",17)}</button>
+<button type="button" class="run-end" aria-label="Close replay">{icon("close",18)}</button>
+</div>
+<div class="run-data"><span class="run-name"></span><time></time></div>
+</div>"""
+
+
+def cnc_replay():
+    label = f'<button class="drawing-name" type="button" data-show-run title="Replay 14 tool calls reconstructed from the recorded SOLIDWORKS log">{icon("play",17)} Replay run</button>'
+    return f"""<figure class="plate cnc" data-cnc="{model_data()}">
+<div class="machining">
+<svg class="plot-grid" viewBox="0 0 660 470" aria-hidden="true">
+<path d="M8 16h12m-6 -6v12 M640 16h12m-6 -6v12 M8 453h12m-6 -6v12 M640 453h12m-6 -6v12"/>
+<path d="M23 232H637 M330 18V447" stroke-dasharray="12 4 2 4"/>
+<circle cx="330" cy="232" r="208" stroke-dasharray="6 6"/></svg>
+<canvas width="1650" height="1175" tabindex="0" role="img" aria-label="Rotate the 120 × 80 × 30 mm CNC test part with arrow keys or drag">A CNC test block with two pockets and four drilled holes.</canvas>
+<svg viewBox="0 0 660 470" class="cnc-notes" aria-hidden="true">
+<g class="big"><path/><circle r="5"/><text></text></g>
+<g class="wall"><path/><circle r="5"/><text text-anchor="end"></text></g>
+<g class="drilling"><path/><circle r="7"/><text></text></g>
+</svg>
+<button data-reset type="button" aria-label="Reset orientation" title="Reset orientation"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10a9 9 0 1 1 1.6 7M3 4v6h6"/></svg><span>Reset view</span></button>
+<span class="drag small">Drag to rotate</span><span class="trace-tag" hidden>Log reconstruction</span></div>
+<figcaption>{label}{replay()}
+<div class="modes" role="group" aria-label="Model revision">
+<button type="button" data-rev="0" aria-pressed="false">Original</button>
+<button type="button" data-rev="1" aria-pressed="true">AI edit</button>
+<button type="button" data-rev="2" aria-pressed="false">Fit study</button></div></figcaption>
+<p class="cnc-state" aria-live="polite">AI edit — Eight corners rounded. The wall grew from 0.7 to 3.7 mm.</p>
+</figure>"""
+
+
+def inspection():
+    ref = f'<a class="link" href="/assets/cad/ClaudeSW-CNC-study.zip" download="ClaudeSW-CNC-study.zip">STEP files &amp; tests {icon("down",16)}</a>'
+    return f"""<section class="lab" id="fit">
+<header class="heading"><h2>Will it still fit?</h2>{ref}</header>
+<div class="test-grid" data-fit="{model_data()}" data-widths="{e((SRC/'widths.json').read_text('utf8').strip())}">
+<div class="lab-copy"><p class="small">Follow-up test / CAD interference</p>
+<h3>The thicker wall cost 3 mm of space.</h3>
+<p>After the run, I used Codex to test a new requirement. A 24 × 10 × 8 mm insert had to fit the pocket with at least 0.25 mm of clearance.</p>
+<p>Shifting the pocket 3 mm inward works if the insert moves too. Lock the insert to see the collision, or try seven pocket widths at the original center.</p>
+<div class="choice"><span class="small">Design</span><div class="modes" role="group" aria-label="Select design for the fit test">
+<button type="button" data-edit="0" aria-pressed="false">Original</button>
+<button type="button" data-edit="1" aria-pressed="true">AI edit</button>
+<button type="button" data-edit="2" aria-pressed="false">Shifted</button>
+<button type="button" data-edit="3" aria-pressed="false">Try widths</button></div></div>
+<div class="choice location-control"><span class="small">Insert</span><div class="modes" role="group" aria-label="Insert location">
+<button type="button" data-at="center" aria-pressed="true">Follow pocket</button>
+<button type="button" data-at="fixed" aria-pressed="false">Lock position</button></div></div>
+<div class="choice width-control" hidden><span class="small">Width</span><div class="width-tools">
+<button data-narrow type="button" aria-label="Narrow by 0.5 mm">−</button>
+<input type="range" min="0" max="6" value="4" step="1" aria-label="Pocket width at the original insert position">
+<button data-widen type="button" aria-label="Widen by 0.5 mm">+</button>
+<output class="width-number">11.0 mm</output></div></div>
+</div>
+<figure class="section-view">
+<svg viewBox="0 0 540 269" class="plan" role="img" aria-label="Top view of the small pocket and rectangular insert">
+<defs>
+<pattern id="stock-lines" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0 V8" stroke="#71756e" stroke-width="1.1"/></pattern>
+<mask id="interference" maskUnits="userSpaceOnUse" x="0" y="0" width="540" height="269"><rect width="540" height="269" fill="white"/><rect class="pocket-shape" x="105" width="330" fill="black"/></mask></defs>
+<path d="M38 235V43H502V235" fill="url(#stock-lines)" stroke="#424841" stroke-width="1.3"/>
+<path d="M38 43H502" stroke="#191c19" stroke-width="2.3"/>
+<text x="270" y="27" text-anchor="middle">OUTSIDE EDGE</text>
+<rect class="pocket-shape" x="105" width="330" fill="#f7f6f0" stroke="#191c19" stroke-width="2"/>
+<rect class="gauge" x="138" width="264" height="110" fill="#c7d1d7" stroke="#343d40" stroke-width="1.5"/>
+<rect class="gauge" x="138" width="264" height="110" fill="#f54b18" mask="url(#interference)"/>
+<path d="M270 32V236" stroke="#3c4949" stroke-dasharray="11 4 2 4" />
+<path class="center" stroke="#3c4949" stroke-dasharray="11 4 2 4"/>
+<path class="size-line" fill="none" stroke="#181d1a"/>
+<text class="size" x="80" text-anchor="middle" stroke="#f7f6f0" stroke-width="5" paint-order="stroke">9 MM</text>
+<rect x="71" y="251" width="12" height="12" fill="#c7d1d7" stroke="#434a4a"/>
+<text x="94" y="262">24 × 10 INSERT</text>
+<rect x="296" y="251" width="12" height="12" fill="#f54b18"/>
+<text x="319" y="262">INTERFERENCE</text></svg>
+<figcaption aria-live="polite"><div><span>Wall thickness</span><b class="fit-wall">3.7 mm</b></div>
+<div><span>Fit check</span><b class="fit-outcome reject">192.19 mm³ overlap</b></div>
+<p class="test-message">The 9 mm opening is narrower than the 10 mm gauge.</p></figcaption>
+</figure></div></section>"""
+
+
+
+def molding():
+    # Each highlighted face list is the output from one rule on the enclosure.
+    data=e((SRC/'housing.json').read_text('utf8').strip())
+    reviews=[
+        ('Ribs', 'Rib thickness', 'Two ribs and a false match',
+         'ClaudeSW flagged three ribs. The two long ribs measure 1.6 mm across, or 80% of the wall thickness. The third feature is a snap arm.',
+         'The arm has to flex and hold the cover shut. I’d check retention force before changing its thickness.'),
+        ('Vents', 'Wall thickness', 'Five bars under a millimeter',
+         'Six slots leave five strips of plastic just 0.8 mm wide. The checker flagged all five strips against its 1.2 mm minimum for ABS.',
+         'Spacing the slots farther apart would thicken the strips. I’d check the available space and airflow before moving them.'),
+        ('Pilot holes', 'Blind hole depth', 'Four bores, eight diameters deep',
+         'All four corner posts have a 2.5 mm pilot hole that runs 20 mm deep. Each hole needs a long, narrow pin in the mold.',
+         'The screw determines how much of that depth is useful. I’d verify engagement before shortening the holes.'),
+        ('Undercuts', 'Mold release', 'The port and the latch',
+         'For a mold opening along the Y axis, ClaudeSW flagged six faces. Four form the side port. Two belong to the snap hook.',
+         'Opening the port to the rim could simplify the mold. The latch is a separate decision because its lip keeps the cover in place.')
+    ]
+    buttons=''.join(f'<button type="button" data-group="{i}" aria-pressed="{str(i==0).lower()}" aria-controls="review-{i}">{e(name)}</button>' for i,(name,*_) in enumerate(reviews))
+    items=''.join(f'<div id="review-{i}"{"" if i==0 else " hidden"}><p class="small">0{i+1} / {e(tag)}</p><h3>{e(title)}</h3><p>{e(first)}</p><p>{e(second)}</p></div>' for i,(_,tag,title,first,second) in enumerate(reviews))
+    return f"""<section class="housing" id="molding" data-housing="{data}" aria-labelledby="housing-title">
+<header><p class="small">Injection molding / ABS enclosure</p><h2 id="housing-title">When is a rib a latch?</h2>
+<p>I tested ClaudeSW’s molding rules on five STEP parts. This electronics enclosure shows why the feature’s job matters as much as its shape.</p></header>
+<div class="mold-view">
+<figure><div class="machining">
+<svg class="plot-grid" viewBox="0 0 660 470" aria-hidden="true"><path d="M8 16h12m-6 -6v12 M640 16h12m-6 -6v12 M8 453h12m-6 -6v12 M640 453h12m-6 -6v12"/>
+<path d="M23 232H637 M330 18V447" stroke-dasharray="12 4 2 4"/><circle cx="330" cy="232" r="208" stroke-dasharray="6 6"/></svg>
+<canvas width="1320" height="940" tabindex="0" role="img" aria-label="Electronics enclosure. Drag or use arrow keys to rotate.">Electronics enclosure with the faces flagged by the manufacturing rules.</canvas>
+<svg viewBox="0 0 660 470" class="cnc-notes" aria-hidden="true"></svg>
+<button data-home-view disabled type="button" aria-label="Reset housing view">Reset view</button><span class="drag small">Drag to rotate</span></div>
+<figcaption><span>110 × 70 × 32 mm</span><span>Flagged faces</span></figcaption></figure>
+<div class="mold-picker"><div class="modes" role="group" aria-label="Inspect a molding finding">{buttons}</div>
+<div class="mold-result" aria-live="polite" aria-atomic="true">{items}</div></div></div>
+<div class="repeat"><b>Repeat check</b><p>Two mesh resolutions returned the same eight groups of findings on this enclosure. One thickness estimate shifted from 6.6 to 7.3 mm. Both runs also flagged a possible undercut on a control part designed without one.</p></div>
+</section>"""
+
+
+def rubric():
+    rows = [('Correctness',3),('Coverage',3),('Reasoning',2),('Structure',1),('Honesty',1)]
+    return ('<figure class="rubric"><p class="small">Scoring rubric / 10 points</p>' +
+        ''.join(f'<div><span>{k}</span><span class="points" aria-hidden="true">'+'<i></i>'*n+f'</span><b>{n}</b></div>' for k,n in rows)+
+        '<figcaption>Maximum points per category</figcaption></figure>')
+
+
+def holdout():
+    # A schematic miniature to show why each test project must be isolated.
+    return """<figure class="holdout">
+<p class="small">Leave one project out</p><div class="schematic">
+<div><span>Reference projects</span><div class="slips"><b>A</b><b>B</b><b>C</b></div></div>
+<svg width="47" height="46" viewBox="0 0 47 46" aria-hidden="true"><path d="M2 23H42L34 15M42 23L34 31" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+<div><span>Test project</span><div class="slips"><b>D</b></div></div>
+</div><p class="held-note">Estimate D before revealing its quote.</p>
+<div class="modes folds" role="group" aria-label="Example project to exclude">
+<button type="button" data-held="A" aria-pressed="false">A</button><button type="button" data-held="B" aria-pressed="false">B</button>
+<button type="button" data-held="C" aria-pressed="false">C</button><button type="button" data-held="D" aria-pressed="true">D</button></div>
+<figcaption>Choose a project to hold out. The letters stand in for real projects. Supplier quotes stay private.</figcaption></figure>"""
+
+
+def studio_map():
+    illustration=(SRC/'studio.svg').read_text('utf8')
+    states=[
+        ('Art request','Claude sends a sprite brief and the game’s style guide to Codex. A preview comes back to Discord. Gemini is another option for artwork.'),
+        ('Review','Either partner can ask for changes. If a second preview arrives, approving the first one has no effect.'),
+        ('Local GPU','We can check progress from a phone, stop after a checkpoint and resume the same job. Only one job can claim the GPU at a time.')
+    ]
+    tabs=''.join(f'<button type="button" aria-pressed="{str(i==0).lower()}" data-flow="{i}">{label}</button>' for i,(label,_) in enumerate(states))
+    description=''.join(f'<p{"" if i==0 else " hidden"}>{e(note)}</p>' for i,(_,note) in enumerate(states))
+    return f"""<figure class="station" data-view="0">
+    {illustration}
+    <figcaption><div class="flow-control"><span class="small">Example</span>
+    <div class="modes" role="group" aria-label="Explore the Discord workflow">{tabs}</div></div>
+    <div class="flow-note" aria-live="polite">{description}</div></figcaption></figure>"""
+
+
+def studio_evidence():
+    # Display only aggregate outcomes from the matched control, with no game inputs or private identifiers.
+    counts=json.loads((SRC/'ballot.json').read_text('utf8'))
+    cells=''.join(f'<i class="{code}"></i>'*count for code,count in counts.items())
+    key=''.join(f'<div><i class="{code}"></i><span>{label}</span><b>{counts[code]}</b></div>' for code,label in
+        [('adapted','LoRA preferred'),('base','Base preferred'),('either','Both fine'),('neither','Neither')])
+    return f"""<section class="vote-report" id="comparison">
+    <header><p class="small">Local model evaluation / 32 × 32 sprites</p>
+    <h2>Did the style training help?</h2></header>
+    <div class="vote-columns">
+    <div class="vote-copy">
+    <p>We trained a LoRA, a small set of weights that adapts an image model to our art style. For 100 briefs, we generated one sprite with the LoRA and one without. We kept the prompt, model and random seed the same for each pair.</p>
+    <p>One reviewer in our studio compared each pair without knowing which image used the LoRA. The LoRA version won 67 times and the base model won 15. The reviewer had no preference on 18 pairs.</p>
+    <p>Style was only part of the decision. Just 18 of the 100 adapted sprites passed every automated pixel check, compared with 13 without the LoRA. We kept human review in the workflow.</p>
+    </div>
+    <figure class="voting">
+    <div class="ballot-grid" aria-hidden="true">{cells}</div>
+    <div class="vote-key"><p class="small">100 blind comparisons</p>{key}</div>
+    <figcaption>Each square represents one pair of sprites. The colors show one reviewer’s preference.</figcaption>
+    </figure></div></section>
+    <aside class="feature-link"><a href="/projects/studio-tools" class="link">See the games and Pixel Studio {icon()}</a></aside>"""
+
+
+def report(p):
+    slug = p['slug']
+    if slug == 'studio-discord':
+        return studio_evidence()
+    if slug == 'claudesw':
+        fields=[('Major findings','4','1'),('Wall thickness','0.7 mm','3.7 mm'),('Sharp inside corners','8','0'),('Minor findings','5','5'),('Rebuild errors','0','0')]
+        rows="".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{d}</td></tr>' for a,b,d in fields)
+        return f"""<section class="report run"><div><p class="small">Recorded SOLIDWORKS run</p>
+<h2>14 tool calls in 40 seconds</h2>
+<p>Claude inspected the feature tree, ran the manufacturing checks, changed one sketch dimension and applied two sets of fillets. It checked the part again before reporting the result. The replay reconstructs the log one call at a time.</p>
+<p>Nine of ten evaluation checks passed. The one miss was a 300-word response against a 250-word limit. The 120 × 80 × 30 mm envelope and the four hole centers and diameters held.</p></div>
+<table><caption class="small">CNC review / saved results</caption><thead><tr><th scope="col">Measurement</th><th scope="col">Original</th><th scope="col">AI edit</th></tr></thead><tbody>{rows}</tbody></table></section>
+{inspection()}
+<section class="report checks"><div><p class="small">Independent CAD checks</p><h2>Can the cutter reach?</h2>
+<p>I reconstructed the two parts from the SOLIDWORKS log and tested the pockets with ideal Ø8 and Ø6 mm cutters approaching from above. The original square corners left 242 mm³ beyond reach. Rounding them brought that volume to zero.</p></div>
+<div><p class="small">Scope of the test</p><h2>Why 11 mm won</h2>
+<p>Of seven widths, only 11 mm met the clearance target without a wall warning. At 10.5 mm, the flat sides left 0.25 mm each, but the corners left just 0.21 mm. At 11.5 mm, the wall was too thin for its height. The 11 mm design kept the insert in place with a 0.46 mm minimum gap.</p></div></section>
+{molding()}"""
+
+    if slug == 'interview-practice':
+        return """<section class="report practice"><div><h2>A practice round</h2>
+<p>Two brackets have the same outside dimensions. One has a deeper pocket. What would you check before choosing the lighter one?</p><p class="small">Illustrative example / fixed feedback</p></div>
+<div class="answers"><details><summary>“I’d choose the lighter one.” <span>+</span></summary><p>Mass alone leaves out how the bracket carries load. Start with the supports, the load direction and the allowable deflection.</p></details>
+<details><summary>“I’d compare both under the same load.” <span>+</span></summary><p>Good starting point. Explain which dimensions affect bending stiffness and how you would check the stress near the pocket corners.</p></details></div></section>"""
+    if slug == 'studio-tools':
+        return f'<aside class="feature-link"><a href="{p["external"]}" target="_blank" rel="noopener" class="solid">Visit MR Studio {icon("out")}</a></aside>'
+    if slug == 'ai-cost-estimator':
+        return f'<aside class="feature-link"><a href="/projects/cost-estimation-tool" class="link">See my earlier board game estimator {icon()}</a></aside>'
+    return ''
+
+
+def estimator_test():
+    case = BY_SLUG["ai-cost-estimator"]
+    return f"""<section class="bound lab estimator" id="ai-test">
+<header class="heading"><h2>Testing an AI estimate</h2>
+<a class="link" href="{project_link(case)}">Read the case study {icon()}</a></header>
+<div class="test-grid"><div class="lab-copy">
+<p class="small">Hasbro / Cost engineering</p>
+<h3>Could the estimator see the answer?</h3>
+<p>I found two ways the estimator could see the answer. The reference library still included test quotes, and a lookup could fill in missing costs from the very project we were pricing.</p>
+<p>To test the estimator, I kept every quote from the test project out of the reference set. Across 29 estimates in one collectible segment, mean error ranged from 6.8% to 7.6%.</p>
+</div>{holdout()}</div></section>"""
 
 
 def work():
     rows = []
     for i, p in enumerate(PROJECTS, 1):
-        rows.append(f"""<a class="row" href="{project_link(p)}">
+        group = p["category"]
+        include = ("featured " if p["featured"] else "") + group
+        rows.append(f"""<a class="row" href="{project_link(p)}" data-group="{include}">
 <span class="number small">{i:02d}</span><strong>{e(p["title"])}</strong><span class="sub">{e(p["card"])}</span>
 <span class="kind small">{e(p["kind"])}</span>{icon(size=21)}</a>""")
-    projects = f"""<section id="projects" class="bound">
-<header class="heading"><h2>Selected work</h2>
-<button class="link" id="show-all" type="button" aria-controls="more-projects" aria-expanded="false" hidden>
-<span>All {len(rows)} projects</span>{icon()}</button></header>
-{''.join(rows[:4])}
-<details id="more-projects">
-<summary><span>{len(rows)-4} more projects</span><span>Show selected work</span>{icon('plus')}</summary>
-{''.join(rows[4:])}</details></section>"""
+    filters = [("featured","Selected"),("ai","Applied AI"),("mechanical","Mechanical"),("all","All work")]
+    buttons = "".join(f'<button type="button" data-filter="{value}" aria-pressed="{str(i==0).lower()}">{text}</button>' for i,(value,text) in enumerate(filters))
+    projects=f"""<section id="projects" class="bound">
+<header class="heading portfolio-head"><h2>Projects</h2>
+<div class="modes filters" aria-label="Filter projects" role="group" hidden>{buttons}</div></header>
+<span class="sr-only" role="status" id="filter-status"></span>
+<div class="project-list">{''.join(rows)}</div>
+<button class="link list-end" type="button" hidden>View all {len(rows)} projects {icon('down',16)}</button>
+</section>"""
     builds = ""
     for g in C["cad_gallery"]["items"]:
         im = dict(g["image"], caption=g["title"] + " / " + g["size"] + ". " + g["notes"])
         builds += f"""<article class="cad">{zoom(im, '(min-width: 741px) 30vw, 89vw')}
 <h3>{e(g["title"])}</h3><p class="measure">{e(g["size"])}</p><p>{e(g["purpose"])}</p></article>"""
-    return projects + f"""<section class="bench bound"><h2>{e(C["cad_gallery"]["heading"])}</h2>
+    return projects + estimator_test() + f"""<section class="bench bound"><h2>{e(C["cad_gallery"]["heading"])}</h2>
 <div class="builds">{builds}</div></section>"""
 
 
@@ -328,6 +571,8 @@ def experience():
         group = f'<span>{e(j["group"])}</span>' if j.get("group") else ""
         studies = "".join(f'<a class="link" href="{project_link(BY_SLUG[s])}">{e(BY_SLUG[s]["title"])}{icon(size=16)}</a>'
                           for s in j.get("projects", []))
+        if j.get("external"):
+            studies += f'<a class="link" href="{e(j["external"])}" target="_blank" rel="noopener">MR Studio {icon("out",16)}</a>'
         jobs += f"""<li class="job">
 <div class="when"><p class="small">{e(j["date"])}</p><p>{e(j["location"])}</p></div>
 <div><h3>{e(j["org"])}</h3><p>{e(j["title"])}{group}</p></div>
@@ -388,7 +633,7 @@ def home():
 <p class="small">{e(PRO['location'])} &nbsp; / &nbsp; {e(PRO['available'])}</p>
 <h1>{e(first)}<br>{e(last)}<span>.</span></h1>
 <p class="dek">{e(PRO['pitch'])}</p>
-<div class="actions"><a class="solid" href="#projects">Explore work {icon('down')}</a>
+<div class="actions"><a class="solid" href="#projects">View projects {icon('down')}</a>
 <a class="lineplay" href="/{demo['src']}" id="play">{icon('play')}Play eye demo</a></div></div>
 {drawing(eye)}</section>
 {work()}{experience()}{education()}{profile()}
@@ -403,6 +648,10 @@ def home():
 
 def cover(p):
     ref = p["cover"]
+    if "custom" in ref:
+        if ref["custom"] == "cnc":
+            return cnc_replay()
+        return {"holdout": holdout, "rubric": rubric, "studio": studio_map}[ref["custom"]]()
     if "impact" in ref:
         d = ref["impact"]
         return f"""<div class="impact"><p class="small">{e(d['label'])}</p>
@@ -430,12 +679,14 @@ def project_details(p, extra_figure=""):
 def project(i, p):
     art = p.get("illustration")
     story = figure(p, art, "story") if art else ""
+    if p['slug']=='animatronic-eye-mech':
+        story = drawing(p, detail=True)
     for block in p["story"]:
         story += f'<div><h2>{e(block["heading"])}</h2><p>{e(block["text"])}</p></div>'
     media = []
     for kind in ("image", "video"):
         for n in range(len(p[kind + "s"])):
-            if {kind: n} not in (p["cover"], art):
+            if {kind: n} not in (p["cover"], art) or (p["slug"] == "animatronic-eye-mech" and kind == "image"):
                 media.append(figure(p, {kind: n}, "gallery"))
     single = media.pop() if len(media) == 1 else ""
     gallery = (f'<section class="gallery"><h2>Project gallery</h2><div>{"".join(media)}</div></section>' if media else "")
@@ -443,22 +694,29 @@ def project(i, p):
     for rel, j, arrow in [("Previous", i - 1, "left"), ("Next", i + 1, "right")]:
         if 0 <= j < len(PROJECTS):
             q = PROJECTS[j]
+            if q["category"] == "archive":
+                continue
             nav += (f'<a class="{rel.lower()}" href="{project_link(q)}"><span class="small">'
                     f'{icon(arrow)}{rel} project</span>{e(q["title"])}</a>')
-    home = "/#projects" if i < 4 else "/#more-projects"
+    home = "/#projects" if p["featured"] else "/#all-work"
     note = f'<p class="note">{e(p["intro"])}</p>' if p.get("intro") else ""
-    title_class = ' class="long-title"' if max(map(len, p["title"].split())) > 13 else ""
+    title_class = ' class="long-title"' if max(map(len, p["title"].split())) > 13 or p.get("category") == "ai" else ""
+    jumps=(f'<div class="jump"><a class="link" href="#fit">Try the fit test {icon("down",15)}</a><a class="link" href="#molding">Inspect an enclosure {icon("down",15)}</a></div>' if p['slug']=='claudesw' else '')
+    if p["slug"] == "studio-discord":
+        jumps = f'<div class="jump"><a class="link" href="#comparison">See the LoRA results {icon("down",15)}</a></div>'
     body = f"""<article class="case bound">
-<a class="link return" href="{home}">{icon('left')} {"Selected work" if i < 4 else "All projects"}</a>
+<a class="link return" href="{home}">{icon('left')} Projects</a>
 <div class="intro"><div><p class="small">{e(p['meta'])}</p><h1{title_class}>{e(p["title"])}</h1>
-<p class="dek">{e(p["lead"])}</p><p class="result">{e(p["result"])}</p></div>
+<p class="dek">{e(p["lead"])}</p><p class="result">{e(p["result"])}</p>{jumps}</div>
 {cover(p)}</div>{note}
 <div class="story">{story}</div>
-{project_details(p, single)}{gallery}
+{report(p)}{project_details(p, single)}{gallery}
 <nav class="pager" aria-label="More projects">{nav}</nav></article>"""
     og = f"assets/img/og/{p['slug']}.jpg"
     visual = "image" in p["cover"] or "video" in p["cover"]
     src = p["images"][p.get("share_image", p["cover"].get("image", 0))]["src"] if visual else None
+    if p['slug']=='claudesw':
+        src='assets/img/ai/cnc-original.jpg'
     share_card(p["title"], OUT / og, src, p["meta"])
     page(f"projects/{p['slug']}.html", f"{p['title']} | {SITE['title']}",
          f"{p['lead']} {p['result']}", body, og=og)
@@ -471,7 +729,7 @@ def extras():
 <div class="actions"><a class="solid" href="/#projects">Explore work {icon()}</a>
 <a class="link" href="/">Home {icon()}</a></div></section>"""
     page("404.html", f"Page not found | {SITE['title']}", SITE["description"], body)
-    urls = ["/"] + [project_link(p) for p in PROJECTS]
+    urls = ["/"] + [project_link(p) for p in PROJECTS if p["category"] != "archive"]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{BASE}{u}</loc></url>\n" for u in urls) + "</urlset>\n", "utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", "utf-8")
@@ -490,11 +748,14 @@ def extras():
 
 
 def main():
-    for d in ("assets/video", "projects"):
+    for d in ("assets/video", "projects", "assets/img/ai"):
         (OUT / d).mkdir(parents=True, exist_ok=True)
     shutil.copytree(SRC / "assets", OUT / "assets", dirs_exist_ok=True)
     shutil.copy2(SRC / "favicon.svg", OUT / "favicon.svg")
     shutil.copy2(ROOT / SITE["resume_pdf"], OUT / SITE["resume_pdf"])
+    study = Path("assets/cad/ClaudeSW-CNC-study.zip")
+    (OUT / study.parent).mkdir(parents=True, exist_ok=True)
+    shutil.copy2(ROOT / study, OUT / study)
     home()
     for i, p in enumerate(PROJECTS):
         project(i, p)

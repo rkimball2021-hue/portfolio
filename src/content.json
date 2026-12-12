@@ -1,1422 +1,1789 @@
 {
- "site": {
-  "base_url": "https://robertlkimball.com",
-  "title": "Robert Kimball – Mechanical Engineer",
-  "description": "Robert Kimball, mechanical engineering student at Northeastern (B.S. May 2027). Hasbro project engineer co-op. Mechanisms, 3D-printed prototypes, DFMA and root cause analysis.",
-  "og_image": "assets/img/cad/eye/eye_assembly_iso.png",
-  "resume_pdf": "assets/Robert_Kimball_Resume.pdf"
- },
- "profile": {
-  "name": "Robert Kimball",
-  "headline": "Mechanical Engineer",
-  "pitch": "I design mechanisms and build prototypes. At Hasbro, I found two reasons game trays cracked in drop tests.",
-  "email": "kimball.r@northeastern.edu",
-  "phone": "781.540.4491",
-  "linkedin": "https://www.linkedin.com/in/robert-kimball-252b822a9/",
-  "location": "Boston, MA",
-  "headshot": {
-   "src": "assets/img/_pages/home/02_IMG_3410.jpeg",
-   "alt": "Portrait of Robert Kimball"
+  "site": {
+    "base_url": "https://robertlkimball.com",
+    "title": "Robert Kimball – Mechanical Engineering & Applied AI",
+    "description": "Robert Kimball, mechanical engineering student at Northeastern. Animatronics, AI cost estimation at Hasbro and remote AI workflows at MR Studio.",
+    "og_image": "assets/img/cad/eye/eye_assembly_iso.png",
+    "resume_pdf": "assets/Robert_Kimball_Resume.pdf"
   },
-  "about": [
-   "I needed a guitar capo. I had a 3D printer, so I tried making one. Four prints later I had a working hinge, a rough fit and a much better feel for how much a plastic bar can bend.",
-   "I study mechanical engineering at Northeastern University in Boston. Across two co-ops at Hasbro, I’ve worked on everything from the way a toy fits together to the way a game survives shipping."
-  ],
-  "hobbies_text": "Away from the workbench, I play guitar and golf, get outside and cook.",
-  "hobbies": [
-   {
-    "src": "assets/img/_pages/home/05_76271414334__849CA481-551D-4049-BFA6-51C325A1E75C.jpeg",
-    "alt": "Robert on a golf course",
-    "caption": "Golf"
-   },
-   {
-    "src": "assets/img/_pages/home/03_Resized_20241226_190119_481898692970332.jpeg",
-    "alt": "Robert in a chef's hat with a plated steak dinner",
-    "caption": "Cooking"
-   }
-  ],
-  "citizenship": "",
-  "available": "Available May 2027",
-  "contact": "I’m looking for a full-time mechanical or product design engineering role starting in May 2027. I’m based in Boston and open to relocation."
- },
- "education": {
-  "school": "Northeastern University",
-  "location": "Boston, MA",
-  "degree": "B.S. in Mechanical Engineering",
-  "date": "May 2027",
-  "courses": [
-   "Mechanical Engineering Design",
-   "Mechanical Engineering Computation & Design (FEA)",
-   "Thermal Systems Analysis & Design",
-   "System Analysis & Control",
-   "Measurement & Analysis",
-   "Fluid Mechanics",
-   "Thermodynamics",
-   "Dynamics",
-   "Mechanics of Materials",
-   "Probability & Statistics",
-   "Engineering Project Management (graduate level)"
-  ],
-  "honors": [
-   "GPA 3.88/4.0",
-   "Dean's List",
-   "Tau Beta Pi",
-   "Pi Tau Sigma"
-  ]
- },
- "skills": [
-  {
-   "label": "CAD & Analysis",
-   "items": [
-    "SolidWorks (CSWA)",
-    "SolidWorks Simulation",
-    "Abaqus (coursework)",
-    "MATLAB (coursework)",
-    "Hand calcs: stress, fatigue, bolted joints",
-    "Bentley OpenBuildings (2D/3D)",
-    "Siemens NX (Coursera)"
-   ],
-   "example": "benchpress"
-  },
-  {
-   "label": "Manufacturing & Quality",
-   "items": [
-    "DFM/DFMA",
-    "Injection-molding defect and tooling review",
-    "Root-cause analysis",
-    "Supplier quote review",
-    "Should-cost estimating"
-   ],
-   "example": "vac-tray-study"
-  },
-  {
-   "label": "Test & Measurement",
-   "items": [
-    "Sensor calibration",
-    "Arduino DAQ",
-    "Thermocouples, RTDs, strain gauges, pressure transducers",
-    "Uncertainty analysis",
-    "ANOVA"
-   ],
-   "example": "coursework"
-  },
-  {
-   "label": "Build & Automation",
-   "items": [
-    "3D printing (Bambu Lab A1)",
-    "Arduino C++",
-    "Power tools and framing",
-    "Excel, VBA",
-    "Power Apps/Automate/Query",
-    "SharePoint",
-    "Claude Code (agents, skills, plugins)"
-   ],
-   "example": "animatronic-eye-mech"
-  }
- ],
- "experience": [
-  {
-   "org": "Hasbro",
-   "title": "Project Engineer Co-op",
-   "group": "Fashion, Preschool, Disney",
-   "location": "Pawtucket, RI",
-   "date": "Jun 2026 – Dec 2026",
-   "bullets": [
-    "Owned engineering for 10 My Little Pony items (avg. ~100k units each): wrote the Universal Feasibility Specs (target cost, tooling estimate, ex-factory dates) that launch each item with overseas teams, and presented at all 4 stage gates",
-    "Reviewed ~50 injection-molded figure samples a month for function, molding defects (short shots, flash, sink) and screen accuracy vs. licensor specs; tracked issues with the overseas team to sign-off",
-    "Proposed an error-proofing DFMA change for a new collectible, adopted into the design: a thick ABS base frame for the common tier and stacked PVC layers for higher tiers, so every tier aligns the same way and assembles only one way",
-    "Caught under-quoted part weights by comparing a repack item's vendor quote part by part with its parent item, leading to a vendor root-cause review and a new rule to weigh trial shots before re-quotes",
-    "Automated loading of project schedules into the company milestone system with a tool built in Claude Code: 2,298 dates across 71 projects in 3 weeks, each run with a dry run, re-check and undo record",
-    "Built a should-cost estimator (with Claude) from 109 vendor quotes that predicts collectible-figure cost with about 7% mean error on 29 held-out items; shared it with the costing team as a web app",
-    "Reviewed Tool Check CAD and factory tooling feedback (sharp tools, undercuts); helped choose fixes to accept",
-    "Led weekly cross-functional development meetings with design, engineering, PM, QA, packaging and marketing",
-    "Reviewed supplier quotes against target cost, pushed back on rates over target and joined Design to Value competitor teardowns to find savings"
-   ],
-   "highlight": "I proposed an assembly change that let each tier of a collectible fit together only one way. The team adopted it."
-  },
-  {
-   "org": "Hasbro",
-   "title": "Project Engineer Co-op",
-   "group": "Games, Play-Doh, NERF",
-   "location": "Pawtucket, RI",
-   "date": "Jun 2025 – Dec 2025",
-   "bullets": [
-    "Root-caused cracking in PET vacuum-formed trays (stiff corners, edge-weakening patterns); new standard (larger radii, thinner gauge, corrugated corner protectors) passed QA drop tests, est. ~$120k/yr on one title",
-    "Self-initiated a cost-estimating tool (Power Apps, Power Query, SharePoint) built on a database of past quotes; cut a typical estimate from ~1 hour to ~5 minutes for the 4 games engineers",
-    "Led a 5-person co-op team from concept to a well-received 3D-printed toy prototype; designed its spring-loaded rack-and-pinion slide and packaged electronics from torn-down products into PLA parts",
-    "After tariff-driven factory moves put NERF items behind schedule, worked with the PM to rank urgent items and reroute projects to other vendors"
-   ],
-   "projects": [
-    "vac-tray-study",
-    "cost-estimation-tool",
-    "epic-project"
-   ],
-   "highlight": "I investigated why game trays cracked. The revised design passed QA drop tests."
-  },
-  {
-   "org": "Beacon Consulting Group",
-   "title": "Project Engineer Co-op",
-   "location": "Medford, MA",
-   "date": "Jul 2024 – Dec 2024",
-   "bullets": [
-    "Analyzed cost-to-complete on commercial construction projects; wrote VBA macros used across the company, including one that inserts and captions site photos in reports"
-   ],
-   "highlight": "I built a VBA macro that placed and captioned site photos in construction reports."
-  },
-  {
-   "org": "Davey Engineering & Construction",
-   "title": "Junior Designer & CAD Operator",
-   "location": "Canton, MA",
-   "date": "Jun 2021 – Dec 2023",
-   "bullets": [
-    "Designed the dry-pipe sprinkler system for a 14,860 sq ft aircraft hangar (NFPA 13 Extra Hazard): layout, hydraulic calculations (780 gpm at 23 psi, 8 in. mains), compressor sizing and narrative; built and in service",
-    "Ran NFPA 13/13D/13R sprinkler hydraulic calcs in Elite Software FIRE, checking demand against water supply; prepared ~30 permit sets and fire protection narratives citing NFPA and Massachusetts code",
-    "Modeled sprinkler, plumbing and HVAC systems (Bentley OpenBuildings, 2D/3D) for about 30 building projects, mostly houses and apartment buildings",
-    "Led weekly on-site coordination meetings with engineers and foremen to resolve issues and delays"
-   ],
-   "highlight": "I designed the dry-pipe sprinkler system for a 14,860 sq ft aircraft hangar that’s now in service."
-  }
- ],
- "projects": [
-  {
-   "slug": "animatronic-eye-mech",
-   "title": "Animatronic eye",
-   "kind": "Personal",
-   "card": "Two servos drive a 100° sweep and a blink.",
-   "meta": "Personal build / Feb – Mar 2026",
-   "lead": "I designed and printed an eye with both motors tucked inside. By building gears into the eyelids, I could move them together with a single servo.",
-   "result": "The third build blinks and sweeps through 100°.",
-   "cover": {
-    "video": 0
-   },
-   "story": [
-    {
-     "heading": "One motor for both lids",
-     "text": "One servo turns the eyeball. The other moves the upper lid through a curved linkage. The gears drive the lower lid in the opposite direction."
+  "profile": {
+    "name": "Robert Kimball",
+    "headline": "Mechanical Engineer",
+    "pitch": "I design mechanisms and build AI tools, from a cost estimator at Hasbro to the Discord workspace my partner and I use to run our game studio.",
+    "email": "kimball.r@northeastern.edu",
+    "phone": "781.540.4491",
+    "linkedin": "https://www.linkedin.com/in/robert-kimball-252b822a9/",
+    "location": "Boston, MA",
+    "headshot": {
+      "src": "assets/img/_pages/home/02_IMG_3410.jpeg",
+      "alt": "Portrait of Robert Kimball"
     },
-    {
-     "heading": "Where the print failed",
-     "text": "The first teeth fused together. On the second print the linkage wouldn’t stay attached. I enlarged the gear teeth, braced the stand and added a slot to the lid. Next time I’d make the linkage joints thicker so they survive assembly."
-    }
-   ],
-   "illustration": {
-    "image": 1
-   },
-   "summary": {
-    "Problem": "Design a fully 3D-printed, compact animatronic eye driven by an Arduino and servo motors.",
-    "Date": "Feb – Mar 2026",
-    "My role": "Personal project: research, SolidWorks design, printing, assembly and Arduino code",
-    "Size": "80 × 84 × 59 mm with the servo stand (about 3 in at the base); Ø64 mm eyeball",
-    "Tools": "SolidWorks, Bambu Lab A1 (PLA), Arduino C++, two SG90 micro servos",
-    "Result": "Working eye (iteration 3, joints repaired) that blinks and looks left and right"
-   },
-   "sections": [
-    {
-     "heading": "Approach",
-     "items": [
-      "Researched existing eye mechs and brainstormed ideas to make them more compact. Prioritized mounting the servos within the eye, making the design self-contained."
-     ]
-    },
-    {
-     "heading": "Design",
-     "items": [
+    "about": [
+      "I needed a guitar capo. I had a 3D printer, so I tried making one. Four prints later I had a working hinge, a rough fit and a much better feel for how much a plastic bar can bend.",
+      "I study mechanical engineering at Northeastern. During two co-ops at Hasbro, I investigated why game trays cracked and tested how well AI could estimate the cost of a toy before a supplier quoted it.",
+      "I also co-founded MR Studio LLC. My partner and I make games and build the software we wish we had while making them."
+    ],
+    "hobbies_text": "Away from the workbench, I play guitar and golf, get outside and cook.",
+    "hobbies": [
       {
-       "text": "Eye movement: the eyeball needed to look left and right.",
-       "items": [
-        "A central arm connects directly to an SG90 micro servo and rotates the eye left and right."
-       ]
+        "src": "assets/img/_pages/home/05_76271414334__849CA481-551D-4049-BFA6-51C325A1E75C.jpeg",
+        "alt": "Robert on a golf course",
+        "caption": "Golf"
       },
       {
-       "text": "Geared eyelids: the eyelids needed to blink without multiple servos or large linkages.",
-       "items": [
-        "Custom gears are designed directly into the upper and lower eyelids. The gears mesh, so the lids always open and close together and only one eyelid needs to be driven by a servo."
-       ]
-      },
-      {
-       "text": "Self-contained eyelid drive: the servo needed to mount within the eye cavity.",
-       "items": [
-        "The eyelid servo mounts on a frame inside the eye, keeping the whole mechanism compact. A curved two-bar linkage reaches up and over the eyeball to the top of the upper eyelid, shaped to stay clear of the eyeball as it rotates left and right."
-       ]
+        "src": "assets/img/_pages/home/03_Resized_20241226_190119_481898692970332.jpeg",
+        "alt": "Robert in a chef's hat with a plated steak dinner",
+        "caption": "Cooking"
       }
-     ]
-    },
-    {
-     "heading": "Specs (from the final CAD, v3)",
-     "items": [
-      "Overall: 80 × 84 × 59 mm including the servo test stand; 10 parts in the final assembly.",
-      "Eyeball: Ø64 mm sphere with a 1.0 mm wall. Eyelids: 72 mm wide, 1.0 mm shells.",
-      {
-       "text": "Eyelid gears: a 1:1 spur pair cut into the eyelid hubs, so one servo drives both lids.",
-       "items": [
-        "12 teeth, module 0.8, 20° pressure angle",
-        "Ø9.6 mm pitch, Ø11.2 mm tip, 9.6 mm center distance"
-       ]
-      },
-      "Eyelid linkage: 30.0 mm crank on the lid servo and a curved 26.79 mm coupler (R35 mm arc) that reaches over the eyeball to the upper lid.",
-      "Clearances: lid bores Ø3.0 mm on Ø2.5 mm pivots (0.5 mm diametral clearance); the upper lid has a 1.5 mm slot for the Ø2.0 mm hinge pin.",
-      "Servos: two SG90 micro servos, one for the eyeball and one for the eyelids, both packed into the hollow back of the eyeball.",
-      "Printing: PLA on a Bambu Lab A1, 0.2 mm layers."
-     ]
-    },
-    {
-     "heading": "Iterations",
-     "items": [
-      {
-       "text": "First iteration: the print-in-place gears were too small and the teeth fused together. The test stand was not stable enough to support the rotational inertia from the servos.",
-       "items": [
-        "CAD v1: 10-tooth gears (Ø7.0 mm tip) with Ø2.5 mm bores on Ø2.5 mm pivots, so zero clearance; 68 mm lids."
-       ]
-      },
-      {
-       "text": "Second iteration: incorrect tolerancing prevented the two-bar linkage from securely connecting to the eyelid. The servos were not properly secured to the test stand.",
-       "items": [
-        "CAD v2: 12 teeth at module 0.5 (Ø6.0 mm pitch); bores opened to Ø3.0 mm on the same Ø2.5 mm pivots (0.5 mm clearance)."
-       ]
-      },
-      {
-       "text": "Third iteration: resized the gear teeth, added cross braces to the test stand, added a slot to the eyelid, and added screw holes to secure the servos. The mechanism worked, but the linkage joints were too small and broke during assembly. I repaired them with duct tape; this repaired third iteration is the eye in the video.",
-       "items": [
-        "CAD v3: same 12 teeth scaled up to module 0.8 (Ø9.6 mm pitch, pivots 6.0 → 9.6 mm apart); lids widened 68 → 72 mm."
-       ]
-      }
-     ]
-    },
-    {
-     "heading": "Code",
-     "items": [
-      "Arduino C++, adapted from a SparkFun Inventor's Kit servo example (Circuit 3A).",
-      "Three push buttons: look left, look right and blink.",
-      "Look: the eyeball servo moves between 40° and 140° (a 100° sweep). While a button is held, each 10 ms step covers 5% of the remaining distance, so the eye starts fast and eases into the end position.",
-      "Blink: the lid servo goes from 20° to 70°. Each 10 ms step multiplies the angle by 1.1 to close and divides by 1.1 to open, which gives an eased motion. Computed from the code: about 140 ms to close, a 100 ms hold and about 140 ms to open, so one blink takes about 0.4 s."
-     ]
-    },
-    {
-     "heading": "Result",
-     "items": [
-      "A working animatronic eye, about 3 in at the base, that blinks and looks left and right with two SG90 micro servos mounted in the back of the eye. I tested the full mechanism on the printed servo test stand.",
-      "The eye has since been taken apart. The video, the SolidWorks files and the Arduino sketch are the record of the build."
-     ]
-    },
-    {
-     "heading": "What I'd improve next",
-     "items": [
-      "Increase the outer diameter of the linkage joints so they do not break when the pins are inserted.",
-      "Fix an overshoot bug in the blink: the close loop stops only after the angle passes 70°, so the last ×1.1 step reaches about 76°. The loop should clamp the angle to the 70° limit.",
-      "Add running clearance where the CAD is line-to-line: the Ø2.0 mm hinge pin sits in a Ø2.0 mm hole, and the eyelid shells (R32 mm inside) sit on the eyeball (R32 mm outside)."
-     ]
-    },
-    {
-     "heading": "What I learned",
-     "items": [
-      "Advanced assemblies in SolidWorks",
-      "Designing linkages and slots for dynamic motion and simpler assembly",
-      "Creating organic servo motion with custom Arduino code"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "assets/img/cad/eye/eye_assembly_iso.png",
-     "alt": "SolidWorks isometric of the final geared eyelid assembly: eyeball, two eyelid shells with meshing gears at the hinge, and the curved linkage over the top",
-     "caption": "The two gears at the hinge link the printed eyelids."
-    },
-    {
-     "src": "assets/img/cad/eye/eye_section_linkage.png",
-     "alt": "Section view through the linkage plane showing the thin eyeball and eyelid shells, crank and curved coupler arm, and two blue SG90 servos inside the eye",
-     "caption": "The curved linkage clears the eyeball as it turns. Both SG90 servos fit inside the shell."
-    },
-    {
-     "src": "assets/img/cad/eye/eye_gear_mesh_closeup.png",
-     "alt": "Close-up side view of two meshing 12-tooth spur gears on the eyelid hubs",
-     "caption": "The final gear pair has 12 teeth per gear, module 0.8 and a 9.6 mm pitch diameter."
-    },
-    {
-     "src": "assets/img/animatronic-eye-mech/01_EyeIsoView.jpg",
-     "alt": "SolidWorks render of the animatronic eye mech: eyeball, geared eyelids and curved linkage on a test stand, front isometric view",
-     "caption": "Final CAD assembly, front"
-    },
-    {
-     "src": "assets/img/animatronic-eye-mech/02_EyeIsoViewBack.jpg",
-     "alt": "SolidWorks render from the back showing the two servos mounted inside the eye frame",
-     "caption": "Final CAD assembly, back: both servos mount in the back of the eye"
-    },
-    {
-     "src": "assets/img/animatronic-eye-mech/03_EyeSideViewNoStand.jpg",
-     "alt": "SolidWorks side view without the stand, showing the eyelid gears and the linkage arching over the eyeball",
-     "caption": "Side view without stand: eyelid gears and two-bar linkage"
-    }
-   ],
-   "videos": [
-    {
-     "src": "assets/video/animatronic-eye-mech-1.mp4",
-     "poster": "assets/img/animatronic-eye-mech/video1_poster.jpg",
-     "title": "The linkage joints broke during assembly. I repaired them with duct tape for this demo.",
-     "label": "The repaired third prototype blinks and looks left and right."
-    }
-   ]
+    ],
+    "citizenship": "",
+    "available": "Available May 2027",
+    "contact": "I’m looking for a full-time role in product design, mechanical engineering or applied AI starting in May 2027. I’m based in Boston and open to relocating."
   },
-  {
-   "slug": "vac-tray-study",
-   "title": "Why the trays cracked",
-   "kind": "Hasbro",
-   "card": "The revised game trays passed QA drop tests.",
-   "meta": "Hasbro Games / Project Engineer Co-op",
-   "lead": "Board game inserts were cracking in drop tests. I inspected the damaged PET trays, checked the materials against supplier quotes and analyzed the results from Hasbro QA.",
-   "result": "I traced the cracks to stiff corners and weakened edges, then wrote a new tray standard.",
-   "cover": {
-    "impact": {
-     "label": "Estimated savings",
-     "value": "~$120k",
-     "unit": "per year on one game",
-     "footer": "QA drop tests passed"
-    }
-   },
-   "story": [
-    {
-     "heading": "What changed",
-     "text": "Even the thickest trays we tried could crack. Stiff corners couldn’t flex enough to absorb impact, and decorative patterns weakened the edges."
-    },
-    {
-     "heading": "The new standard",
-     "text": "I recommended larger corner radii and a thinner gauge, with corrugated corner protectors in the shipping carton. Hasbro QA ran the tests. I analyzed the results and wrote design standards for future trays."
-    }
-   ],
-   "summary": {
-    "Problem": "Vacuum-formed game packaging trays were cracking. Find the root cause and a large-scale, cost-effective fix.",
-    "My role": "Project Engineer Co-op, Hasbro (Games, Play-Doh, NERF): assigned the investigation, root cause and fix",
-    "Method": "Hands-on inspection of failed trays, material review from supplier quotes, analysis of Hasbro QA drop-test results",
-    "Result": "New-standard trays passed QA drop tests; estimated ~$120k/year in savings on one title made in the millions"
-   },
-   "sections": [
-    {
-     "heading": "Background",
-     "items": [
-      "Game packaging trays are vacuum-formed PET inserts that sit in the box and hold all of a board game's components.",
-      "Trays from several games were failing, and the goal was a large-scale, cost-effective fix."
-     ]
-    },
-    {
-     "heading": "Failure mode and root cause",
-     "items": [
-      "Failure mode: the trays cracked.",
-      {
-       "text": "Root cause: two things weakened the trays.",
-       "items": [
-        "The corners were too stiff to flex and absorb impact.",
-        "Small decorative patterns on the top of the tray weakened the material around the edges."
-       ]
-      }
-     ]
-    },
-    {
-     "heading": "How I investigated",
-     "items": [
-      "Inspected every failed tray by hand, touching and flexing it.",
-      "Read the supplier quotes for each product to find out which materials were used.",
-      "Compared the failed trays with each other to find what they had in common.",
-      "Analyzed the results of Hasbro QA's internal drop tests. QA ran the tests; I analyzed the results.",
-      "Reported the findings to management in a detailed PowerPoint presentation."
-     ]
-    },
-    {
-     "heading": "The fix",
-     "items": [
-      "Larger corner radii, so the corners flex more and cushion the components in the box.",
-      "Thinner material: many trays still failed at the maximum #32 gauge, so thicker material was not the answer.",
-      "Corrugated corner protectors in the master cartons, which cost less than thickening the tray material."
-     ]
-    },
-    {
-     "heading": "Result",
-     "items": [
-      "Trays built to the new standard passed Hasbro QA's drop tests.",
-      "Estimated ~$120k/year in savings on one title, a game made in the millions.",
-      "Wrote tray design standards for future Hasbro Games trays."
-     ]
-    },
-    {
-     "heading": "What I learned",
-     "items": [
-      "Working through a root cause analysis, from failed parts to a fix",
-      "Writing reports that compare many different metrics"
-     ]
-    }
-   ],
-   "images": [],
-   "videos": []
-  },
-  {
-   "slug": "benchpress",
-   "title": "BenchPress folding table",
-   "kind": "University",
-   "card": "Fatigue drove the frame material choice.",
-   "meta": "ME 4550 / Summer 2026",
-   "lead": "Our five-person team designed a picnic table that opens with a hand crank. I modeled the parts in SolidWorks and worked out how repeated loading would affect the frame, brace and joint.",
-   "result": "I chose AISI 1006 steel for the frame based on the fatigue calculation. The full-size design remains untested.",
-   "cover": {
-    "image": 0
-   },
-   "story": [
-    {
-     "heading": "Each time someone sits down",
-     "text": "I modeled a seat load cycling from 0 to 200 lb per person. By symmetry I could analyze one side of the frame. The 45° brace carries 141 lb in that load case."
-    },
-    {
-     "heading": "Choosing the frame steel",
-     "text": "The modified Goodman calculation called for a frame material with at least 32 ksi ultimate strength. Hot-rolled AISI 1006 steel offers 43 ksi. I’d recheck buckling for the aluminum brace before building and load-testing the full frame."
-    }
-   ],
-   "illustration": {
-    "image": 2
-   },
-   "summary": {
-    "Problem": "Design a folding picnic table whose legs fold out with a hand crank and gearbox (no motor).",
-    "Date": "Summer 2026",
-    "Team": "5 students; Prof. Hashemi; report dated 06/04/2026",
-    "My role": "Frame and brace stress and fatigue, frame-to-brace bolt, the team's part CAD and 3D printing",
-    "Design assumptions": "1000 lb total load; target safety factor 2",
-    "Tools": "Hand calculations, SolidWorks, 3D printing"
-   },
-   "sections": [
-    {
-     "heading": "The design",
-     "items": [
-      "A 72 in × 30 in tabletop with two 72 in benches. The legs swing out from the folded position.",
-      "A 6 in hand crank drives a two-stage spur gearbox to raise the legs. Our assumed input force was 5 lbf.",
-      "Design assumptions: at most 1000 lb on the table and benches, and a safety factor of 2."
-     ],
-     "label": "Table and drive"
-    },
-    {
-     "heading": "My part: frame and brace stress (report §2.1)",
-     "items": [
-      "Drew the free-body diagrams of the bench frame and its 45° brace. Each side of the frame carries one 200 lb point load; I analyzed one side by symmetry.",
-      {
-       "text": "Brace: a 1 in × 0.125 in bar at 45°, treated as a two-force member.",
-       "items": [
-        "Brace force F_BD = 100 / sin 45° = 141.42 lb; axial stress 1131.4 psi."
-       ]
-      },
-      {
-       "text": "Frame: a hollow steel tube, 2 in OD and 1.875 in ID.",
-       "items": [
-        "Combined axial (526.3 psi) and bending stress from the brace (5036.5 psi) gives a required Sy of 11,125.6 psi at SF 2."
-       ]
-      },
-      "The report's brace buckling check is not shown here: it used steel's modulus for what became an aluminum brace. See \"What I'd check next\"."
-     ],
-     "label": "Frame and brace stress"
-    },
-    {
-     "heading": "My part: fatigue and material selection (report §2.2)",
-     "items": [
-      "Load case: people sitting down and standing up, so the load cycles 0 → 200 lb per person. Designed for infinite life.",
-      "Applied Marin factors to the endurance limit and used the modified Goodman criterion with n = 2.",
-      "The required ultimate strengths were 5,551 psi for the brace and 32,047 psi for the frame. Fatigue governed the frame material choice.",
-      "Selected AISI 1006 hot-rolled steel for the frame (Sut 43 ksi, Sy 24 ksi) and 2017-O aluminum for the brace (Sut 26 ksi, Sy 10 ksi); the brace material was chosen on fatigue alone."
-     ],
-     "label": "Fatigue and material choice"
-    },
-    {
-     "heading": "My part: frame-to-brace bolt (report §3.3)",
-     "items": [
-      "A 1/4 in-28 UNF bolt in pure shear carries the 141.42 lb brace force. I sized its length (2.25 in) and thread length from the grip.",
-      "Shear stress 4338 psi. A Grade 5 bolt gives a safety factor of 12.24, far more than needed.",
-      "Downgraded to Grade 1 (n = 4.8), which still clears the SF 2 target and costs less."
-     ],
-     "label": "Frame-to-brace bolt"
-    },
-    {
-     "heading": "My part: CAD and 3D printing",
-     "items": [
-      "Modeled the team's SolidWorks parts and assemblies: bench arm, table arm, tabletop, bench seat and the scaled full assembly (146.9 × 58.9 × 88 mm, 7 parts).",
-      "Did all the 3D printing: a test arm, test cylinders and arm caps in several sizes. The v2 table arm opened the pivot bore from Ø7 to Ø8 mm."
-     ],
-     "label": "CAD and test prints"
-    },
-    {
-     "heading": "Team work (not my sections)",
-     "items": [
-      "Teammates designed the hand-crank 2-stage gearbox (12T → 60T spur stages), sized the tabletop and bench seats, and checked the welds and the tabletop bolts."
-     ],
-     "label": "Teammates’ contributions"
-    },
-    {
-     "heading": "What I'd check next",
-     "items": [
-      "Redo the buckling check with the stiffness of the chosen 2017-O aluminum brace. The original calculation used the modulus of steel. I would revisit the cross section or material before building the frame.",
-      "Build and load-test a full-size frame and brace. We printed small parts to check fit, but never built or tested a full table."
-     ],
-     "label": "What I’d check next"
-    }
-   ],
-   "images": [
-    {
-     "src": "assets/img/cad/table/table_FullAssembly_iso.png",
-     "alt": "SolidWorks isometric of the scaled picnic table folded flat, with the bench seats and arms stowed under the tabletop",
-     "caption": "My scaled SolidWorks assembly in the folded position. The benches and arms stow under the tabletop."
-    },
-    {
-     "src": "assets/img/cad/table/table_Assem1_iso.png",
-     "alt": "SolidWorks isometric of the tabletop and v2 folding arms, with no bench seats attached",
-     "caption": "Tabletop with the v2 folding arms, without the bench seats"
-    },
-    {
-     "src": "assets/img/benchpress/fbd_bench_frame_with_brace.png",
-     "alt": "Free-body diagram of the bench frame: 100 lb loads at C and D, 45-degree braces, 200 lb reaction at A, 9 in and 9 in spans",
-     "caption": "Free-body diagram of the bench frame and brace. These loads are design assumptions."
-    },
-    {
-     "src": "assets/img/benchpress/fbd_brace_two_force_member.png",
-     "alt": "Free-body diagram of brace BD as a two-force member, with the force balance at joint D",
-     "caption": "Brace BD as a two-force member and the joint D force balance"
-    },
-    {
-     "src": "assets/img/benchpress/fbd_vertical_bench_frame.png",
-     "alt": "Free-body diagram of the vertical frame member AC with forces FCD and FBD",
-     "caption": "FBD of the vertical frame member"
-    },
-    {
-     "src": "assets/img/benchpress/bolt_frame_to_brace_shear.png",
-     "alt": "Sketch of the brace bolted to the frame, with the 141.42 lb brace force acting on the bolt",
-     "caption": "Frame-to-brace bolt in shear, F_BD = 141.42 lb (my §3.3)"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "slug": "robotic-treasure-chest",
-   "title": "Robotic treasure chest",
-   "kind": "Personal",
-   "card": "Three builds to open the lid on cue.",
-   "meta": "Personal build / Dec 2025 – Jan 2026",
-   "lead": "I wanted a printed desk toy that opened in time with a melody. A string made the lid snap open, so I tried a pair of gears on the hinge.",
-   "result": "The servo opens the lid in sync with a piezo buzzer.",
-   "cover": {
-    "video": 0
-   },
-   "story": [
-    {
-     "heading": "How the gears redirect motion",
-     "text": "The servo drives one bevel gear. The second sits on the hinge, turning the axis of rotation through 90 degrees. The two gears have the same tooth count."
-    },
-    {
-     "heading": "Three tries at a hinge",
-     "text": "The first lid snapped up as string tension built. My second design used bevel gears, but the assembly broke during adjustment. On the third build, I changed the hinge fit to make assembly easier and reduce stress on the gears."
-    }
-   ],
-   "illustration": {
-    "image": 0
-   },
-   "summary": {
-    "Problem": "Design a fully 3D-printed storage chest with Arduino electronics to make an interactive desk toy.",
-    "Date": "Dec 2025 – Jan 2026",
-    "My role": "Personal project: mechanism design, CAD, printing, electronics and Arduino code",
-    "Size": "70 × 75 × 67 mm closed",
-    "Tools": "SolidWorks, 3D printing, Arduino C++, servo motor, piezo buzzer",
-    "Result": "Working desk toy whose custom gear assembly opens the chest in sync with the classic Legend of Zelda tune"
-   },
-   "sections": [
-    {
-     "heading": "Mechanism iterations",
-     "items": [
-      {
-       "text": "Brainstormed and prototyped several opening mechanisms based on the Arduino components available.",
-       "items": [
-        "First iteration: a servo with a custom spool tensioned a string from inside the chest. The lid could not open at different speeds; it only opened rapidly once enough tension built up.",
-        "Second iteration: custom bevel gears driven by the servo, attached to the back of the chest near the hinge. This allowed more dynamic movement, but the assembly was too fragile and broke during adjustments.",
-        "Third iteration: improved tolerances and hinge design for easier installation and lower stress on the gears and hinges."
-       ]
-      }
-     ]
-    },
-    {
-     "heading": "Specs (from the final CAD)",
-     "items": [
-      "Overall: 70 × 75 × 67 mm with the lid closed; 5 parts (base, lid, servo and two gears).",
-      "Drive: the servo turns a pair of 12-tooth straight bevel gears with 45° cones (a 1:1 miter pair at 90°, Ø16.1 mm). The second gear sits on the lid's hinge axis, so the servo rotates the lid directly.",
-      "Hinge: Ø3.8 mm pins on the lid sit in Ø4.0 mm open hooks on the base (0.2 mm diametral clearance), replacing the first version's separate bolt.",
-      "Walls: 2.0 mm lid shell and 2.0 mm base walls."
-     ]
-    },
-    {
-     "heading": "Bevel gear versions (CAD)",
-     "items": [
-      "v1: Ø12 × 4 mm gear with 23.6° / 33.3° tooth cones and a Ø4.0 mm bore.",
-      "v2: grown to Ø16.1 × 6.5 mm with 45° cones, so the two identical gears form a true 1:1 pair at 90°; bore opened to Ø4.5 mm.",
-      "Final assembly: a no-bore version of the v2 gear."
-     ]
-    },
-    {
-     "heading": "Electronics & code",
-     "items": [
-      "Added a piezo buzzer that plays a song in sync with the opening motion of the chest.",
-      {
-       "text": "Wrote Arduino code that translates strings into musical notes for the piezo buzzer.",
-       "items": [
-        "Converts strings like \"C4\" into the correct integer frequency based on A440 tuning."
-       ]
-      }
-     ]
-    },
-    {
-     "heading": "Result",
-     "items": [
-      "Fully functional desk toy (see the demo video) that uses a custom gear assembly to open the chest in sync with the classic tune from The Legend of Zelda."
-     ]
-    },
-    {
-     "heading": "What I learned",
-     "items": [
-      "Designing custom bevel gears",
-      "Creating dynamic assemblies with multiple moving parts in SolidWorks",
-      "Programming servo motors and piezo buzzers in Arduino C++"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "assets/img/robotic-treasure-chest/02_IMG_4542_edited.jpg",
-     "alt": "Three printed treasure chest prototypes side by side with their gear parts",
-     "caption": "Three printed builds, from a string and spool on the left to the final bevel gears on the right."
-    },
-    {
-     "src": "assets/img/cad/chest/chest_assembly_iso.png",
-     "alt": "SolidWorks isometric of the closed treasure chest with the bevel gear pair visible at the back corner",
-     "caption": "Final assembly, isometric, lid closed"
-    },
-    {
-     "src": "assets/img/cad/chest/chest_assembly_iso_rear.png",
-     "alt": "Rear isometric of the chest showing the servo, the two bevel gears and the lid hinge shaft",
-     "caption": "Rear view: servo, 1:1 bevel gear pair and lid hinge shaft"
-    },
-    {
-     "src": "assets/img/cad/chest/chest_section_gear_mesh.png",
-     "alt": "Section view through both gear axes showing two 45-degree bevel gears meeting at a right angle",
-     "caption": "Section through both gear axes: 45° miter gears at 90°, lid hinge shaft (left) and servo (bottom)"
-    },
-    {
-     "src": "assets/img/cad/chest/chest_bevel_gear_closeup.png",
-     "alt": "Close-up of two meshing 12-tooth bevel gears",
-     "caption": "The two 12-tooth bevel gears (Ø16.1 mm)"
-    },
-    {
-     "src": "assets/img/robotic-treasure-chest/03_ZeldaChestAssembly.jpg",
-     "alt": "SolidWorks render of the treasure chest with the servo and bevel gears mounted at the hinge",
-     "caption": "Full CAD assembly"
-    },
-    {
-     "src": "assets/img/robotic-treasure-chest/01_IMG_4558_2.jpeg",
-     "alt": "First printed chest, opened, showing the spool mechanism inside",
-     "caption": "Original design with spool"
-    }
-   ],
-   "videos": [
-    {
-     "src": "assets/video/robotic-treasure-chest-1.mp4",
-     "poster": "assets/img/robotic-treasure-chest/video1_poster.jpg",
-     "title": "A servo raises the lid in sync with a piezo melody.",
-     "label": "The lid opens to reveal coins, then closes again."
-    }
-   ]
-  },
-  {
-   "slug": "cost-estimation-tool",
-   "title": "Game cost estimator",
-   "kind": "Hasbro",
-   "card": "A typical estimate fell from about an hour to five minutes.",
-   "meta": "Hasbro Games / Project Engineer Co-op",
-   "lead": "To price a new game, engineers looked up components in past quotes. I built a tool that lets them choose the parts from a list and see the estimated cost as they go.",
-   "result": "All four games engineers used the tool.",
-   "cover": {
-    "impact": {
-     "label": "Typical estimate",
-     "value": "~5 min",
-     "unit": "down from about an hour",
-     "footer": "4 engineers used it"
-    }
-   },
-   "story": [
-    {
-     "heading": "A library of parts",
-     "text": "I used Power Query to break supplier quotes into individual components and stored the reference costs in SharePoint. A deck of 52 cards became a reusable item."
-    },
-    {
-     "heading": "From a list to an estimate",
-     "text": "In Power Apps, engineers pick the components they need. The tool fills in the costs and produces a table they can take straight to a project meeting."
-    }
-   ],
-   "summary": {
-    "Problem": "Give Hasbro games engineers a standard tool to make accurate board-game cost estimates in less time.",
-    "My role": "Project Engineer Co-op, Hasbro (Games, Play-Doh, NERF); built on my own initiative",
-    "Users": "4 games engineers",
-    "Tools": "Excel, Power Apps, Power Automate, Power Query, SharePoint",
-    "Result": "A typical estimate went from about an hour to about 5 minutes"
-   },
-   "sections": [
-    {
-     "heading": "Objective",
-     "items": [
-      "Speed up reference costing: pricing a new board game from the costs of items in existing quotes."
-     ]
-    },
-    {
-     "heading": "How it works",
-     "items": [
-      "Quote library: the tool reads a library of existing quotes.",
-      "Analysis: it analyzes the quote data and breaks it down into individual items.",
-      "Cost database: it uploads each item to a cost database on SharePoint.",
-      "Estimate: the engineer picks items from dropdowns, such as \"deck of 52 cards\" or \"10 × 10 game board\", and the costs fill in automatically.",
-      "The final output table is in a project-ready format to share with team members in scrum and gate meetings.",
-      "Presented the final working version to employees and leadership from multiple departments at a monthly ToyBox meeting."
-     ]
-    },
-    {
-     "heading": "Result",
-     "items": [
-      "All 4 games engineers used the tool. A typical estimate went from about an hour to about 5 minutes.",
-      "It also gives a more accurate starting cost, which should mean fewer re-estimates and firmer footing when pushing back on vendor quotes."
-     ]
-    },
-    {
-     "heading": "What I learned",
-     "items": [
-      "Building user-focused Power Apps",
-      "Developing Power Automate flows and Power Query scripts",
-      "Creating accurate cost estimates from a database of reference costs",
-      "Creating SharePoint sites with dynamic lists for large datasets",
-      "Advanced Excel formulas, data spills and data validation"
-     ]
-    }
-   ],
-   "images": [],
-   "videos": []
-  },
-  {
-   "slug": "epic-project",
-   "title": "EPIC toy concept",
-   "kind": "Hasbro",
-   "card": "I led a five-person team from concept to a working prototype.",
-   "meta": "Hasbro Games / Team lead",
-   "lead": "I led a team of five co-ops in developing a toy concept. I designed the spring-driven slide and reworked the printed parts to fit the electronics.",
-   "result": "We demonstrated a working prototype to senior leadership.",
-   "cover": {
-    "impact": {
-     "label": "Co-op team",
-     "value": "5 people",
-     "unit": "from initial concept to pitch",
-     "footer": "Working PLA prototype"
-    }
-   },
-   "story": [
-    {
-     "heading": "A spring-driven slide",
-     "text": "I used a rack and pinion to move the slide and expose a slot for a microswitch key. Spring force drove the mechanism, so it needed no motor."
-    },
-    {
-     "heading": "Taking the idea to a pitch",
-     "text": "I ran weekly meetings and took feedback from each design review into the next build. We presented the prototype in character, along with a video and the cost breakdown."
-    }
-   ],
-   "summary": {
-    "Problem": "Design and prototype a new toy concept from the ground up, using electronics and internal mechanisms.",
-    "Team": "5 co-ops; I led the team",
-    "My role": "Team lead; designed the rack-and-pinion slide mechanism and reworked the CAD to package electronics from torn-down products",
-    "Tools": "SolidWorks, 3D printing (PLA), product teardowns, cost estimation",
-    "Result": "Concept, functional prototype and pitch presented to Hasbro senior leadership; well received, not pursued yet"
-   },
-   "intro": "I can share my role and design process here. The product images and details of the concept are confidential.",
-   "sections": [
-    {
-     "heading": "Objective",
-     "items": [
-      "Design and prototype a unique, innovative toy concept from the ground up that uses electronic components and internal physical mechanisms."
-     ]
-    },
-    {
-     "heading": "Engineering",
-     "items": [
-      "Designed a rack-and-pinion system that slides part of a gauntlet out to expose a slot for a microswitch key.",
-      "The mechanisms are spring-driven; the prototype has no motors.",
-      "Modeled the parts in SolidWorks and 3D printed functional prototypes in PLA.",
-      "Took apart existing products that had features we wanted and adjusted the CAD model so their electronics fit inside our prototype.",
-      "Created cost estimates with detailed breakdowns of material, labor and markup costs."
-     ]
-    },
-    {
-     "heading": "Leading the team",
-     "items": [
-      "Led the 5-person co-op team and ran weekly scrum meetings to review progress and plan development.",
-      "Brainstormed story-driven play patterns for several potential IPs.",
-      "Networked with employees across the company for advice on improving the product and applying toyetic design principles.",
-      "Presented progress to leadership in multiple Stage Gate meetings and folded their feedback into later design iterations.",
-      "Presented the final concept with a functional prototype, sizzle video and PowerPoint deck to senior leadership, presenting in character for extra immersion."
-     ]
-    },
-    {
-     "heading": "Result",
-     "items": [
-      "The concept was well received by Hasbro leadership. It has not been taken further yet."
-     ]
-    },
-    {
-     "heading": "What I learned",
-     "items": [
-      "Running weekly scrum meetings",
-      "Creating detailed cost estimates throughout the product development cycle",
-      "Creating entertaining and engaging presentations",
-      "Designing products with a focus on consumer identity",
-      "Communicating with leadership and senior managers"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "assets/img/epic-project/01_IMG_4230.jpeg",
-     "alt": "Robert wearing a Spider-Man mask",
-     "caption": "Getting into character for the final pitch."
-    }
-   ],
-   "videos": []
-  },
-  {
-   "slug": "micro-supercapacitor-capstone",
-   "title": "Flexible micro-supercapacitors",
-   "kind": "University",
-   "card": "I’m the technical lead on a six-person capstone. Design in progress.",
-   "meta": "Senior capstone / Spring 2026 – Spring 2027",
-   "lead": "Our team is designing a small energy storage device that can bend with a wearable. As technical lead, I check calculations and review designs for a team of six.",
-   "result": "We’ve selected the materials. Fabrication and testing are planned for spring 2027.",
-   "cover": {
-    "image": 6
-   },
-   "story": [
-    {
-     "heading": "What needs to bend",
-     "text": "I compared electrode materials, electrolytes and substrates with the team. We chose carbon nanotube electrodes, a gel electrolyte and a thin Kapton or PET substrate."
-    },
-    {
-     "heading": "Keeping the electrolyte contained",
-     "text": "In our ethics memo, I flagged leakage as a risk for a wearable device. The design pairs a gel electrolyte with a flexible protective layer. We still need to test how the device behaves as it bends."
-    }
-   ],
-   "illustration": {
-    "image": 2
-   },
-   "summary": {
-    "Problem": "Make a micro-scale, mechanically flexible supercapacitor for wearable and implantable devices.",
-    "Date": "Spring 2026 – Spring 2027",
-    "Team": "Team 13 \"Micro Charge\": 6 students; advisor Prof. Yung Joon Jung",
-    "My role": "Technical lead (team charter): check calculations and verify designs",
-    "Status": "Research and design done; nothing fabricated yet. Fabrication and testing in Capstone 2"
-   },
-   "sections": [
-    {
-     "heading": "Problem",
-     "items": [
-      "Supercapacitors charge almost instantly and store far more energy than ordinary capacitors, but they are bulky and rigid. A micro-scale, flexible version could power implantable, wearable and compact devices.",
-      "Example use case: a smaller, flexible continuous glucose monitor patch. Current monitors are rigid and roughly the size of a walnut."
-     ]
-    },
-    {
-     "heading": "My role",
-     "items": [
-      "Technical lead, as defined in the team charter: responsible for checking calculations and verifying that designs are valid.",
-      "As technical lead, I assigned two teammates to cleanroom and dip-coating training so they can fabricate the prototypes. I do not do cleanroom work myself.",
-      "My research topic: which materials are used in supercapacitors today, and why (activated-carbon pore size, carbon nanotubes, graphene, MXene, and aqueous, organic and gel electrolytes)."
-     ]
-    },
-    {
-     "heading": "Material selection",
-     "items": [
-      "Compared electrode, electrolyte and substrate candidates on surface area, conductivity, flexibility, leakage, cost and ease of getting them, then discussed them with the advisor.",
-      "Selected design: carbon-nanotube (CNT) electrodes, a PVA gel electrolyte based on phosphoric or sulfuric acid, and a Kapton or PET film as the flexible substrate. CNTs were also already available in the lab.",
-      "We dropped MXene because it oxidizes easily and is hard to obtain. We chose a gel electrolyte to reduce the risk of leakage."
-     ]
-    },
-    {
-     "heading": "Planned process",
-     "items": [
-      "Kapton on a silicon carrier wafer → positive photoresist → UV exposure through the lab's existing interdigitated finger masks (10, 20, 50 and 200 µm) → CNT dip or spray coating → lift-off → gel electrolyte and metal terminals → protective encapsulation.",
-      "Testing (Spring 2027): capacitor performance and flexibility. The detailed test plan will be set next semester; the team's slides list cyclic voltammetry, charge/discharge, impedance spectroscopy, microscope checks for short circuits and bending fatigue as candidates."
-     ]
-    },
-    {
-     "heading": "Ethics: chemical leakage",
-     "items": [
-      "I wrote the ethical-issues section of the team's Ethics and Impact memo. I named preventing chemical leakage as the top safety duty for a device worn on or in the body.",
-      "This supports the solid gel electrolyte and the protective encapsulation layer in the design."
-     ],
-     "label": "Leakage risk"
-    },
-    {
-     "heading": "Timeline",
-     "items": [
-      "Capstone 1 (May–Jun 2026, done): problem statement, team charter, literature research, advisor presentation, Ethics and Impact memo, and final presentation.",
-      "Capstone 2 (Jan–Apr 2027, planned): lab, cleanroom, dip-coating and photolithography training; BOM and material orders; initial prototype; characterization; iterative prototypes; final report and presentation.",
-      "This page will be updated when there are test results."
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "assets/img/capstone/micro-charge-logo.png",
-     "alt": "Team Micro Charge logo: a chip outline with negative and positive electrodes, and the words MICRO CHARGE",
-     "caption": "Team Micro Charge, MEIE senior capstone Team 13 (Northeastern University, 2026–2027)."
-    },
-    {
-     "src": "assets/img/capstone/interdigitated-electrode-layout.png",
-     "alt": "Top-view schematic of interlocking carbon-nanotube finger electrodes on a flexible orange film, with gold + and − pads and a gel electrolyte area",
-     "caption": "Planned device concept: in-plane interdigitated CNT electrodes on Kapton/PET under a PVA-acid gel electrolyte. Redrawn illustrative schematic, not to scale; the lab's existing masks offer 10, 20, 50 and 200 µm finger patterns."
-    },
-    {
-     "src": "assets/img/capstone/material-selection-matrix.png",
-     "alt": "Table comparing activated carbon, carbon nanotubes, graphene and MXene electrodes, aqueous, organic and gel electrolytes, and Kapton/PET substrates, with selected options highlighted green",
-     "caption": "Our qualitative comparison of electrode, electrolyte and substrate options, redrawn from the team’s slides and notes."
-    },
-    {
-     "src": "assets/img/capstone/quantitative-goals-table.png",
-     "alt": "Table of typical supercapacitor values: capacitance 1 F – 3,000 F, impedance 0.01–150 mΩ, ~2.5–2.7 V, 5-10 seconds charge/discharge, ~1M cycles",
-     "caption": "Quantitative goals: typical supercapacitor benchmarks the flexible MSC should at least match. Targets, not measured results. Redrawn from the Capstone 1 final presentation (slide 5), whose original table was not readable."
-    },
-    {
-     "src": "assets/img/capstone/slide-solution-approach.png",
-     "alt": "Presentation slide showing four steps: flexible substrate roll, photolithography (light, reticle mask, lens, wafer), carbon nanotube deposition equipment, and an electrode-coating glovebox",
-     "caption": "Solution approach slide from the team's Capstone 1 final presentation: flexible substrate → photolithography → CNT deposition → electrode coating."
-    },
-    {
-     "src": "assets/img/capstone/fabrication-process-flow.png",
-     "alt": "Eight cross-section panels: Kapton on silicon, photoresist spin-coat, UV exposure through a finger mask, development, CNT deposition, lift-off, gel electrolyte with metal terminals, and encapsulation",
-     "caption": "Planned fabrication sequence for Spring 2027, redrawn from the final-presentation speaker notes. Schematic only; no device has been fabricated yet."
-    },
-    {
-     "src": "assets/img/capstone/flexible-substrate-encapsulation-concept.png",
-     "alt": "Exploded illustration of a micro-supercapacitor chip between two flexible orange substrate layers",
-     "caption": "Our encapsulation concept places the device between flexible protective layers. This is a design illustration."
-    },
-    {
-     "src": "assets/img/capstone/capstone1-gantt-summer2026.png",
-     "alt": "Gantt chart from May 11 to June 17, 2026 with research, presentation, literature review and report tasks; critical path in red",
-     "caption": "Capstone 1 schedule (Summer 2026, completed). Critical path: memo & Gantt → advisor background presentation → draft literature review → written report. Redrawn from the team's Gantt chart.xlsx."
-    },
-    {
-     "src": "assets/img/capstone/capstone2-gantt-spring2027.png",
-     "alt": "Gantt chart from January 4 to April 23, 2027 with lab trainings, BOM and ordering, prototyping and characterization cycles, and the final report and presentation",
-     "caption": "Capstone 2 plan (Spring 2027): trainings → materials → initial prototype → characterization → iterative prototypes → final presentation. Redrawn from the team's Capstone 2 Gantt chart.xlsx."
-    }
-   ],
-   "videos": []
-  },
-  {
-   "slug": "guitar-capo",
-   "title": "Printed guitar capo",
-   "kind": "Personal",
-   "card": "Four attempts at a clamp for a changing neck profile.",
-   "meta": "Personal build / Jan 2026",
-   "lead": "My guitar neck gets thicker as you move up the fretboard. I wanted a printed clamp that would press the strings down at more than one fret.",
-   "result": "The fourth print has a working hinge and ratchet. The fit is still rough.",
-   "cover": {
-    "image": 3
-   },
-   "story": [
-    {
-     "heading": "Uneven string pressure",
-     "text": "The first two designs used rubber bands. The bar bent under load, so the pressure across the strings was uneven. I switched to a lever and a ratchet."
-    },
-    {
-     "heading": "Printing a moving joint",
-     "text": "The third design fused at the hinge and only fit the first fret. I adjusted the dimensions by trial and error. It took seven CAD versions to get to the four physical builds shown here."
-    }
-   ],
-   "illustration": {
-    "image": 1
-   },
-   "summary": {
-    "Problem": "Make a 3D-printed capo for an acoustic guitar that works at more than one fret.",
-    "Date": "Jan 2026",
-    "My role": "Personal project: design, printing and testing",
-    "Tools": "SolidWorks, 3D printing",
-    "Result": "Fourth version has a working print-in-place hinge and ratchet. It works, but only roughly."
-   },
-   "sections": [
-    {
-     "heading": "Approach",
-     "items": [
-      "Measured the fretboard at several points, since the neck gets thicker further up.",
-      "Commercial capos use metal torsion springs. A plastic print needed a different way to apply pressure.",
-      "I did no calculations. It was trial and error: I changed dimensions between prints until it roughly worked."
-     ]
-    },
-    {
-     "heading": "Iterations",
-     "items": [
-      "1: two pieces with rubber bands and a flat bar. Hard to attach, and the bar bent, so the middle strings did not sound right.",
-      "2: one-piece clip with a rubber band. Easier to attach, but the bar still bent.",
-      "3: lever arm on a print-in-place hinge with a ratchet. The hinge fused, and it only fit the first fret.",
-      "4: the hinge and ratchet work, and it is easy to attach.",
-      "The design went through 7 CAD versions in SolidWorks (v1–v6 and v8)."
-     ]
-    },
-    {
-     "heading": "What I learned",
-     "items": [
-      "Designing print-in-place hinges and a ratchet in SolidWorks",
-      "The importance of accounting for deflection in designs"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "assets/img/guitar-capo/05_GuitarCapoAssembly.jpg",
-     "alt": "SolidWorks render of the one-piece capo: U-shaped clamp with a lever arm on a hinge",
-     "caption": "Full CAD assembly"
-    },
-    {
-     "src": "assets/img/guitar-capo/06_GuitarCapoAssembly_SectionView1.jpg",
-     "alt": "Section view of the capo assembly cut through the print-in-place hinge",
-     "caption": "Section through the print-in-place hinge in SolidWorks."
-    },
-    {
-     "src": "assets/img/guitar-capo/07_GuitarCapoAssembly_SectionView2.jpg",
-     "alt": "Second section view of the capo's print-in-place hinge",
-     "caption": "Print-in-place hinge, second section view"
-    },
-    {
-     "src": "assets/img/guitar-capo/04_IMG_4530_edited_edited.jpg",
-     "alt": "All capo prototypes lined up in order on a wooden table",
-     "caption": "The four physical prototypes, from the flat bar to the hinged ratchet."
-    },
-    {
-     "src": "assets/img/guitar-capo/01_IMG_4578.jpeg",
-     "alt": "First capo prototype, a flat bar held with rubber bands, mounted on a guitar neck",
-     "caption": "Initial design"
-    },
-    {
-     "src": "assets/img/guitar-capo/02_IMG_4535.jpeg",
-     "alt": "Third capo prototype held in hand, with the hinge fused shut",
-     "caption": "Third design with fused hinge"
-    },
-    {
-     "src": "assets/img/guitar-capo/03_IMG_4539.jpeg",
-     "alt": "Final capo prototype held in hand with a working hinge",
-     "caption": "Final design with functional hinge"
-    },
-    {
-     "src": "assets/img/cad/other/guitar_capo.png",
-     "alt": "SolidWorks isometric of the capo assembly: a curved clamp band with a ratchet",
-     "caption": "Ratchet and clamp band. The two-part assembly measures 64 × 10 × 60 mm."
-    }
-   ],
-   "videos": []
-  },
-  {
-   "slug": "sponge-holder",
-   "title": "Draining sponge holder",
-   "kind": "Personal",
-   "card": "A countertop hook keeps the basin in place.",
-   "meta": "Personal build / Dec 2025 – Jan 2026",
-   "lead": "I wanted the sponge to drain directly into the sink. My first print slid around the counter and left too little room to pick the sponge up.",
-   "result": "A bigger basin and a hook over the counter edge kept the drain where it belonged.",
-   "cover": {
-    "video": 1
-   },
-   "story": [
-    {
-     "heading": "A loose first fit",
-     "text": "On the first version, the whole holder could move when I pulled on the sponge. I widened the basin to leave room for my fingers."
-    },
-    {
-     "heading": "A hook and a material change",
-     "text": "The new hook wraps around the countertop. I printed the early shapes in PLA for speed and used PETG for the final part because it handles water and heat better."
-    }
-   ],
-   "illustration": {
-    "video": 0
-   },
-   "summary": {
-    "Problem": "Design a 3D-printed sponge holder with a working drainage system that is convenient to use.",
-    "Date": "Dec 2025 – Jan 2026",
-    "Tools": "SolidWorks, 3D printing (PLA, PETG)",
-    "Result": "Easy-to-use holder that drains directly into the sink without leaving water on the counter"
-   },
-   "sections": [
-    {
-     "heading": "Design process",
-     "items": [
-      "Measured the sponge and used the dimensions to create a 3D model in SolidWorks.",
-      {
-       "text": "Printed models in two materials, PETG and PLA.",
-       "items": [
-        "PETG has better temperature and water resistance, so it is the better material for the final product.",
-        "PLA prints much faster but does not handle long-term water exposure. It is best for quick prototypes here."
-       ]
-      },
-      {
-       "text": "Iterated on the first model to improve performance.",
-       "items": [
-        "Increased the size of the basin to make the sponge easier to remove.",
-        "Added a hook that wraps around the edge of the counter so the holder does not move and water does not spill."
-       ]
-      }
-     ]
-    },
-    {
-     "heading": "Result",
-     "items": [
-      "A functional, easy-to-use sponge holder that drains directly into my sink without leaving water on the counter."
-     ]
-    },
-    {
-     "heading": "What I learned",
-     "items": [
-      "Drafting curved surfaces for drainage in SolidWorks",
-      "Differences between PETG and PLA filament for 3D printing"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "assets/img/sponge-holder/01_IMG_4523.jpeg",
-     "alt": "First sponge holder prototype in white with a yellow sponge, on the counter next to the sink",
-     "caption": "Design iterations: first version"
-    },
-    {
-     "src": "assets/img/sponge-holder/02_IMG_4528.jpeg",
-     "alt": "Final green sponge holder with a larger basin, hooked over the counter edge above the sink",
-     "caption": "Design iterations: final version"
-    }
-   ],
-   "videos": [
-    {
-     "src": "assets/video/sponge-holder-1.mp4",
-     "poster": "assets/img/sponge-holder/video1_poster.jpg",
-     "title": "The first basin slides as I move it along the counter.",
-     "label": "Original holder with a tight fit around the sponge."
-    },
-    {
-     "src": "assets/video/sponge-holder-2.mp4",
-     "poster": "assets/img/sponge-holder/video2_poster.jpg",
-     "title": "The final holder hooks over the edge of the sink.",
-     "label": "Removing and replacing the sponge in the green PETG basin."
-    }
-   ],
-   "share_image": 1
-  },
-  {
-   "slug": "custom-shower-installation",
-   "title": "Custom shower",
-   "kind": "Personal",
-   "card": "I built the shower from framing to tile.",
-   "meta": "Personal build / 2022",
-   "lead": "I installed a residential shower myself. The work included framing the bench, routing the plumbing, shaping the mortar bed and cutting tile around a recessed shelf.",
-   "result": "I built a screed jig from 2×4s to control the slope toward the drain.",
-   "cover": {
-    "image": 0
-   },
-   "story": [
-    {
-     "heading": "Planning the corners",
-     "text": "Before placing the mortar, I worked out how to fold and cut the PVC liner around the corners with as few penetrations as possible."
-    },
-    {
-     "heading": "Fitting tile around the shelf",
-     "text": "I cut cement board to fit the recess, then cut the tiles with a wet saw. A laser level and spacers kept the courses aligned across the walls and bench."
-    }
-   ],
-   "illustration": {
-    "image": 2
-   },
-   "summary": {
-    "Problem": "Design and install a fully tiled shower to the Massachusetts plumbing code (2022).",
-    "Date": "2022",
-    "My role": "Did all of the work myself",
-    "Tools": "Circular saw, table saw, jig saw, chop saw, hand saws, hammer drill, impact driver, orbital and belt sanders, wet saw, laser level",
-    "Result": "A functional shower built to code, ready for use in a residential property"
-   },
-   "sections": [
-    {
-     "heading": "Process",
-     "items": [
-      "Researched the Massachusetts plumbing code in effect in 2022 and the relevant building codes to inform the design.",
-      "Installed the P-trap, vent pipe, shower valve, PEX supply lines and the other code-required components of the shower's plumbing.",
-      {
-       "text": "Built the structural framing with 2x4s and plywood.",
-       "items": [
-        "Tools used: circular saw, table saw, jig saw, chop saw, hammer drill, impact driver, orbital sander."
-       ]
-      },
-      "Installed the insulation, including in the shower bench.",
-      "Calculated the best cuts and corners for the PVC liner to use the most material while creating the fewest holes in the liner.",
-      "Built a 2×4 screed jig to fill and pitch the mortar bed in the shower basin.",
-      "Cut and installed the cement backer board required for tiling.",
-      {
-       "text": "Installed tiles on the walls and bench.",
-       "items": [
-        "Used a trowel to apply thinset to the cement board and the back of the tiles.",
-        "Cut tiles to size with a wet saw.",
-        "Used a laser level and spacers to keep the tiles aligned."
-       ]
-      },
-      "Installed the floor tiles and grouted the walls and floor."
-     ]
-    },
-    {
-     "heading": "Result",
-     "items": [
-      "A visually appealing, fully functional shower built to the Massachusetts plumbing code, ready for use in a residential property. I did every step myself."
-     ]
-    },
-    {
-     "heading": "Other home builds",
-     "items": [
-      "Framed an entire kitchen, including the wiring.",
-      "Built a staircase."
-     ]
-    },
-    {
-     "heading": "What I learned",
-     "items": [
-      "Building structural framing",
-      "Using many different power tools",
-      "Proper tile installation",
-      "Installing code-compliant bathroom plumbing",
-      "Massachusetts plumbing code requirements"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "assets/img/custom-shower-installation/03_969d07_2ee15fbfb25045859664e539f58d81ac_mv2.jpeg",
-     "alt": "Nearly finished shower with marble-look wall tile, a recessed niche and a mosaic floor",
-     "caption": "The shower near completion, with tiled walls, a recessed shelf and a mosaic floor."
-    },
-    {
-     "src": "assets/img/custom-shower-installation/01_IMG_0003.jpeg",
-     "alt": "Framed shower bench with insulation installed between the studs",
-     "caption": "Insulation installed on the shower bench"
-    },
-    {
-     "src": "assets/img/custom-shower-installation/02_IMG_0015.jpeg",
-     "alt": "Cement backer board installed around a recessed shower shelf",
-     "caption": "Cement backer board around the recessed shelf, before tiling."
-    }
-   ],
-   "videos": []
-  },
-  {
-   "slug": "coursework",
-   "title": "Measurement lab & FEA",
-   "kind": "University",
-   "card": "Calibration, experimental uncertainty and simulation.",
-   "meta": "Northeastern / Lab and design work",
-   "lead": "How quickly does a sensor follow a change in temperature? In our measurement lab we compared three sensors, then measured how long each took to respond.",
-   "result": "The thermocouple had the shortest time constant, at 0.36 seconds.",
-   "cover": {
-    "readings": [
-     [
-      "Thermocouple",
-      "0.36 s"
-     ],
-     [
-      "RTD",
-      "4.9 s"
-     ],
-     [
-      "IC sensor",
-      "55 s"
-     ]
+  "education": {
+    "school": "Northeastern University",
+    "location": "Boston, MA",
+    "degree": "B.S. in Mechanical Engineering",
+    "date": "May 2027",
+    "courses": [
+      "Mechanical Engineering Design",
+      "Mechanical Engineering Computation & Design (FEA)",
+      "Thermal Systems Analysis & Design",
+      "System Analysis & Control",
+      "Measurement & Analysis",
+      "Fluid Mechanics",
+      "Thermodynamics",
+      "Dynamics",
+      "Mechanics of Materials",
+      "Probability & Statistics",
+      "Engineering Project Management (graduate level)",
+      "Fundamentals of Computer Science",
+      "Discrete Structures"
+    ],
+    "honors": [
+      "GPA 3.88/4.0",
+      "Dean's List",
+      "Tau Beta Pi",
+      "Pi Tau Sigma"
     ]
-   },
-   "story": [
+  },
+  "skills": [
     {
-     "heading": "Individual lab reports",
-     "text": "I compared four reference standards for an ultrasonic sensor. For a strain gauge lab I analyzed repeatability across 30 trials, then estimated an unknown mass and its uncertainty."
+      "label": "Applied AI & automation",
+      "items": [
+        "Claude Code and Codex",
+        "Agents, skills and plugins",
+        "MCP tool integration",
+        "Model evaluation and test design",
+        "Data leakage checks",
+        "Human review and undo workflows"
+      ],
+      "example": "studio-discord"
     },
     {
-     "heading": "From simulation to a print",
-     "text": "For a personal project, I used SolidWorks Simulation to revise a printed coat hook. The third version held a jacket. In my coursework I used Abaqus to study beams under different loads."
-    }
-   ],
-   "summary": {
-    "Courses": "ME 4505/4506 Measurement & Analysis with Thermal Science Applications (lecture and lab, Spring 2026); Mechanical Engineering Computation & Design; Mechanics of Materials and Dynamics labs",
-    "Tools": "Arduino DAQ, Excel, SolidWorks Simulation, Abaqus"
-   },
-   "sections": [
+      "label": "CAD & Analysis",
+      "items": [
+        "SolidWorks (CSWA)",
+        "SolidWorks Simulation",
+        "Abaqus (coursework)",
+        "MATLAB (coursework)",
+        "Hand calcs: stress, fatigue, bolted joints",
+        "Bentley OpenBuildings (2D/3D)",
+        "Siemens NX (Coursera)"
+      ],
+      "example": "benchpress"
+    },
     {
-     "heading": "Measurement & Analysis lab (ME 4505/4506, Spring 2026)",
-     "items": [
-      "Lab 1 and Lab 4 were my individual reports; the other labs and the term project were team work.",
-      "Ultrasonic distance sensor (Lab 1): each of us calibrated an Arduino HC-SR04 sensor against a different standard; my report compared all four (NIST gauge blocks, a laser distance meter, a tape measure and a ruler) and checked accuracy and precision against the spec sheet.",
-      "Solar cell power curves (Lab 2): designed the experiment, logged cell voltage through the Arduino's 10-bit ADC at two load resistances, and calculated power and efficiency.",
-      "Temperature sensors (Lab 3): calibrated a thermocouple and an RTD against a liquid-in-glass thermometer and measured time constants of 0.36 s (thermocouple), 4.9 s (RTD) and 55 s (IC sensor).",
-      {
-       "text": "Strain gauges (Lab 4): quarter-, half- and full-bridge Wheatstone circuits read on a Micro-Measurements P3 indicator.",
-       "items": [
-        "Calibration curves, hysteresis, drift and creep for each gauge",
-        "30-trial repeatability: chi-squared normality test, outlier test, and the sample size needed for 1% precision (N = 59)",
-        "Single-factor ANOVA across the four gauges (F = 24.8 vs. F critical 2.68)",
-        "Measured an unknown mass as 1.393 ± 0.589 lb with a full uncertainty analysis"
-       ]
+      "label": "Manufacturing & Quality",
+      "items": [
+        "DFM/DFMA",
+        "Injection-molding defect and tooling review",
+        "Root-cause analysis",
+        "Supplier quote review",
+        "Should-cost estimating"
+      ],
+      "example": "vac-tray-study"
+    },
+    {
+      "label": "Test & Measurement",
+      "items": [
+        "Sensor calibration",
+        "Arduino DAQ",
+        "Thermocouples, RTDs, strain gauges, pressure transducers",
+        "Uncertainty analysis",
+        "ANOVA"
+      ],
+      "example": "coursework"
+    },
+    {
+      "label": "Prototyping & software",
+      "items": [
+        "3D printing (Bambu Lab A1)",
+        "Arduino C++",
+        "Power tools and framing",
+        "Excel, VBA",
+        "Power Apps/Automate/Query",
+        "SharePoint"
+      ],
+      "example": "animatronic-eye-mech"
+    }
+  ],
+  "experience": [
+    {
+      "org": "MR Studio LLC",
+      "title": "Co-founder",
+      "group": "Games & software",
+      "location": "Massachusetts",
+      "date": "Dec 2026 – Present",
+      "highlight": "My partner and I run our two-person studio from Discord. We can hand work between AI models, review art and manage local training jobs from our phones.",
+      "bullets": [
+        "Set gameplay and interaction requirements for Ghost Loop and Beer Maxxing.",
+        "Use Claude, Codex and Gemini to prototype and review game assets. We also train and evaluate LoRAs for pixel art on local hardware."
+      ],
+      "projects": [
+        "studio-discord",
+        "studio-tools"
+      ],
+      "external": "https://mrstudio.games/"
+    },
+    {
+      "org": "Hasbro",
+      "title": "Project Engineer Co-op",
+      "group": "Fashion, Preschool, Disney",
+      "location": "Pawtucket, RI",
+      "date": "Jun 2026 – Dec 2026",
+      "bullets": [
+        "Owned engineering for 10 My Little Pony items (avg. ~100k units each): wrote the Universal Feasibility Specs (target cost, tooling estimate, ex-factory dates) that launch each item with overseas teams, and presented at all 4 stage gates",
+        "Reviewed ~50 injection-molded figure samples a month for function, molding defects (short shots, flash, sink) and screen accuracy vs. licensor specs; tracked issues with the overseas team to sign-off",
+        "Proposed an error-proofing DFMA change for a new collectible, adopted into the design: a thick ABS base frame for the common tier and stacked PVC layers for higher tiers, so every tier aligns the same way and assembles only one way",
+        "Caught under-quoted part weights by comparing a repack item's vendor quote part by part with its parent item, leading to a vendor root-cause review and a new rule to weigh trial shots before re-quotes",
+        "Built a schedule loader with Claude Code for 71 projects. It previews changes, checks the project number and verifies each update. All 123 runs had undo records.",
+        "Tested cost estimates against 29 held-out items in one collectible segment and shared the web app with the costing team.",
+        "Defined the workflow rules and reviewed the outputs. Claude Code wrote most of the automation scripts.",
+        "Reviewed Tool Check CAD and factory tooling feedback (sharp tools, undercuts); helped choose fixes to accept",
+        "Led weekly cross-functional development meetings with design, engineering, PM, QA, packaging and marketing",
+        "Reviewed supplier quotes against target cost, pushed back on rates over target and joined Design to Value competitor teardowns to find savings"
+      ],
+      "highlight": "I built an AI-assisted cost estimator and tested it against supplier quotes. On the product side, the team adopted my assembly change for a collectible.",
+      "projects": [
+        "ai-cost-estimator"
+      ]
+    },
+    {
+      "org": "Hasbro",
+      "title": "Project Engineer Co-op",
+      "group": "Games, Play-Doh, NERF",
+      "location": "Pawtucket, RI",
+      "date": "Jun 2025 – Dec 2025",
+      "bullets": [
+        "Root-caused cracking in PET vacuum-formed trays (stiff corners, edge-weakening patterns); new standard (larger radii, thinner gauge, corrugated corner protectors) passed QA drop tests, est. ~$120k/yr on one title",
+        "Self-initiated a cost-estimating tool (Power Apps, Power Query, SharePoint) built on a database of past quotes; cut a typical estimate from ~1 hour to ~5 minutes for the 4 games engineers",
+        "Led a 5-person co-op team from concept to a well-received 3D-printed toy prototype; designed its spring-loaded rack-and-pinion slide and packaged electronics from torn-down products into PLA parts",
+        "After tariff-driven factory moves put NERF items behind schedule, worked with the PM to rank urgent items and reroute projects to other vendors"
+      ],
+      "projects": [
+        "vac-tray-study",
+        "cost-estimation-tool",
+        "epic-project"
+      ],
+      "highlight": "I investigated why game trays cracked. The revised design passed QA drop tests."
+    },
+    {
+      "org": "Beacon Consulting Group",
+      "title": "Project Engineer Co-op",
+      "location": "Medford, MA",
+      "date": "Jul 2024 – Dec 2024",
+      "bullets": [
+        "Analyzed cost-to-complete on commercial construction projects; wrote VBA macros used across the company, including one that inserts and captions site photos in reports"
+      ],
+      "highlight": "I built a VBA macro that placed and captioned site photos in construction reports."
+    },
+    {
+      "org": "Davey Engineering & Construction",
+      "title": "Junior Designer & CAD Operator",
+      "location": "Canton, MA",
+      "date": "Jun 2021 – Dec 2023",
+      "bullets": [
+        "Designed the dry-pipe sprinkler system for a 14,860 sq ft aircraft hangar (NFPA 13 Extra Hazard): layout, hydraulic calculations (780 gpm at 23 psi, 8 in. mains), compressor sizing and narrative; built and in service",
+        "Ran NFPA 13/13D/13R sprinkler hydraulic calcs in Elite Software FIRE, checking demand against water supply; prepared ~30 permit sets and fire protection narratives citing NFPA and Massachusetts code",
+        "Modeled sprinkler, plumbing and HVAC systems (Bentley OpenBuildings, 2D/3D) for about 30 building projects, mostly houses and apartment buildings",
+        "Led weekly on-site coordination meetings with engineers and foremen to resolve issues and delays"
+      ],
+      "highlight": "I designed the dry-pipe sprinkler system for a 14,860 sq ft aircraft hangar that’s now in service."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "animatronic-eye-mech",
+      "title": "Animatronic eye",
+      "kind": "Personal",
+      "card": "Two servos drive a 100° sweep and a blink.",
+      "meta": "Personal build / Feb – Mar 2026",
+      "lead": "I designed and printed an eye with both motors tucked inside. By building gears into the eyelids, I could move them together with a single servo.",
+      "result": "The third build blinks and sweeps through 100°.",
+      "cover": {
+        "video": 0
       },
-      "Energy balance (Lab 5): open- and closed-system energy balances on a lamp, using MAX6675 thermocouples, a lux sensor and an Arduino, with measured time constants for the bulb and holder.",
-      "Wind tunnel (Lab 6): tested a wind turbine with a pitot-static tube and differential pressure transducer, a hot-wire anemometer and a laser tachometer, then compared horizontal- and vertical-axis turbines' power coefficient against tip-speed ratio (another group tested the second turbine).",
-      "Term project (4-person team): calibrated a digital scale against NIST weights (accuracy 1.35%, precision 1.0%), propagated measurement uncertainty, and ran single-factor ANOVA to compare protein per dollar across four burrito restaurants near campus."
-     ],
-     "label": "Measurement and analysis labs"
+      "story": [
+        {
+          "heading": "One motor for both lids",
+          "text": "One servo turns the eyeball. The other moves the upper lid through a curved linkage. The gears drive the lower lid in the opposite direction."
+        },
+        {
+          "heading": "Where the print failed",
+          "text": "The first teeth fused together. On the second print the linkage wouldn’t stay attached. I enlarged the gear teeth, braced the stand and added a slot to the lid. Next time I’d make the linkage joints thicker so they survive assembly."
+        }
+      ],
+      "illustration": {
+        "image": 1
+      },
+      "summary": {
+        "Problem": "Design a fully 3D-printed, compact animatronic eye driven by an Arduino and servo motors.",
+        "Date": "Feb – Mar 2026",
+        "My role": "Personal project: research, SolidWorks design, printing, assembly and Arduino code",
+        "Size": "80 × 84 × 59 mm with the servo stand (about 3 in at the base); Ø64 mm eyeball",
+        "Tools": "SolidWorks, Bambu Lab A1 (PLA), Arduino C++, two SG90 micro servos",
+        "Result": "Working eye (iteration 3, joints repaired) that blinks and looks left and right"
+      },
+      "sections": [
+        {
+          "heading": "Approach",
+          "items": [
+            "Researched existing eye mechs and brainstormed ideas to make them more compact. Prioritized mounting the servos within the eye, making the design self-contained."
+          ]
+        },
+        {
+          "heading": "Design",
+          "items": [
+            {
+              "text": "Eye movement: the eyeball needed to look left and right.",
+              "items": [
+                "A central arm connects directly to an SG90 micro servo and rotates the eye left and right."
+              ]
+            },
+            {
+              "text": "Geared eyelids: the eyelids needed to blink without multiple servos or large linkages.",
+              "items": [
+                "Custom gears are designed directly into the upper and lower eyelids. The gears mesh, so the lids always open and close together and only one eyelid needs to be driven by a servo."
+              ]
+            },
+            {
+              "text": "Self-contained eyelid drive: the servo needed to mount within the eye cavity.",
+              "items": [
+                "The eyelid servo mounts on a frame inside the eye, keeping the whole mechanism compact. A curved two-bar linkage reaches up and over the eyeball to the top of the upper eyelid, shaped to stay clear of the eyeball as it rotates left and right."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Specs (from the final CAD, v3)",
+          "items": [
+            "Overall: 80 × 84 × 59 mm including the servo test stand; 10 parts in the final assembly.",
+            "Eyeball: Ø64 mm sphere with a 1.0 mm wall. Eyelids: 72 mm wide, 1.0 mm shells.",
+            {
+              "text": "Eyelid gears: a 1:1 spur pair cut into the eyelid hubs, so one servo drives both lids.",
+              "items": [
+                "12 teeth, module 0.8, 20° pressure angle",
+                "Ø9.6 mm pitch, Ø11.2 mm tip, 9.6 mm center distance"
+              ]
+            },
+            "Eyelid linkage: 30.0 mm crank on the lid servo and a curved 26.79 mm coupler (R35 mm arc) that reaches over the eyeball to the upper lid.",
+            "Clearances: lid bores Ø3.0 mm on Ø2.5 mm pivots (0.5 mm diametral clearance); the upper lid has a 1.5 mm slot for the Ø2.0 mm hinge pin.",
+            "Servos: two SG90 micro servos, one for the eyeball and one for the eyelids, both packed into the hollow back of the eyeball.",
+            "Printing: PLA on a Bambu Lab A1, 0.2 mm layers."
+          ]
+        },
+        {
+          "heading": "Iterations",
+          "items": [
+            {
+              "text": "First iteration: the print-in-place gears were too small and the teeth fused together. The test stand was not stable enough to support the rotational inertia from the servos.",
+              "items": [
+                "CAD v1: 10-tooth gears (Ø7.0 mm tip) with Ø2.5 mm bores on Ø2.5 mm pivots, so zero clearance; 68 mm lids."
+              ]
+            },
+            {
+              "text": "Second iteration: incorrect tolerancing prevented the two-bar linkage from securely connecting to the eyelid. The servos were not properly secured to the test stand.",
+              "items": [
+                "CAD v2: 12 teeth at module 0.5 (Ø6.0 mm pitch); bores opened to Ø3.0 mm on the same Ø2.5 mm pivots (0.5 mm clearance)."
+              ]
+            },
+            {
+              "text": "Third iteration: resized the gear teeth, added cross braces to the test stand, added a slot to the eyelid, and added screw holes to secure the servos. The mechanism worked, but the linkage joints were too small and broke during assembly. I repaired them with duct tape; this repaired third iteration is the eye in the video.",
+              "items": [
+                "CAD v3: same 12 teeth scaled up to module 0.8 (Ø9.6 mm pitch, pivots 6.0 → 9.6 mm apart); lids widened 68 → 72 mm."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Code",
+          "items": [
+            "Arduino C++, adapted from a SparkFun Inventor's Kit servo example (Circuit 3A).",
+            "Three push buttons: look left, look right and blink.",
+            "Look: the eyeball servo moves between 40° and 140° (a 100° sweep). While a button is held, each 10 ms step covers 5% of the remaining distance, so the eye starts fast and eases into the end position.",
+            "Blink: the lid servo goes from 20° to 70°. Each 10 ms step multiplies the angle by 1.1 to close and divides by 1.1 to open, which gives an eased motion. Computed from the code: about 140 ms to close, a 100 ms hold and about 140 ms to open, so one blink takes about 0.4 s."
+          ]
+        },
+        {
+          "heading": "Result",
+          "items": [
+            "A working animatronic eye, about 3 in at the base, that blinks and looks left and right with two SG90 micro servos mounted in the back of the eye. I tested the full mechanism on the printed servo test stand.",
+            "The eye has since been taken apart. The video, the SolidWorks files and the Arduino sketch are the record of the build."
+          ]
+        },
+        {
+          "heading": "What I'd improve next",
+          "items": [
+            "Increase the outer diameter of the linkage joints so they do not break when the pins are inserted.",
+            "Fix an overshoot bug in the blink: the close loop stops only after the angle passes 70°, so the last ×1.1 step reaches about 76°. The loop should clamp the angle to the 70° limit.",
+            "Add running clearance where the CAD is line-to-line: the Ø2.0 mm hinge pin sits in a Ø2.0 mm hole, and the eyelid shells (R32 mm inside) sit on the eyeball (R32 mm outside)."
+          ]
+        },
+        {
+          "heading": "What I learned",
+          "items": [
+            "Advanced assemblies in SolidWorks",
+            "Designing linkages and slots for dynamic motion and simpler assembly",
+            "Creating organic servo motion with custom Arduino code"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/img/cad/eye/eye_assembly_iso.png",
+          "alt": "SolidWorks isometric of the final geared eyelid assembly: eyeball, two eyelid shells with meshing gears at the hinge, and the curved linkage over the top",
+          "caption": "The two gears at the hinge link the printed eyelids."
+        },
+        {
+          "src": "assets/img/cad/eye/eye_section_linkage.png",
+          "alt": "Section view through the linkage plane showing the thin eyeball and eyelid shells, crank and curved coupler arm, and two blue SG90 servos inside the eye",
+          "caption": "The curved linkage clears the eyeball as it turns. Both SG90 servos fit inside the shell."
+        },
+        {
+          "src": "assets/img/cad/eye/eye_gear_mesh_closeup.png",
+          "alt": "Close-up side view of two meshing 12-tooth spur gears on the eyelid hubs",
+          "caption": "The final gear pair has 12 teeth per gear, module 0.8 and a 9.6 mm pitch diameter."
+        },
+        {
+          "src": "assets/img/animatronic-eye-mech/01_EyeIsoView.jpg",
+          "alt": "SolidWorks render of the animatronic eye mech: eyeball, geared eyelids and curved linkage on a test stand, front isometric view",
+          "caption": "Final CAD assembly, front"
+        },
+        {
+          "src": "assets/img/animatronic-eye-mech/02_EyeIsoViewBack.jpg",
+          "alt": "SolidWorks render from the back showing the two servos mounted inside the eye frame",
+          "caption": "Final CAD assembly, back: both servos mount in the back of the eye"
+        },
+        {
+          "src": "assets/img/animatronic-eye-mech/03_EyeSideViewNoStand.jpg",
+          "alt": "SolidWorks side view without the stand, showing the eyelid gears and the linkage arching over the eyeball",
+          "caption": "Side view without stand: eyelid gears and two-bar linkage"
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/video/animatronic-eye-mech-1.mp4",
+          "poster": "assets/img/animatronic-eye-mech/video1_poster.jpg",
+          "title": "The linkage joints broke during assembly. I repaired them with duct tape for this demo.",
+          "label": "The repaired third prototype blinks and looks left and right."
+        }
+      ],
+      "featured": true,
+      "category": "mechanical"
     },
     {
-     "heading": "Mechanics of Materials and Dynamics labs",
-     "items": [
-      "Tensile, torsion and strain-gauged beam tests."
-     ],
-     "label": "Mechanics and dynamics labs"
+      "slug": "studio-discord",
+      "title": "AI workflows in Discord",
+      "kind": "MR Studio",
+      "category": "ai",
+      "featured": true,
+      "meta": "MR Studio LLC / Co-founder / 2026",
+      "card": "We coordinate three AI tools and run LoRA training from our phones.",
+      "lead": "My partner and I run our game studio across two PCs. We use a shared Discord workspace to hand tasks between Claude, Codex and Gemini and manage local LoRA training from our phones.",
+      "result": "I can request a new sprite while I’m away from my desk. My partner can pick up the same job, ask for a revision and approve the final art.",
+      "cover": {
+        "custom": "studio"
+      },
+      "images": [],
+      "videos": [],
+      "story": [
+        {
+          "heading": "Only the latest preview counts",
+          "text": "Say I ask for a change while my partner still has the first preview open. Once the revision arrives, the old approval no longer works. Each art job has its own Git workspace, and approval commits just the images from that job."
+        },
+        {
+          "heading": "Training from a phone",
+          "text": "We use remote sessions to train style adapters on a local GPU. The Discord controls let us launch configured jobs, check progress and stop at a checkpoint. If the hub restarts, it can find the job again and report the result."
+        }
+      ],
+      "summary": {
+        "Team": "Two co-founders working remotely",
+        "My role": "Co-founder, workflow design and review",
+        "Stack": "Python, Discord, Git worktrees, Claude, Codex, Gemini",
+        "Local AI": "FLUX.2 Klein 4B, ComfyUI, LoRA",
+        "Evaluation": "100 matched pairs, one blind reviewer"
+      },
+      "sections": [
+        {
+          "heading": "How model handoffs work",
+          "items": [
+            "Each project has its own channel and conversation history. We can send a request to a model directly or have Claude hand an art brief to Codex.",
+            "For example, a sprite request carries the project’s style guide. We get a preview in Discord, where either partner can request a revision, approve it or reject it.",
+            "The diagram uses an example request. The real workspace, conversations and project files stay private."
+          ]
+        },
+        {
+          "heading": "What happens when jobs overlap",
+          "items": [
+            "Separate Git worktrees let several art jobs run without writing to the same working files. If an approved change conflicts with a newer one, the hub stops the push and tells us.",
+            "The local runner lets one job at a time claim the GPU. A checkpoint preserves progress so the job can resume in the same run folder.",
+            "The offline test suite uses a stand-in for Codex, simulated Discord messages and a simulated GPU worker. All 36 selected tests passed, including simultaneous approvals, stale revisions and restart recovery."
+          ]
+        },
+        {
+          "heading": "How we compared the LoRA",
+          "items": [
+            "We compared the same FLUX model with and without our style adapter at checkpoint 1,000. Both sides used the same prompt and seed for each of 100 different development briefs.",
+            "The reviewer could prefer either sprite, accept both or reject both. Of the 18 pairs without a winner, 15 were both acceptable and three were both rejected.",
+            "This measures one reviewer’s style preferences for 32 × 32 sprites. It does not establish general model accuracy or how often an asset went into a released game."
+          ]
+        }
+      ]
     },
     {
-     "heading": "FEA",
-     "items": [
-      "Coat hook (personal project): designed a 3D-printed coat hook and redesigned it over 3 versions from SolidWorks Simulation static studies until the printed hook held a jacket.",
-      "Abaqus: homework in Mechanical Engineering Computation & Design, analyzing beams under several load cases."
-     ],
-     "label": "Finite element analysis"
+      "slug": "ai-cost-estimator",
+      "title": "Testing an AI cost estimator",
+      "kind": "Hasbro",
+      "card": "I found two ways the estimator could see the answer.",
+      "meta": "Hasbro / Project engineering / 2026",
+      "lead": "Could we estimate a collectible’s cost before a vendor sent a quote? I built a four-agent workflow with Claude Code and tested it against past projects.",
+      "result": "In one collectible segment, mean error ranged from 6.8% to 7.6% across 29 held-out estimates.",
+      "cover": {
+        "custom": "holdout"
+      },
+      "story": [
+        {
+          "heading": "The answer was in the input",
+          "text": "I found two ways an estimate could look better than it was. The quote library still contained test quotes. A missing cost could also fall back to the very project we were pricing."
+        },
+        {
+          "heading": "Hold out a whole project",
+          "text": "I required a leave-one-project-out test. Each time we estimated an item, its project’s quotes stayed out of the reference set. I also found double-counted tooling costs in 25 records."
+        }
+      ],
+      "summary": {
+        "Role": "Project Engineer Co-op",
+        "Reference set": "109 vendor quotes",
+        "Test set": "29 held-out estimates",
+        "Method": "Leave-one-project-out testing",
+        "Output": "Web app for the costing team"
+      },
+      "sections": [
+        {
+          "heading": "My role and the AI workflow",
+          "items": [
+            "I defined the estimating rules, required a test against held-out projects and checked the outputs. Claude Code wrote most of the scripts.",
+            "A project-engineer agent worked without seeing costs. A separate quality agent checked its work."
+          ]
+        },
+        {
+          "heading": "Where the result applies",
+          "items": [
+            "The reported error applies to one collectible segment. Errors were much higher in two smaller segments, which remained unvalidated.",
+            "Large items such as playsets and vehicles fell outside the study. The error range describes how close estimates came to actual quotes."
+          ]
+        },
+        {
+          "heading": "From test to tool",
+          "items": [
+            "I shared the estimator with the costing team as a web app. The workflow was reused for two other product lines.",
+            "My earlier Power Apps tool priced board games by adding up selected components. This project tested estimates against held-out quotes."
+          ]
+        }
+      ],
+      "images": [],
+      "videos": [],
+      "featured": true,
+      "category": "ai"
+    },
+    {
+      "slug": "vac-tray-study",
+      "title": "Why the trays cracked",
+      "kind": "Hasbro",
+      "card": "The revised game trays passed QA drop tests.",
+      "meta": "Hasbro Games / Project Engineer Co-op",
+      "lead": "Board game inserts were cracking in drop tests. I inspected the damaged PET trays, checked the materials against supplier quotes and analyzed the results from Hasbro QA.",
+      "result": "I traced the cracks to stiff corners and weakened edges, then wrote a new tray standard.",
+      "cover": {
+        "impact": {
+          "label": "Estimated savings",
+          "value": "~$120k",
+          "unit": "per year on one game",
+          "footer": "QA drop tests passed"
+        }
+      },
+      "story": [
+        {
+          "heading": "What changed",
+          "text": "Even the thickest trays we tried could crack. Stiff corners couldn’t flex enough to absorb impact, and decorative patterns weakened the edges."
+        },
+        {
+          "heading": "The new standard",
+          "text": "I recommended larger corner radii and a thinner gauge, with corrugated corner protectors in the shipping carton. Hasbro QA ran the tests. I analyzed the results and wrote design standards for future trays."
+        }
+      ],
+      "summary": {
+        "Problem": "Vacuum-formed game packaging trays were cracking. Find the root cause and a large-scale, cost-effective fix.",
+        "My role": "Project Engineer Co-op, Hasbro (Games, Play-Doh, NERF): assigned the investigation, root cause and fix",
+        "Method": "Hands-on inspection of failed trays, material review from supplier quotes, analysis of Hasbro QA drop-test results",
+        "Result": "New-standard trays passed QA drop tests; estimated ~$120k/year in savings on one title made in the millions"
+      },
+      "sections": [
+        {
+          "heading": "Background",
+          "items": [
+            "Game packaging trays are vacuum-formed PET inserts that sit in the box and hold all of a board game's components.",
+            "Trays from several games were failing, and the goal was a large-scale, cost-effective fix."
+          ]
+        },
+        {
+          "heading": "Failure mode and root cause",
+          "items": [
+            "Failure mode: the trays cracked.",
+            {
+              "text": "Root cause: two things weakened the trays.",
+              "items": [
+                "The corners were too stiff to flex and absorb impact.",
+                "Small decorative patterns on the top of the tray weakened the material around the edges."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How I investigated",
+          "items": [
+            "Inspected every failed tray by hand, touching and flexing it.",
+            "Read the supplier quotes for each product to find out which materials were used.",
+            "Compared the failed trays with each other to find what they had in common.",
+            "Analyzed the results of Hasbro QA's internal drop tests. QA ran the tests; I analyzed the results.",
+            "Reported the findings to management in a detailed PowerPoint presentation."
+          ]
+        },
+        {
+          "heading": "The fix",
+          "items": [
+            "Larger corner radii, so the corners flex more and cushion the components in the box.",
+            "Thinner material: many trays still failed at the maximum #32 gauge, so thicker material was not the answer.",
+            "Corrugated corner protectors in the master cartons, which cost less than thickening the tray material."
+          ]
+        },
+        {
+          "heading": "Result",
+          "items": [
+            "Trays built to the new standard passed Hasbro QA's drop tests.",
+            "Estimated ~$120k/year in savings on one title, a game made in the millions.",
+            "Wrote tray design standards for future Hasbro Games trays."
+          ]
+        },
+        {
+          "heading": "What I learned",
+          "items": [
+            "Working through a root cause analysis, from failed parts to a fix",
+            "Writing reports that compare many different metrics"
+          ]
+        }
+      ],
+      "images": [],
+      "videos": [],
+      "featured": true,
+      "category": "mechanical"
+    },
+    {
+      "slug": "studio-tools",
+      "title": "Games and Pixel Studio",
+      "kind": "MR Studio",
+      "card": "Pick a sprite in a running game, edit it and see the change in place.",
+      "meta": "MR Studio LLC / Co-founder / 2026",
+      "lead": "At MR Studio, my partner and I make games and software. We use AI to prototype and generate artwork, then review what actually ends up on screen.",
+      "result": "I wanted to change a sprite while the game was running. Pixel Studio lets us pick it in the scene, edit it and see the update in place.",
+      "cover": {
+        "image": 0
+      },
+      "story": [
+        {
+          "heading": "Start with the frame on screen",
+          "text": "A sprite can look right in isolation and feel wrong in motion. I wanted to start with the exact frame I was looking at. In Pixel Studio, I can pause the game, click the artwork and open the right sheet in the editor."
+        },
+        {
+          "heading": "A 16-pixel test",
+          "text": "In an automated browser test, the editor opened the bartender’s sprite sheet at the selected frame. After the save, the game refreshed and a file comparison showed exactly the 16 intended pixels had changed."
+        }
+      ],
+      "summary": {
+        "Role": "Co-founder, product direction and workflow design",
+        "Team": "Two partners",
+        "Projects": "Ghost Loop, Beer Maxxing, Pixel Studio",
+        "Tools": "Claude Code, Codex, Git, browser tests"
+      },
+      "sections": [
+        {
+          "heading": "My part in the games",
+          "items": [
+            "For Ghost Loop, I chose the ten-second replay mechanic. When a loop ends, a ghost repeats your last run.",
+            "For Beer Maxxing, I specified details like the can getting more crushed with each sip. I also defined the in-game workflow for selecting and editing artwork."
+          ]
+        },
+        {
+          "heading": "What the team built",
+          "items": [
+            "Our shared Claude Code plugin supports art review, phone layout checks, bug reviews and release checks. Code checks palettes and pixel rules, then a person can review the art in context.",
+            "We use AI coding assistants for implementation and iteration. Pixel Studio itself is a manual editor."
+          ]
+        },
+        {
+          "heading": "Release status",
+          "items": [
+            "Both games shown here are studio projects in development. The examples describe our internal workflow."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/img/ai/pixel-studio.png",
+          "alt": "Pixel Studio with a running game at left and a can sprite open in the editor.",
+          "caption": "Pixel Studio editing a can from Beer Maxxing. The live game view sits to the left of the sprite sheet."
+        },
+        {
+          "src": "assets/img/ai/ghost-loop.jpg",
+          "alt": "Artwork from Ghost Loop, a timed replay game.",
+          "caption": "Ghost Loop / The next run plays alongside a replay of the last one."
+        },
+        {
+          "src": "assets/img/ai/beer-maxxing.jpg",
+          "alt": "Pixel art from Beer Maxxing.",
+          "caption": "Beer Maxxing / A management game set in a pixel-art bar."
+        }
+      ],
+      "videos": [],
+      "external": "https://mrstudio.games/",
+      "featured": true,
+      "category": "ai"
+    },
+    {
+      "slug": "benchpress",
+      "title": "BenchPress folding table",
+      "kind": "University",
+      "card": "Fatigue drove the frame material choice.",
+      "meta": "ME 4550 / Summer 2026",
+      "lead": "Our five-person team designed a picnic table that opens with a hand crank. I modeled the parts in SolidWorks and worked out how repeated loading would affect the frame, brace and joint.",
+      "result": "I chose AISI 1006 steel for the frame based on the fatigue calculation. The full-size design remains untested.",
+      "cover": {
+        "image": 0
+      },
+      "story": [
+        {
+          "heading": "Each time someone sits down",
+          "text": "I modeled a seat load cycling from 0 to 200 lb per person. By symmetry I could analyze one side of the frame. The 45° brace carries 141 lb in that load case."
+        },
+        {
+          "heading": "Choosing the frame steel",
+          "text": "The modified Goodman calculation called for a frame material with at least 32 ksi ultimate strength. Hot-rolled AISI 1006 steel offers 43 ksi. I’d recheck buckling for the aluminum brace before building and load-testing the full frame."
+        }
+      ],
+      "illustration": {
+        "image": 2
+      },
+      "summary": {
+        "Problem": "Design a folding picnic table whose legs fold out with a hand crank and gearbox (no motor).",
+        "Date": "Summer 2026",
+        "Team": "5 students; Prof. Hashemi; report dated 06/04/2026",
+        "My role": "Frame and brace stress and fatigue, frame-to-brace bolt, the team's part CAD and 3D printing",
+        "Design assumptions": "1000 lb total load; target safety factor 2",
+        "Tools": "Hand calculations, SolidWorks, 3D printing"
+      },
+      "sections": [
+        {
+          "heading": "The design",
+          "items": [
+            "A 72 in × 30 in tabletop with two 72 in benches. The legs swing out from the folded position.",
+            "A 6 in hand crank drives a two-stage spur gearbox to raise the legs. Our assumed input force was 5 lbf.",
+            "Design assumptions: at most 1000 lb on the table and benches, and a safety factor of 2."
+          ],
+          "label": "Table and drive"
+        },
+        {
+          "heading": "My part: frame and brace stress (report §2.1)",
+          "items": [
+            "Drew the free-body diagrams of the bench frame and its 45° brace. Each side of the frame carries one 200 lb point load; I analyzed one side by symmetry.",
+            {
+              "text": "Brace: a 1 in × 0.125 in bar at 45°, treated as a two-force member.",
+              "items": [
+                "Brace force F_BD = 100 / sin 45° = 141.42 lb; axial stress 1131.4 psi."
+              ]
+            },
+            {
+              "text": "Frame: a hollow steel tube, 2 in OD and 1.875 in ID.",
+              "items": [
+                "Combined axial (526.3 psi) and bending stress from the brace (5036.5 psi) gives a required Sy of 11,125.6 psi at SF 2."
+              ]
+            },
+            "The report's brace buckling check is not shown here: it used steel's modulus for what became an aluminum brace. See \"What I'd check next\"."
+          ],
+          "label": "Frame and brace stress"
+        },
+        {
+          "heading": "My part: fatigue and material selection (report §2.2)",
+          "items": [
+            "Load case: people sitting down and standing up, so the load cycles 0 → 200 lb per person. Designed for infinite life.",
+            "Applied Marin factors to the endurance limit and used the modified Goodman criterion with n = 2.",
+            "The required ultimate strengths were 5,551 psi for the brace and 32,047 psi for the frame. Fatigue governed the frame material choice.",
+            "Selected AISI 1006 hot-rolled steel for the frame (Sut 43 ksi, Sy 24 ksi) and 2017-O aluminum for the brace (Sut 26 ksi, Sy 10 ksi); the brace material was chosen on fatigue alone."
+          ],
+          "label": "Fatigue and material choice"
+        },
+        {
+          "heading": "My part: frame-to-brace bolt (report §3.3)",
+          "items": [
+            "A 1/4 in-28 UNF bolt in pure shear carries the 141.42 lb brace force. I sized its length (2.25 in) and thread length from the grip.",
+            "Shear stress 4338 psi. A Grade 5 bolt gives a safety factor of 12.24, far more than needed.",
+            "Downgraded to Grade 1 (n = 4.8), which still clears the SF 2 target and costs less."
+          ],
+          "label": "Frame-to-brace bolt"
+        },
+        {
+          "heading": "My part: CAD and 3D printing",
+          "items": [
+            "Modeled the team's SolidWorks parts and assemblies: bench arm, table arm, tabletop, bench seat and the scaled full assembly (146.9 × 58.9 × 88 mm, 7 parts).",
+            "Did all the 3D printing: a test arm, test cylinders and arm caps in several sizes. The v2 table arm opened the pivot bore from Ø7 to Ø8 mm."
+          ],
+          "label": "CAD and test prints"
+        },
+        {
+          "heading": "Team work (not my sections)",
+          "items": [
+            "Teammates designed the hand-crank 2-stage gearbox (12T → 60T spur stages), sized the tabletop and bench seats, and checked the welds and the tabletop bolts."
+          ],
+          "label": "Teammates’ contributions"
+        },
+        {
+          "heading": "What I'd check next",
+          "items": [
+            "Redo the buckling check with the stiffness of the chosen 2017-O aluminum brace. The original calculation used the modulus of steel. I would revisit the cross section or material before building the frame.",
+            "Build and load-test a full-size frame and brace. We printed small parts to check fit, but never built or tested a full table."
+          ],
+          "label": "What I’d check next"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/img/cad/table/table_FullAssembly_iso.png",
+          "alt": "SolidWorks isometric of the scaled picnic table folded flat, with the bench seats and arms stowed under the tabletop",
+          "caption": "My scaled SolidWorks assembly in the folded position. The benches and arms stow under the tabletop."
+        },
+        {
+          "src": "assets/img/cad/table/table_Assem1_iso.png",
+          "alt": "SolidWorks isometric of the tabletop and v2 folding arms, with no bench seats attached",
+          "caption": "Tabletop with the v2 folding arms, without the bench seats"
+        },
+        {
+          "src": "assets/img/benchpress/fbd_bench_frame_with_brace.png",
+          "alt": "Free-body diagram of the bench frame: 100 lb loads at C and D, 45-degree braces, 200 lb reaction at A, 9 in and 9 in spans",
+          "caption": "Free-body diagram of the bench frame and brace. These loads are design assumptions."
+        },
+        {
+          "src": "assets/img/benchpress/fbd_brace_two_force_member.png",
+          "alt": "Free-body diagram of brace BD as a two-force member, with the force balance at joint D",
+          "caption": "Brace BD as a two-force member and the joint D force balance"
+        },
+        {
+          "src": "assets/img/benchpress/fbd_vertical_bench_frame.png",
+          "alt": "Free-body diagram of the vertical frame member AC with forces FCD and FBD",
+          "caption": "FBD of the vertical frame member"
+        },
+        {
+          "src": "assets/img/benchpress/bolt_frame_to_brace_shear.png",
+          "alt": "Sketch of the brace bolted to the frame, with the 141.42 lb brace force acting on the bolt",
+          "caption": "Frame-to-brace bolt in shear, F_BD = 141.42 lb (my §3.3)"
+        }
+      ],
+      "videos": [],
+      "featured": true,
+      "category": "mechanical"
+    },
+    {
+      "slug": "interview-practice",
+      "title": "AI interview practice",
+      "kind": "Personal",
+      "card": "A voice coach that scores the reasoning behind an answer.",
+      "meta": "Personal software / 2026",
+      "lead": "When I practiced engineering interviews, I could get the right number and still give a bad explanation. I wanted feedback on the steps I skipped.",
+      "result": "I built a voice practice app with follow-up questions and a five-part rubric. I can revisit weak topics across sessions.",
+      "cover": {
+        "custom": "rubric"
+      },
+      "story": [
+        {
+          "heading": "A question that changes",
+          "text": "I can answer by voice or text. In a mock interview, the next question can change one condition, like the material of a part, to check whether I understand the reasoning."
+        },
+        {
+          "heading": "Feedback I can revisit",
+          "text": "The app sends the question, my answer and a rubric to Claude Code. It asks for structured feedback so I can compare attempts by topic and see what to practice next."
+        }
+      ],
+      "summary": {
+        "Role": "Personal project with AI-assisted coding",
+        "Interface": "Browser speech recognition and text",
+        "Backend": "Local Python server and Claude Code",
+        "Scoring": "Five categories, ten points",
+        "History": "Local attempt and scorecard files"
+      },
+      "sections": [
+        {
+          "heading": "How a score works",
+          "items": [
+            "Correctness and coverage carry three points each. Reasoning carries two. Structure and honesty each carry one.",
+            "The rubric caps the score for major physics errors and flags unsupported claims about prior work."
+          ]
+        },
+        {
+          "heading": "Data and limitations",
+          "items": [
+            "The web app runs locally. It sends prompts to Claude through the CLI. The example on this page uses fixed sample text and sends nothing.",
+            "A score is practice feedback. A human still needs to check the physics and any assumptions in the answer."
+          ]
+        }
+      ],
+      "images": [],
+      "videos": [],
+      "featured": false,
+      "category": "ai"
+    },
+    {
+      "slug": "robotic-treasure-chest",
+      "title": "Robotic treasure chest",
+      "kind": "Personal",
+      "card": "Three builds to open the lid on cue.",
+      "meta": "Personal build / Dec 2025 – Jan 2026",
+      "lead": "I wanted a printed desk toy that opened in time with a melody. A string made the lid snap open, so I tried a pair of gears on the hinge.",
+      "result": "The servo opens the lid in sync with a piezo buzzer.",
+      "cover": {
+        "video": 0
+      },
+      "story": [
+        {
+          "heading": "How the gears redirect motion",
+          "text": "The servo drives one bevel gear. The second sits on the hinge, turning the axis of rotation through 90 degrees. The two gears have the same tooth count."
+        },
+        {
+          "heading": "Three tries at a hinge",
+          "text": "The first lid snapped up as string tension built. My second design used bevel gears, but the assembly broke during adjustment. On the third build, I changed the hinge fit to make assembly easier and reduce stress on the gears."
+        }
+      ],
+      "illustration": {
+        "image": 0
+      },
+      "summary": {
+        "Problem": "Design a fully 3D-printed storage chest with Arduino electronics to make an interactive desk toy.",
+        "Date": "Dec 2025 – Jan 2026",
+        "My role": "Personal project: mechanism design, CAD, printing, electronics and Arduino code",
+        "Size": "70 × 75 × 67 mm closed",
+        "Tools": "SolidWorks, 3D printing, Arduino C++, servo motor, piezo buzzer",
+        "Result": "Working desk toy whose custom gear assembly opens the chest in sync with the classic Legend of Zelda tune"
+      },
+      "sections": [
+        {
+          "heading": "Mechanism iterations",
+          "items": [
+            {
+              "text": "Brainstormed and prototyped several opening mechanisms based on the Arduino components available.",
+              "items": [
+                "First iteration: a servo with a custom spool tensioned a string from inside the chest. The lid could not open at different speeds; it only opened rapidly once enough tension built up.",
+                "Second iteration: custom bevel gears driven by the servo, attached to the back of the chest near the hinge. This allowed more dynamic movement, but the assembly was too fragile and broke during adjustments.",
+                "Third iteration: improved tolerances and hinge design for easier installation and lower stress on the gears and hinges."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Specs (from the final CAD)",
+          "items": [
+            "Overall: 70 × 75 × 67 mm with the lid closed; 5 parts (base, lid, servo and two gears).",
+            "Drive: the servo turns a pair of 12-tooth straight bevel gears with 45° cones (a 1:1 miter pair at 90°, Ø16.1 mm). The second gear sits on the lid's hinge axis, so the servo rotates the lid directly.",
+            "Hinge: Ø3.8 mm pins on the lid sit in Ø4.0 mm open hooks on the base (0.2 mm diametral clearance), replacing the first version's separate bolt.",
+            "Walls: 2.0 mm lid shell and 2.0 mm base walls."
+          ]
+        },
+        {
+          "heading": "Bevel gear versions (CAD)",
+          "items": [
+            "v1: Ø12 × 4 mm gear with 23.6° / 33.3° tooth cones and a Ø4.0 mm bore.",
+            "v2: grown to Ø16.1 × 6.5 mm with 45° cones, so the two identical gears form a true 1:1 pair at 90°; bore opened to Ø4.5 mm.",
+            "Final assembly: a no-bore version of the v2 gear."
+          ]
+        },
+        {
+          "heading": "Electronics & code",
+          "items": [
+            "Added a piezo buzzer that plays a song in sync with the opening motion of the chest.",
+            {
+              "text": "Wrote Arduino code that translates strings into musical notes for the piezo buzzer.",
+              "items": [
+                "Converts strings like \"C4\" into the correct integer frequency based on A440 tuning."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Result",
+          "items": [
+            "Fully functional desk toy (see the demo video) that uses a custom gear assembly to open the chest in sync with the classic tune from The Legend of Zelda."
+          ]
+        },
+        {
+          "heading": "What I learned",
+          "items": [
+            "Designing custom bevel gears",
+            "Creating dynamic assemblies with multiple moving parts in SolidWorks",
+            "Programming servo motors and piezo buzzers in Arduino C++"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/img/robotic-treasure-chest/02_IMG_4542_edited.jpg",
+          "alt": "Three printed treasure chest prototypes side by side with their gear parts",
+          "caption": "Three printed builds, from a string and spool on the left to the final bevel gears on the right."
+        },
+        {
+          "src": "assets/img/cad/chest/chest_assembly_iso.png",
+          "alt": "SolidWorks isometric of the closed treasure chest with the bevel gear pair visible at the back corner",
+          "caption": "Final assembly, isometric, lid closed"
+        },
+        {
+          "src": "assets/img/cad/chest/chest_assembly_iso_rear.png",
+          "alt": "Rear isometric of the chest showing the servo, the two bevel gears and the lid hinge shaft",
+          "caption": "Rear view: servo, 1:1 bevel gear pair and lid hinge shaft"
+        },
+        {
+          "src": "assets/img/cad/chest/chest_section_gear_mesh.png",
+          "alt": "Section view through both gear axes showing two 45-degree bevel gears meeting at a right angle",
+          "caption": "Section through both gear axes: 45° miter gears at 90°, lid hinge shaft (left) and servo (bottom)"
+        },
+        {
+          "src": "assets/img/cad/chest/chest_bevel_gear_closeup.png",
+          "alt": "Close-up of two meshing 12-tooth bevel gears",
+          "caption": "The two 12-tooth bevel gears (Ø16.1 mm)"
+        },
+        {
+          "src": "assets/img/robotic-treasure-chest/03_ZeldaChestAssembly.jpg",
+          "alt": "SolidWorks render of the treasure chest with the servo and bevel gears mounted at the hinge",
+          "caption": "Full CAD assembly"
+        },
+        {
+          "src": "assets/img/robotic-treasure-chest/01_IMG_4558_2.jpeg",
+          "alt": "First printed chest, opened, showing the spool mechanism inside",
+          "caption": "Original design with spool"
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/video/robotic-treasure-chest-1.mp4",
+          "poster": "assets/img/robotic-treasure-chest/video1_poster.jpg",
+          "title": "A servo raises the lid in sync with a piezo melody.",
+          "label": "The lid opens to reveal coins, then closes again."
+        }
+      ],
+      "featured": false,
+      "category": "mechanical"
+    },
+    {
+      "slug": "cost-estimation-tool",
+      "title": "Game cost estimator",
+      "kind": "Hasbro",
+      "card": "A Power Apps tool cut a typical estimate from an hour to five minutes.",
+      "meta": "Hasbro Games / Project Engineer Co-op",
+      "lead": "To price a new game, engineers looked up components in past quotes. I built a tool that lets them choose the parts from a list and see the estimated cost as they go.",
+      "result": "All four games engineers used the tool.",
+      "cover": {
+        "impact": {
+          "label": "Typical estimate",
+          "value": "~5 min",
+          "unit": "down from about an hour",
+          "footer": "4 engineers used it"
+        }
+      },
+      "story": [
+        {
+          "heading": "A library of parts",
+          "text": "I used Power Query to break supplier quotes into individual components and stored the reference costs in SharePoint. A deck of 52 cards became a reusable item."
+        },
+        {
+          "heading": "From a list to an estimate",
+          "text": "In Power Apps, engineers pick the components they need. The tool fills in the costs and produces a table they can take straight to a project meeting."
+        }
+      ],
+      "summary": {
+        "Problem": "Give Hasbro games engineers a standard tool to make accurate board-game cost estimates in less time.",
+        "My role": "Project Engineer Co-op, Hasbro (Games, Play-Doh, NERF); built on my own initiative",
+        "Users": "4 games engineers",
+        "Tools": "Excel, Power Apps, Power Automate, Power Query, SharePoint",
+        "Result": "A typical estimate went from about an hour to about 5 minutes"
+      },
+      "sections": [
+        {
+          "heading": "Objective",
+          "items": [
+            "Speed up reference costing: pricing a new board game from the costs of items in existing quotes."
+          ]
+        },
+        {
+          "heading": "How it works",
+          "items": [
+            "Quote library: the tool reads a library of existing quotes.",
+            "Analysis: it analyzes the quote data and breaks it down into individual items.",
+            "Cost database: it uploads each item to a cost database on SharePoint.",
+            "Estimate: the engineer picks items from dropdowns, such as \"deck of 52 cards\" or \"10 × 10 game board\", and the costs fill in automatically.",
+            "The final output table is in a project-ready format to share with team members in scrum and gate meetings.",
+            "Presented the final working version to employees and leadership from multiple departments at a monthly ToyBox meeting."
+          ]
+        },
+        {
+          "heading": "Result",
+          "items": [
+            "All 4 games engineers used the tool. A typical estimate went from about an hour to about 5 minutes.",
+            "It also gives a more accurate starting cost, which should mean fewer re-estimates and firmer footing when pushing back on vendor quotes."
+          ]
+        },
+        {
+          "heading": "What I learned",
+          "items": [
+            "Building user-focused Power Apps",
+            "Developing Power Automate flows and Power Query scripts",
+            "Creating accurate cost estimates from a database of reference costs",
+            "Creating SharePoint sites with dynamic lists for large datasets",
+            "Advanced Excel formulas, data spills and data validation"
+          ]
+        }
+      ],
+      "images": [],
+      "videos": [],
+      "featured": false,
+      "category": "software"
+    },
+    {
+      "slug": "epic-project",
+      "title": "EPIC toy concept",
+      "kind": "Hasbro",
+      "card": "I led a five-person team from concept to a working prototype.",
+      "meta": "Hasbro Games / Team lead",
+      "lead": "I led a team of five co-ops in developing a toy concept. I designed the spring-driven slide and reworked the printed parts to fit the electronics.",
+      "result": "We demonstrated a working prototype to senior leadership.",
+      "cover": {
+        "impact": {
+          "label": "Co-op team",
+          "value": "5 people",
+          "unit": "from initial concept to pitch",
+          "footer": "Working PLA prototype"
+        }
+      },
+      "story": [
+        {
+          "heading": "A spring-driven slide",
+          "text": "I used a rack and pinion to move the slide and expose a slot for a microswitch key. Spring force drove the mechanism, so it needed no motor."
+        },
+        {
+          "heading": "Taking the idea to a pitch",
+          "text": "I ran weekly meetings and took feedback from each design review into the next build. We presented the prototype in character, along with a video and the cost breakdown."
+        }
+      ],
+      "summary": {
+        "Problem": "Design and prototype a new toy concept from the ground up, using electronics and internal mechanisms.",
+        "Team": "5 co-ops; I led the team",
+        "My role": "Team lead; designed the rack-and-pinion slide mechanism and reworked the CAD to package electronics from torn-down products",
+        "Tools": "SolidWorks, 3D printing (PLA), product teardowns, cost estimation",
+        "Result": "Concept, functional prototype and pitch presented to Hasbro senior leadership; well received, not pursued yet"
+      },
+      "intro": "I can share my role and design process here. The product images and details of the concept are confidential.",
+      "sections": [
+        {
+          "heading": "Objective",
+          "items": [
+            "Design and prototype a unique, innovative toy concept from the ground up that uses electronic components and internal physical mechanisms."
+          ]
+        },
+        {
+          "heading": "Engineering",
+          "items": [
+            "Designed a rack-and-pinion system that slides part of a gauntlet out to expose a slot for a microswitch key.",
+            "The mechanisms are spring-driven; the prototype has no motors.",
+            "Modeled the parts in SolidWorks and 3D printed functional prototypes in PLA.",
+            "Took apart existing products that had features we wanted and adjusted the CAD model so their electronics fit inside our prototype.",
+            "Created cost estimates with detailed breakdowns of material, labor and markup costs."
+          ]
+        },
+        {
+          "heading": "Leading the team",
+          "items": [
+            "Led the 5-person co-op team and ran weekly scrum meetings to review progress and plan development.",
+            "Brainstormed story-driven play patterns for several potential IPs.",
+            "Networked with employees across the company for advice on improving the product and applying toyetic design principles.",
+            "Presented progress to leadership in multiple Stage Gate meetings and folded their feedback into later design iterations.",
+            "Presented the final concept with a functional prototype, sizzle video and PowerPoint deck to senior leadership, presenting in character for extra immersion."
+          ]
+        },
+        {
+          "heading": "Result",
+          "items": [
+            "The concept was well received by Hasbro leadership. It has not been taken further yet."
+          ]
+        },
+        {
+          "heading": "What I learned",
+          "items": [
+            "Running weekly scrum meetings",
+            "Creating detailed cost estimates throughout the product development cycle",
+            "Creating entertaining and engaging presentations",
+            "Designing products with a focus on consumer identity",
+            "Communicating with leadership and senior managers"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/img/epic-project/01_IMG_4230.jpeg",
+          "alt": "Robert wearing a Spider-Man mask",
+          "caption": "Getting into character for the final pitch."
+        }
+      ],
+      "videos": [],
+      "featured": false,
+      "category": "mechanical"
+    },
+    {
+      "slug": "micro-supercapacitor-capstone",
+      "title": "Flexible micro-supercapacitors",
+      "kind": "University",
+      "card": "I’m the technical lead on a six-person capstone. Design in progress.",
+      "meta": "Senior capstone / Spring 2026 – Spring 2027",
+      "lead": "Our team is designing a small energy storage device that can bend with a wearable. As technical lead, I check calculations and review designs for a team of six.",
+      "result": "We’ve selected the materials. Fabrication and testing are planned for spring 2027.",
+      "cover": {
+        "image": 6
+      },
+      "story": [
+        {
+          "heading": "What needs to bend",
+          "text": "I compared electrode materials, electrolytes and substrates with the team. We chose carbon nanotube electrodes, a gel electrolyte and a thin Kapton or PET substrate."
+        },
+        {
+          "heading": "Keeping the electrolyte contained",
+          "text": "In our ethics memo, I flagged leakage as a risk for a wearable device. The design pairs a gel electrolyte with a flexible protective layer. We still need to test how the device behaves as it bends."
+        }
+      ],
+      "illustration": {
+        "image": 2
+      },
+      "summary": {
+        "Problem": "Make a micro-scale, mechanically flexible supercapacitor for wearable and implantable devices.",
+        "Date": "Spring 2026 – Spring 2027",
+        "Team": "Team 13 \"Micro Charge\": 6 students; advisor Prof. Yung Joon Jung",
+        "My role": "Technical lead (team charter): check calculations and verify designs",
+        "Status": "Research and design done; nothing fabricated yet. Fabrication and testing in Capstone 2"
+      },
+      "sections": [
+        {
+          "heading": "Problem",
+          "items": [
+            "Supercapacitors charge almost instantly and store far more energy than ordinary capacitors, but they are bulky and rigid. A micro-scale, flexible version could power implantable, wearable and compact devices.",
+            "Example use case: a smaller, flexible continuous glucose monitor patch. Current monitors are rigid and roughly the size of a walnut."
+          ]
+        },
+        {
+          "heading": "My role",
+          "items": [
+            "Technical lead, as defined in the team charter: responsible for checking calculations and verifying that designs are valid.",
+            "As technical lead, I assigned two teammates to cleanroom and dip-coating training so they can fabricate the prototypes. I do not do cleanroom work myself.",
+            "My research topic: which materials are used in supercapacitors today, and why (activated-carbon pore size, carbon nanotubes, graphene, MXene, and aqueous, organic and gel electrolytes)."
+          ]
+        },
+        {
+          "heading": "Material selection",
+          "items": [
+            "Compared electrode, electrolyte and substrate candidates on surface area, conductivity, flexibility, leakage, cost and ease of getting them, then discussed them with the advisor.",
+            "Selected design: carbon-nanotube (CNT) electrodes, a PVA gel electrolyte based on phosphoric or sulfuric acid, and a Kapton or PET film as the flexible substrate. CNTs were also already available in the lab.",
+            "We dropped MXene because it oxidizes easily and is hard to obtain. We chose a gel electrolyte to reduce the risk of leakage."
+          ]
+        },
+        {
+          "heading": "Planned process",
+          "items": [
+            "Kapton on a silicon carrier wafer → positive photoresist → UV exposure through the lab's existing interdigitated finger masks (10, 20, 50 and 200 µm) → CNT dip or spray coating → lift-off → gel electrolyte and metal terminals → protective encapsulation.",
+            "Testing (Spring 2027): capacitor performance and flexibility. The detailed test plan will be set next semester; the team's slides list cyclic voltammetry, charge/discharge, impedance spectroscopy, microscope checks for short circuits and bending fatigue as candidates."
+          ]
+        },
+        {
+          "heading": "Ethics: chemical leakage",
+          "items": [
+            "I wrote the ethical-issues section of the team's Ethics and Impact memo. I named preventing chemical leakage as the top safety duty for a device worn on or in the body.",
+            "This supports the solid gel electrolyte and the protective encapsulation layer in the design."
+          ],
+          "label": "Leakage risk"
+        },
+        {
+          "heading": "Timeline",
+          "items": [
+            "Capstone 1 (May–Jun 2026, done): problem statement, team charter, literature research, advisor presentation, Ethics and Impact memo, and final presentation.",
+            "Capstone 2 (Jan–Apr 2027, planned): lab, cleanroom, dip-coating and photolithography training; BOM and material orders; initial prototype; characterization; iterative prototypes; final report and presentation.",
+            "This page will be updated when there are test results."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/img/capstone/micro-charge-logo.png",
+          "alt": "Team Micro Charge logo: a chip outline with negative and positive electrodes, and the words MICRO CHARGE",
+          "caption": "Team Micro Charge, MEIE senior capstone Team 13 (Northeastern University, 2026–2027)."
+        },
+        {
+          "src": "assets/img/capstone/interdigitated-electrode-layout.png",
+          "alt": "Top-view schematic of interlocking carbon-nanotube finger electrodes on a flexible orange film, with gold + and − pads and a gel electrolyte area",
+          "caption": "Planned device concept: in-plane interdigitated CNT electrodes on Kapton/PET under a PVA-acid gel electrolyte. Redrawn illustrative schematic, not to scale; the lab's existing masks offer 10, 20, 50 and 200 µm finger patterns."
+        },
+        {
+          "src": "assets/img/capstone/material-selection-matrix.png",
+          "alt": "Table comparing activated carbon, carbon nanotubes, graphene and MXene electrodes, aqueous, organic and gel electrolytes, and Kapton/PET substrates, with selected options highlighted green",
+          "caption": "Our qualitative comparison of electrode, electrolyte and substrate options, redrawn from the team’s slides and notes."
+        },
+        {
+          "src": "assets/img/capstone/quantitative-goals-table.png",
+          "alt": "Table of typical supercapacitor values: capacitance 1 F – 3,000 F, impedance 0.01–150 mΩ, ~2.5–2.7 V, 5-10 seconds charge/discharge, ~1M cycles",
+          "caption": "Quantitative goals: typical supercapacitor benchmarks the flexible MSC should at least match. Targets, not measured results. Redrawn from the Capstone 1 final presentation (slide 5), whose original table was not readable."
+        },
+        {
+          "src": "assets/img/capstone/slide-solution-approach.png",
+          "alt": "Presentation slide showing four steps: flexible substrate roll, photolithography (light, reticle mask, lens, wafer), carbon nanotube deposition equipment, and an electrode-coating glovebox",
+          "caption": "Solution approach slide from the team's Capstone 1 final presentation: flexible substrate → photolithography → CNT deposition → electrode coating."
+        },
+        {
+          "src": "assets/img/capstone/fabrication-process-flow.png",
+          "alt": "Eight cross-section panels: Kapton on silicon, photoresist spin-coat, UV exposure through a finger mask, development, CNT deposition, lift-off, gel electrolyte with metal terminals, and encapsulation",
+          "caption": "Planned fabrication sequence for Spring 2027, redrawn from the final-presentation speaker notes. Schematic only; no device has been fabricated yet."
+        },
+        {
+          "src": "assets/img/capstone/flexible-substrate-encapsulation-concept.png",
+          "alt": "Exploded illustration of a micro-supercapacitor chip between two flexible orange substrate layers",
+          "caption": "Our encapsulation concept places the device between flexible protective layers. This is a design illustration."
+        },
+        {
+          "src": "assets/img/capstone/capstone1-gantt-summer2026.png",
+          "alt": "Gantt chart from May 11 to June 17, 2026 with research, presentation, literature review and report tasks; critical path in red",
+          "caption": "Capstone 1 schedule (Summer 2026, completed). Critical path: memo & Gantt → advisor background presentation → draft literature review → written report. Redrawn from the team's Gantt chart.xlsx."
+        },
+        {
+          "src": "assets/img/capstone/capstone2-gantt-spring2027.png",
+          "alt": "Gantt chart from January 4 to April 23, 2027 with lab trainings, BOM and ordering, prototyping and characterization cycles, and the final report and presentation",
+          "caption": "Capstone 2 plan (Spring 2027): trainings → materials → initial prototype → characterization → iterative prototypes → final presentation. Redrawn from the team's Capstone 2 Gantt chart.xlsx."
+        }
+      ],
+      "videos": [],
+      "featured": false,
+      "category": "mechanical"
+    },
+    {
+      "slug": "guitar-capo",
+      "title": "Printed guitar capo",
+      "kind": "Personal",
+      "card": "Four attempts at a clamp for a changing neck profile.",
+      "meta": "Personal build / Jan 2026",
+      "lead": "My guitar neck gets thicker as you move up the fretboard. I wanted a printed clamp that would press the strings down at more than one fret.",
+      "result": "The fourth print has a working hinge and ratchet. The fit is still rough.",
+      "cover": {
+        "image": 3
+      },
+      "story": [
+        {
+          "heading": "Uneven string pressure",
+          "text": "The first two designs used rubber bands. The bar bent under load, so the pressure across the strings was uneven. I switched to a lever and a ratchet."
+        },
+        {
+          "heading": "Printing a moving joint",
+          "text": "The third design fused at the hinge and only fit the first fret. I adjusted the dimensions by trial and error. It took seven CAD versions to get to the four physical builds shown here."
+        }
+      ],
+      "illustration": {
+        "image": 1
+      },
+      "summary": {
+        "Problem": "Make a 3D-printed capo for an acoustic guitar that works at more than one fret.",
+        "Date": "Jan 2026",
+        "My role": "Personal project: design, printing and testing",
+        "Tools": "SolidWorks, 3D printing",
+        "Result": "Fourth version has a working print-in-place hinge and ratchet. It works, but only roughly."
+      },
+      "sections": [
+        {
+          "heading": "Approach",
+          "items": [
+            "Measured the fretboard at several points, since the neck gets thicker further up.",
+            "Commercial capos use metal torsion springs. A plastic print needed a different way to apply pressure.",
+            "I did no calculations. It was trial and error: I changed dimensions between prints until it roughly worked."
+          ]
+        },
+        {
+          "heading": "Iterations",
+          "items": [
+            "1: two pieces with rubber bands and a flat bar. Hard to attach, and the bar bent, so the middle strings did not sound right.",
+            "2: one-piece clip with a rubber band. Easier to attach, but the bar still bent.",
+            "3: lever arm on a print-in-place hinge with a ratchet. The hinge fused, and it only fit the first fret.",
+            "4: the hinge and ratchet work, and it is easy to attach.",
+            "The design went through 7 CAD versions in SolidWorks (v1–v6 and v8)."
+          ]
+        },
+        {
+          "heading": "What I learned",
+          "items": [
+            "Designing print-in-place hinges and a ratchet in SolidWorks",
+            "The importance of accounting for deflection in designs"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/img/guitar-capo/05_GuitarCapoAssembly.jpg",
+          "alt": "SolidWorks render of the one-piece capo: U-shaped clamp with a lever arm on a hinge",
+          "caption": "Full CAD assembly"
+        },
+        {
+          "src": "assets/img/guitar-capo/06_GuitarCapoAssembly_SectionView1.jpg",
+          "alt": "Section view of the capo assembly cut through the print-in-place hinge",
+          "caption": "Section through the print-in-place hinge in SolidWorks."
+        },
+        {
+          "src": "assets/img/guitar-capo/07_GuitarCapoAssembly_SectionView2.jpg",
+          "alt": "Second section view of the capo's print-in-place hinge",
+          "caption": "Print-in-place hinge, second section view"
+        },
+        {
+          "src": "assets/img/guitar-capo/04_IMG_4530_edited_edited.jpg",
+          "alt": "All capo prototypes lined up in order on a wooden table",
+          "caption": "The four physical prototypes, from the flat bar to the hinged ratchet."
+        },
+        {
+          "src": "assets/img/guitar-capo/01_IMG_4578.jpeg",
+          "alt": "First capo prototype, a flat bar held with rubber bands, mounted on a guitar neck",
+          "caption": "Initial design"
+        },
+        {
+          "src": "assets/img/guitar-capo/02_IMG_4535.jpeg",
+          "alt": "Third capo prototype held in hand, with the hinge fused shut",
+          "caption": "Third design with fused hinge"
+        },
+        {
+          "src": "assets/img/guitar-capo/03_IMG_4539.jpeg",
+          "alt": "Final capo prototype held in hand with a working hinge",
+          "caption": "Final design with functional hinge"
+        },
+        {
+          "src": "assets/img/cad/other/guitar_capo.png",
+          "alt": "SolidWorks isometric of the capo assembly: a curved clamp band with a ratchet",
+          "caption": "Ratchet and clamp band. The two-part assembly measures 64 × 10 × 60 mm."
+        }
+      ],
+      "videos": [],
+      "featured": false,
+      "category": "mechanical"
+    },
+    {
+      "slug": "sponge-holder",
+      "title": "Draining sponge holder",
+      "kind": "Personal",
+      "card": "A countertop hook keeps the basin in place.",
+      "meta": "Personal build / Dec 2025 – Jan 2026",
+      "lead": "I wanted the sponge to drain directly into the sink. My first print slid around the counter and left too little room to pick the sponge up.",
+      "result": "A bigger basin and a hook over the counter edge kept the drain where it belonged.",
+      "cover": {
+        "video": 1
+      },
+      "story": [
+        {
+          "heading": "A loose first fit",
+          "text": "On the first version, the whole holder could move when I pulled on the sponge. I widened the basin to leave room for my fingers."
+        },
+        {
+          "heading": "A hook and a material change",
+          "text": "The new hook wraps around the countertop. I printed the early shapes in PLA for speed and used PETG for the final part because it handles water and heat better."
+        }
+      ],
+      "illustration": {
+        "video": 0
+      },
+      "summary": {
+        "Problem": "Design a 3D-printed sponge holder with a working drainage system that is convenient to use.",
+        "Date": "Dec 2025 – Jan 2026",
+        "Tools": "SolidWorks, 3D printing (PLA, PETG)",
+        "Result": "Easy-to-use holder that drains directly into the sink without leaving water on the counter"
+      },
+      "sections": [
+        {
+          "heading": "Design process",
+          "items": [
+            "Measured the sponge and used the dimensions to create a 3D model in SolidWorks.",
+            {
+              "text": "Printed models in two materials, PETG and PLA.",
+              "items": [
+                "PETG has better temperature and water resistance, so it is the better material for the final product.",
+                "PLA prints much faster but does not handle long-term water exposure. It is best for quick prototypes here."
+              ]
+            },
+            {
+              "text": "Iterated on the first model to improve performance.",
+              "items": [
+                "Increased the size of the basin to make the sponge easier to remove.",
+                "Added a hook that wraps around the edge of the counter so the holder does not move and water does not spill."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Result",
+          "items": [
+            "A functional, easy-to-use sponge holder that drains directly into my sink without leaving water on the counter."
+          ]
+        },
+        {
+          "heading": "What I learned",
+          "items": [
+            "Drafting curved surfaces for drainage in SolidWorks",
+            "Differences between PETG and PLA filament for 3D printing"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/img/sponge-holder/01_IMG_4523.jpeg",
+          "alt": "First sponge holder prototype in white with a yellow sponge, on the counter next to the sink",
+          "caption": "Design iterations: first version"
+        },
+        {
+          "src": "assets/img/sponge-holder/02_IMG_4528.jpeg",
+          "alt": "Final green sponge holder with a larger basin, hooked over the counter edge above the sink",
+          "caption": "Design iterations: final version"
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/video/sponge-holder-1.mp4",
+          "poster": "assets/img/sponge-holder/video1_poster.jpg",
+          "title": "The first basin slides as I move it along the counter.",
+          "label": "Original holder with a tight fit around the sponge."
+        },
+        {
+          "src": "assets/video/sponge-holder-2.mp4",
+          "poster": "assets/img/sponge-holder/video2_poster.jpg",
+          "title": "The final holder hooks over the edge of the sink.",
+          "label": "Removing and replacing the sponge in the green PETG basin."
+        }
+      ],
+      "share_image": 1,
+      "featured": false,
+      "category": "mechanical"
+    },
+    {
+      "slug": "custom-shower-installation",
+      "title": "Custom shower",
+      "kind": "Personal",
+      "card": "I built the shower from framing to tile.",
+      "meta": "Personal build / 2022",
+      "lead": "I installed a residential shower myself. The work included framing the bench, routing the plumbing, shaping the mortar bed and cutting tile around a recessed shelf.",
+      "result": "I built a screed jig from 2×4s to control the slope toward the drain.",
+      "cover": {
+        "image": 0
+      },
+      "story": [
+        {
+          "heading": "Planning the corners",
+          "text": "Before placing the mortar, I worked out how to fold and cut the PVC liner around the corners with as few penetrations as possible."
+        },
+        {
+          "heading": "Fitting tile around the shelf",
+          "text": "I cut cement board to fit the recess, then cut the tiles with a wet saw. A laser level and spacers kept the courses aligned across the walls and bench."
+        }
+      ],
+      "illustration": {
+        "image": 2
+      },
+      "summary": {
+        "Problem": "Design and install a fully tiled shower to the Massachusetts plumbing code (2022).",
+        "Date": "2022",
+        "My role": "Did all of the work myself",
+        "Tools": "Circular saw, table saw, jig saw, chop saw, hand saws, hammer drill, impact driver, orbital and belt sanders, wet saw, laser level",
+        "Result": "A functional shower built to code, ready for use in a residential property"
+      },
+      "sections": [
+        {
+          "heading": "Process",
+          "items": [
+            "Researched the Massachusetts plumbing code in effect in 2022 and the relevant building codes to inform the design.",
+            "Installed the P-trap, vent pipe, shower valve, PEX supply lines and the other code-required components of the shower's plumbing.",
+            {
+              "text": "Built the structural framing with 2x4s and plywood.",
+              "items": [
+                "Tools used: circular saw, table saw, jig saw, chop saw, hammer drill, impact driver, orbital sander."
+              ]
+            },
+            "Installed the insulation, including in the shower bench.",
+            "Calculated the best cuts and corners for the PVC liner to use the most material while creating the fewest holes in the liner.",
+            "Built a 2×4 screed jig to fill and pitch the mortar bed in the shower basin.",
+            "Cut and installed the cement backer board required for tiling.",
+            {
+              "text": "Installed tiles on the walls and bench.",
+              "items": [
+                "Used a trowel to apply thinset to the cement board and the back of the tiles.",
+                "Cut tiles to size with a wet saw.",
+                "Used a laser level and spacers to keep the tiles aligned."
+              ]
+            },
+            "Installed the floor tiles and grouted the walls and floor."
+          ]
+        },
+        {
+          "heading": "Result",
+          "items": [
+            "A visually appealing, fully functional shower built to the Massachusetts plumbing code, ready for use in a residential property. I did every step myself."
+          ]
+        },
+        {
+          "heading": "Other home builds",
+          "items": [
+            "Framed an entire kitchen, including the wiring.",
+            "Built a staircase."
+          ]
+        },
+        {
+          "heading": "What I learned",
+          "items": [
+            "Building structural framing",
+            "Using many different power tools",
+            "Proper tile installation",
+            "Installing code-compliant bathroom plumbing",
+            "Massachusetts plumbing code requirements"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/img/custom-shower-installation/03_969d07_2ee15fbfb25045859664e539f58d81ac_mv2.jpeg",
+          "alt": "Nearly finished shower with marble-look wall tile, a recessed niche and a mosaic floor",
+          "caption": "The shower near completion, with tiled walls, a recessed shelf and a mosaic floor."
+        },
+        {
+          "src": "assets/img/custom-shower-installation/01_IMG_0003.jpeg",
+          "alt": "Framed shower bench with insulation installed between the studs",
+          "caption": "Insulation installed on the shower bench"
+        },
+        {
+          "src": "assets/img/custom-shower-installation/02_IMG_0015.jpeg",
+          "alt": "Cement backer board installed around a recessed shower shelf",
+          "caption": "Cement backer board around the recessed shelf, before tiling."
+        }
+      ],
+      "videos": [],
+      "featured": false,
+      "category": "mechanical"
+    },
+    {
+      "slug": "coursework",
+      "title": "Measurement lab & FEA",
+      "kind": "University",
+      "card": "Calibration, experimental uncertainty and simulation.",
+      "meta": "Northeastern / Lab and design work",
+      "lead": "How quickly does a sensor follow a change in temperature? In our measurement lab we compared three sensors, then measured how long each took to respond.",
+      "result": "The thermocouple had the shortest time constant, at 0.36 seconds.",
+      "cover": {
+        "readings": [
+          [
+            "Thermocouple",
+            "0.36 s"
+          ],
+          [
+            "RTD",
+            "4.9 s"
+          ],
+          [
+            "IC sensor",
+            "55 s"
+          ]
+        ]
+      },
+      "story": [
+        {
+          "heading": "Individual lab reports",
+          "text": "I compared four reference standards for an ultrasonic sensor. For a strain gauge lab I analyzed repeatability across 30 trials, then estimated an unknown mass and its uncertainty."
+        },
+        {
+          "heading": "From simulation to a print",
+          "text": "For a personal project, I used SolidWorks Simulation to revise a printed coat hook. The third version held a jacket. In my coursework I used Abaqus to study beams under different loads."
+        }
+      ],
+      "summary": {
+        "Courses": "ME 4505/4506 Measurement & Analysis with Thermal Science Applications (lecture and lab, Spring 2026); Mechanical Engineering Computation & Design; Mechanics of Materials and Dynamics labs",
+        "Tools": "Arduino DAQ, Excel, SolidWorks Simulation, Abaqus"
+      },
+      "sections": [
+        {
+          "heading": "Measurement & Analysis lab (ME 4505/4506, Spring 2026)",
+          "items": [
+            "Lab 1 and Lab 4 were my individual reports; the other labs and the term project were team work.",
+            "Ultrasonic distance sensor (Lab 1): each of us calibrated an Arduino HC-SR04 sensor against a different standard; my report compared all four (NIST gauge blocks, a laser distance meter, a tape measure and a ruler) and checked accuracy and precision against the spec sheet.",
+            "Solar cell power curves (Lab 2): designed the experiment, logged cell voltage through the Arduino's 10-bit ADC at two load resistances, and calculated power and efficiency.",
+            "Temperature sensors (Lab 3): calibrated a thermocouple and an RTD against a liquid-in-glass thermometer and measured time constants of 0.36 s (thermocouple), 4.9 s (RTD) and 55 s (IC sensor).",
+            {
+              "text": "Strain gauges (Lab 4): quarter-, half- and full-bridge Wheatstone circuits read on a Micro-Measurements P3 indicator.",
+              "items": [
+                "Calibration curves, hysteresis, drift and creep for each gauge",
+                "30-trial repeatability: chi-squared normality test, outlier test, and the sample size needed for 1% precision (N = 59)",
+                "Single-factor ANOVA across the four gauges (F = 24.8 vs. F critical 2.68)",
+                "Measured an unknown mass as 1.393 ± 0.589 lb with a full uncertainty analysis"
+              ]
+            },
+            "Energy balance (Lab 5): open- and closed-system energy balances on a lamp, using MAX6675 thermocouples, a lux sensor and an Arduino, with measured time constants for the bulb and holder.",
+            "Wind tunnel (Lab 6): tested a wind turbine with a pitot-static tube and differential pressure transducer, a hot-wire anemometer and a laser tachometer, then compared horizontal- and vertical-axis turbines' power coefficient against tip-speed ratio (another group tested the second turbine).",
+            "Term project (4-person team): calibrated a digital scale against NIST weights (accuracy 1.35%, precision 1.0%), propagated measurement uncertainty, and ran single-factor ANOVA to compare protein per dollar across four burrito restaurants near campus."
+          ],
+          "label": "Measurement and analysis labs"
+        },
+        {
+          "heading": "Mechanics of Materials and Dynamics labs",
+          "items": [
+            "Tensile, torsion and strain-gauged beam tests."
+          ],
+          "label": "Mechanics and dynamics labs"
+        },
+        {
+          "heading": "FEA",
+          "items": [
+            "Coat hook (personal project): designed a 3D-printed coat hook and redesigned it over 3 versions from SolidWorks Simulation static studies until the printed hook held a jacket.",
+            "Abaqus: homework in Mechanical Engineering Computation & Design, analyzing beams under several load cases."
+          ],
+          "label": "Finite element analysis"
+        }
+      ],
+      "images": [],
+      "videos": [],
+      "featured": false,
+      "category": "mechanical"
+    },
+    {
+      "slug": "claudesw",
+      "title": "ClaudeSW prototype",
+      "kind": "Experiment",
+      "card": "A recorded CAD experiment with a follow-up fit study.",
+      "meta": "Personal experiment / SOLIDWORKS / 2026",
+      "lead": "Could Claude suggest machining changes inside SOLIDWORKS? This replay reconstructs one recorded run on a synthetic part.",
+      "result": "The recorded edit narrowed a pocket by 3 mm. In a separate fit study, the test insert collided with the new wall.",
+      "cover": {
+        "custom": "cnc"
+      },
+      "story": [
+        {
+          "heading": "Eight sharp inside corners",
+          "text": "A round end mill leaves a radius in a square pocket. ClaudeSW found four sharp corners in each of two pockets. It grouped the vertical edges by feature and added 4.5 mm radii to one pocket and 3.5 mm radii to the other."
+        },
+        {
+          "heading": "One decision it left to me",
+          "text": "The Ø2 mm blind hole was 20 mm deep. Widening or shortening it could change its function. ClaudeSW flagged the depth and left the hole alone. That was the one major finding still open."
+        }
+      ],
+      "summary": {
+        "Project": "Experimental SOLIDWORKS 2025 add-in",
+        "Stack": "C# / .NET, SOLIDWORKS API, Claude Code, MCP",
+        "Test part": "120 × 80 × 30 mm CNC block",
+        "CAD edits": "One dimension and two fillet features",
+        "Verification": "Recorded rebuild and manufacturing checks, plus separate STEP tests"
+      },
+      "sections": [
+        {
+          "heading": "Prototype design",
+          "items": [
+            "I used Claude Code to prototype a SOLIDWORKS add-in with 30 tool definitions exposed through the Model Context Protocol (MCP).",
+            "Claude chose which tools to call. The geometry rules measured wall thickness, detected sharp inside corners and compared hole depth with diameter.",
+            "The recorded test used automatic edits. This case covers one saved run. I haven’t verified the current build end to end."
+          ]
+        },
+        {
+          "heading": "What the saved run measured",
+          "items": [
+            "The test used a synthetic part with no material assigned. The manufacturing checks assumed metal.",
+            "ClaudeSW changed the opening of the small pocket from 12 to 9 mm. It measured the wall again and confirmed a change from 0.7 to 3.7 mm.",
+            "The two corner groups and the wall accounted for three major findings. One major drilling issue and five minor findings remained."
+          ]
+        },
+        {
+          "heading": "How to reproduce the fit test",
+          "items": [
+            "The download includes four designs, the insert, measured results, the 14 tool calls and a Python script. It recreates the STEP files and the seven fixed-center trials using CadQuery and Open Cascade.",
+            "The insert sits flush with the top of the block. I measured overlap and minimum distance between the reimported solids. I chose a 0.25 mm minimum gap for this follow-up study. The original request only asked Claude to improve machinability.",
+            "I held the pocket center at X = 30 mm and Y = 33.3 mm, kept the R3.5 corners and varied the opening from 9 to 12 mm in 0.5 mm steps. ClaudeSW’s compiled milling checks returned the same wall warnings at two mesh resolutions.",
+            "The AI edit, the shifted version and the 11 mm design all had one major drilling issue and five minor findings. Only the 11 mm design fit the fixed insert. These nominal tests exclude tolerances, toolholder clearance and physical cutting trials."
+          ]
+        },
+        {
+          "heading": "How I tested the molding rules",
+          "items": [
+            "I used five synthetic STEP parts, including an ABS electronics enclosure with ten deliberate design problems and a control with no deliberate defects.",
+            "I passed Open Cascade geometry, material and the mold opening direction into the compiled ClaudeSW checks. The rules had no feature names or answer key. This test ran locally without a language model or a SOLIDWORKS session.",
+            "The enclosure produced five major and three minor findings at each resolution. One finding can cover several features, and the same feature can trigger multiple rules. The eight groups are not an accuracy score.",
+            "The enclosure viewer uses the 2,696-triangle mesh. I repeated the checks at 5,112 triangles. The four examples shown here returned the same measurements and face selections both times."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/img/ai/cnc-original.jpg",
+          "alt": "Original SOLIDWORKS view of the CNC test block with two square-cornered pockets and four drilled holes.",
+          "caption": "Original SOLIDWORKS capture from the test. The small pocket leaves a 0.7 mm wall."
+        }
+      ],
+      "videos": [],
+      "featured": false,
+      "category": "archive"
     }
-   ],
-   "images": [],
-   "videos": []
+  ],
+  "cad_gallery": {
+    "heading": "More from the workbench",
+    "items": [
+      {
+        "title": "Robot arm",
+        "image": {
+          "src": "assets/img/cad/other/robot_arm.png",
+          "alt": "SolidWorks isometric of a small two-link arm made of flat plates joined by pins and spools"
+        },
+        "size": "76.8 × 36 × 106.4 mm / 8 parts",
+        "notes": "I opened the motor housing bore from 22.0 to 22.4 mm and tested several arm and spool fits.",
+        "purpose": "I tried to hold the printed arm together with friction fits and drive it with bands. The fits never held."
+      },
+      {
+        "title": "Sous vide screw",
+        "image": {
+          "src": "assets/img/cad/other/sousvide_screw_v2.png",
+          "alt": "SolidWorks isometric of a long printed screw with a round base"
+        },
+        "size": "16 × 64 × 16 mm",
+        "notes": "I modeled two versions of the screw. The holder, about 50 × 85 × 87 mm, exists only as a print file.",
+        "purpose": "The screw on my sous vide cooker broke, so I modeled and printed a replacement."
+      },
+      {
+        "title": "Chip clip",
+        "image": {
+          "src": "assets/img/cad/other/chipclip.png",
+          "alt": "SolidWorks isometric of a two-part clip with a round hinge at one end"
+        },
+        "size": "20 × 41 × 86 mm / 2 parts",
+        "notes": "The two halves rotate on a 5 mm hinge. I made two versions of the top half.",
+        "purpose": "I copied a clip from my desk to test my printer and practice modeling a hinge."
+      }
+    ]
   }
- ],
- "cad_gallery": {
-  "heading": "More from the workbench",
-  "items": [
-   {
-    "title": "Robot arm",
-    "image": {
-     "src": "assets/img/cad/other/robot_arm.png",
-     "alt": "SolidWorks isometric of a small two-link arm made of flat plates joined by pins and spools"
-    },
-    "size": "76.8 × 36 × 106.4 mm / 8 parts",
-    "notes": "I opened the motor housing bore from 22.0 to 22.4 mm and tested several arm and spool fits.",
-    "purpose": "I tried to hold the printed arm together with friction fits and drive it with bands. The fits never held."
-   },
-   {
-    "title": "Sous vide screw",
-    "image": {
-     "src": "assets/img/cad/other/sousvide_screw_v2.png",
-     "alt": "SolidWorks isometric of a long printed screw with a round base"
-    },
-    "size": "16 × 64 × 16 mm",
-    "notes": "I modeled two versions of the screw. The holder, about 50 × 85 × 87 mm, exists only as a print file.",
-    "purpose": "The screw on my sous vide cooker broke, so I modeled and printed a replacement."
-   },
-   {
-    "title": "Chip clip",
-    "image": {
-     "src": "assets/img/cad/other/chipclip.png",
-     "alt": "SolidWorks isometric of a two-part clip with a round hinge at one end"
-    },
-    "size": "20 × 41 × 86 mm / 2 parts",
-    "notes": "The two halves rotate on a 5 mm hinge. I made two versions of the top half.",
-    "purpose": "I copied a clip from my desk to test my printer and practice modeling a hinge."
-   }
-  ]
- }
 }
