@@ -10,7 +10,7 @@
   "name": "Robert Kimball",
   "headline": "Mechanical Engineer",
   "pitch": "Mechanical Engineering B.S. at Northeastern University, graduating May 2027. Seeking new-grad mechanical and product design roles; available May 2027 and open to relocation.",
-  "tagline": "Two Hasbro co-ops · mechanisms · 3D-printed prototypes · DFMA",
+  "tagline": "Two Hasbro co-ops, mechanisms, 3D-printed prototypes, DFMA",
   "email": "kimball.r@northeastern.edu",
   "phone": "781.540.4491",
   "linkedin": "https://www.linkedin.com/in/robert-kimball-252b822a9/",
@@ -85,7 +85,8 @@
     "DFM/DFMA",
     "Injection-molding defect and tooling review",
     "Root-cause analysis",
-    "Supplier quote review"
+    "Supplier quote review",
+    "Should-cost estimating"
    ]
   },
   {
@@ -107,7 +108,7 @@
     "Excel, VBA",
     "Power Apps/Automate/Query",
     "SharePoint",
-    "Claude"
+    "Claude Code (agents, skills, plugins)"
    ]
   }
  ],
@@ -119,12 +120,15 @@
    "location": "Pawtucket, RI",
    "date": "Jun 2026 – Dec 2026",
    "bullets": [
-    "Own engineering for 10 My Little Pony items (avg. ~100k units each): write the Universal Feasibility Specs (target cost, tooling estimate, ex-factory dates) that launch each item with overseas teams, and present at all 4 stage gates",
-    "Review ~50 injection-molded figure samples a month for function, molding defects (short shots, flash, sink) and screen accuracy vs. licensor specs; track issues with the overseas team to sign-off",
-    "Review Tool Check CAD and factory tooling feedback (sharp tools, undercuts); help choose fixes to accept",
+    "Owned engineering for 10 My Little Pony items (avg. ~100k units each): wrote the Universal Feasibility Specs (target cost, tooling estimate, ex-factory dates) that launch each item with overseas teams, and presented at all 4 stage gates",
+    "Reviewed ~50 injection-molded figure samples a month for function, molding defects (short shots, flash, sink) and screen accuracy vs. licensor specs; tracked issues with the overseas team to sign-off",
     "Proposed an error-proofing DFMA change for a new collectible, adopted into the design: a thick ABS base frame for the common tier and stacked PVC layers for higher tiers, so every tier aligns the same way and assembles only one way",
-    "Lead weekly cross-functional development meetings with design, engineering, PM, QA, packaging and marketing",
-    "Push back on supplier quotes over target cost and join Design to Value competitor teardowns; self-initiated a scheduled Claude task (Hasbro enterprise account) that turns email into the daily sample-review agenda"
+    "Caught under-quoted part weights by comparing a repack item's vendor quote part by part with its parent item, leading to a vendor root-cause review and a new rule to weigh trial shots before re-quotes",
+    "Automated loading of project schedules into the company milestone system with a tool built in Claude Code: 2,298 dates across 71 projects in 3 weeks, each run with a dry run, re-check and undo record",
+    "Built a should-cost estimator (with Claude) from 109 vendor quotes that predicts collectible-figure cost with about 7% mean error on 29 held-out items; shared it with the costing team as a web app",
+    "Reviewed Tool Check CAD and factory tooling feedback (sharp tools, undercuts); helped choose fixes to accept",
+    "Led weekly cross-functional development meetings with design, engineering, PM, QA, packaging and marketing",
+    "Reviewed supplier quotes against target cost, pushed back on rates over target and joined Design to Value competitor teardowns to find savings"
    ]
   },
   {
@@ -137,7 +141,7 @@
     "Root-caused cracking in PET vacuum-formed trays (stiff corners, edge-weakening patterns); new standard (larger radii, thinner gauge, corrugated corner protectors) passed QA drop tests, est. ~$120k/yr on one title",
     "Self-initiated a cost-estimating tool (Power Apps, Power Query, SharePoint) built on a database of past quotes; cut a typical estimate from ~1 hour to ~5 minutes for the 4 games engineers",
     "Led a 5-person co-op team from concept to a well-received 3D-printed toy prototype; designed its spring-loaded rack-and-pinion slide and packaged electronics from torn-down products into PLA parts",
-    "After tariff-driven factory moves put NERF items behind schedule, worked with the PM to rank urgent items and re-route projects to other vendors"
+    "After tariff-driven factory moves put NERF items behind schedule, worked with the PM to rank urgent items and reroute projects to other vendors"
    ],
    "projects": [
     "vac-tray-study",
@@ -160,8 +164,9 @@
    "location": "Canton, MA",
    "date": "Jun 2021 – Dec 2023",
    "bullets": [
-    "Modeled sprinkler, plumbing and HVAC systems (Bentley OpenBuildings, 2D/3D) for ~30 residential projects",
+    "Designed the dry-pipe sprinkler system for a 14,860 sq ft aircraft hangar (NFPA 13 Extra Hazard): layout, hydraulic calculations (780 gpm at 23 psi, 8 in. mains), compressor sizing and narrative; built and in service",
     "Ran NFPA 13/13D/13R sprinkler hydraulic calcs in Elite Software FIRE, checking demand against water supply; prepared ~30 permit sets and fire protection narratives citing NFPA and Massachusetts code",
+    "Modeled sprinkler, plumbing and HVAC systems (Bentley OpenBuildings, 2D/3D) for about 30 building projects, mostly houses and apartment buildings",
     "Led weekly on-site coordination meetings with engineers and foremen to resolve issues and delays"
    ]
   }
@@ -329,7 +334,7 @@
   {
    "slug": "vac-tray-study",
    "title": "Vacuum Form Tray Study",
-   "kind": "Hasbro · Games",
+   "kind": "Hasbro, Games",
    "home": "featured",
    "card": "Found why PET vacuum-formed game trays cracked; the new standard passed QA drop tests, est. ~$120k/year on one title.",
    "stat": "~$120k/yr (est.)",
@@ -400,7 +405,7 @@
   {
    "slug": "benchpress",
    "title": "BenchPress: Hand-Crank Folding Picnic Table",
-   "kind": "Team project · ME 4550",
+   "kind": "Team project, ME 4550",
    "home": "featured",
    "card": "My part of a 5-person design: frame stress and Goodman fatigue that set the frame steel, the frame-to-brace bolt, and the team's part CAD.",
    "stat": "Fatigue → 1006 steel",
@@ -634,7 +639,7 @@
   {
    "slug": "cost-estimation-tool",
    "title": "Cost Estimation Tool",
-   "kind": "Hasbro · Games",
+   "kind": "Hasbro, Games",
    "home": "featured",
    "card": "Board-game cost estimates went from about an hour to about 5 minutes for 4 engineers.",
    "stat": "~1 h → 5 min",
@@ -687,7 +692,7 @@
   {
    "slug": "epic-project",
    "title": "EPIC Toy Concept",
-   "kind": "Hasbro · Games",
+   "kind": "Hasbro, Games",
    "home": "featured",
    "card": "Led a 5-person co-op team; designed a spring-driven rack-and-pinion slide for the functional prototype.",
    "stat": "Led 5-person team",
@@ -756,7 +761,7 @@
   {
    "slug": "micro-supercapacitor-capstone",
    "title": "Flexible Micro-Supercapacitors",
-   "kind": "Senior capstone · in progress",
+   "kind": "Senior capstone, in progress",
    "home": "education",
    "card": "Technical lead of a 6-person team (Team 13, Micro Charge) that selected materials and planned the process for a flexible micro-supercapacitor.",
    "summary": {

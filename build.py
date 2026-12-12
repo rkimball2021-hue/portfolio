@@ -181,7 +181,7 @@ def page(path, title, desc, body, root, head_extra="", og="assets/img/og.jpg", d
 {body}
 </main>
 <footer class="site-footer"><div class="wrap foot">
-<p class="foot-name"><span class="mono" aria-hidden="true">RK</span>{e(PRO['name'])} · {e(PRO['headline'])}</p>
+<p class="foot-name"><span class="mono" aria-hidden="true">RK</span>{e(PRO['name'])}, {e(PRO['headline'])}</p>
 <p><a href="mailto:{PRO['email']}">{PRO['email']}</a><a href="tel:+1{PRO['phone'].replace('.', '')}">{PRO['phone']}</a><a href="{PRO['linkedin']}">LinkedIn</a><span>{e(PRO['location'])}</span></p>
 <p class="foot-copy">© {date.today().year} {e(PRO['name'])}</p>
 </div></footer>
@@ -239,7 +239,7 @@ def home():
             rel = '<p class="related"><span>Case studies</span>' + "".join(
                 f'<a href="projects/{s}.html">{e(titles[s])}</a>' for s in j["projects"]) + "</p>"
         exp += (f'<li class="job"><div class="job-meta"><p class="date">{e(j["date"])}</p><p>{e(j["location"])}</p></div>'
-                f'<div class="job-main"><h3>{e(j["title"])} <span>· {e(j["org"])}</span></h3>{group}'
+                f'<div class="job-main"><h3>{e(j["title"])}<span>, {e(j["org"])}</span></h3>{group}'
                 f'{items(j["bullets"])}{rel}</div></li>')
     ed = C["education"]
     capstone = "".join(f'<a class="capstone" href="projects/{p["slug"]}.html"><span>Senior capstone</span>{e(p["title"])} →</a>'
@@ -255,7 +255,7 @@ def home():
           "email": "mailto:" + PRO["email"], "url": BASE + "/", "sameAs": [PRO["linkedin"]],
           "alumniOf": ed["school"], "address": {"@type": "PostalAddress", "addressLocality": "Boston", "addressRegion": "MA"}}
     body = f"""<section class="hero"><div class="wrap hero-grid">
-<div class="hero-text"><p class="role"><span class="dot" aria-hidden="true"></span>{e(PRO['headline'])} · {e(PRO['location'])}</p>
+<div class="hero-text"><p class="role"><span class="dot" aria-hidden="true"></span>{e(PRO['headline'])}, {e(PRO['location'])}</p>
 <h1>{e(PRO['name'])}</h1><p class="pitch">{e(PRO['pitch'])}</p>
 <p class="tagline">{e(PRO['tagline'])}</p>
 <p class="actions"><a class="btn" href="{SITE['resume_pdf']}">Resume (PDF)</a><a class="btn ghost" href="{PRO['linkedin']}">LinkedIn</a><a class="btn ghost" href="mailto:{PRO['email']}">Email</a></p></div>
@@ -266,11 +266,11 @@ def home():
 <section id="experience" class="band alt"><div class="wrap">{head("02", "Experience")}<ol class="jobs">{exp}</ol></div></section>
 <section id="skills" class="band"><div class="wrap">{head("03", "Education &amp; skills")}<div class="edu-grid">
 <div class="edu"><p class="kicker">Education</p><h3>{e(ed['school'])}</h3><p class="degree">{e(ed['degree'])}</p>
-<p class="dim">{e(ed['date'])} · {e(ed['location'])}</p>{capstone}<h4>Coursework</h4>{tags(ed['courses'])}</div>
+<p class="dim">{e(ed['date'])}, {e(ed['location'])}</p>{capstone}<h4>Coursework</h4>{tags(ed['courses'])}</div>
 <div class="skills">{skills}</div></div></div></section>
 <section id="about" class="band alt"><div class="wrap">{head("04", "About")}<div class="about"><div class="about-text">{''.join(f'<p>{e(t)}</p>' for t in PRO['about'])}<p>{e(PRO['hobbies_text'])}</p></div>
 <div class="hobbies">{hob}</div></div></div></section>
-<section id="contact" class="contact"><div class="wrap contact-grid"><div><p class="kicker">05 · Contact</p><h2>Let’s talk.</h2><p class="lede">The fastest way to reach me is email.</p>
+<section id="contact" class="contact"><div class="wrap contact-grid"><div><p class="kicker">05 / Contact</p><h2>Let’s talk.</h2><p class="lede">The fastest way to reach me is email.</p>
 <p class="actions"><a class="btn" href="mailto:{PRO['email']}">{PRO['email']}</a> <button class="copy" data-copy="{PRO['email']}" type="button">Copy email</button><span class="copied" role="status" aria-live="polite"></span></p></div>
 <ul class="contact-list"><li><span>Email</span><a href="mailto:{PRO['email']}">{PRO['email']}</a></li>
 <li><span>Phone</span><a href="tel:+1{PRO['phone'].replace('.', '')}">{PRO['phone']}</a></li>
