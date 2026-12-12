@@ -4,38 +4,31 @@ A static website built from one content file by one small Python script. No fram
 
 ```
 portfolio/
-  src/content.json        ← all site text, projects, images, videos (edit this)
-  src/assets/style.css    ← design
-  src/assets/script.js    ← mobile menu, image lightbox, copy-email button
-  src/favicon.svg         ← "RK" monogram
-  assets/img/<project>/   ← full-size source images
+  src/content.json        ← site copy, project order, media and case studies
+  src/assets/style.css    ← Assembly Drawing design and responsive layouts
+  src/assets/script.js    ← drawing controls, menus, copy email and viewers
+  src/assets/fonts/       ← local fonts and licenses
+  src/assets/video/       ← English WebVTT captions, named after each MP4
+  src/favicon.svg         ← RK monogram used in the header and browser tab
+  assets/img/             ← full-size source images
   assets/video/           ← project videos (MP4)
   assets/Robert_Kimball_Resume.pdf
   build.py                ← generates site/
-  site/                   ← the finished website (generated; upload this)
-  TODO.md                 ← facts and pictures still missing from the projects
+  preview.py              ← optional local server for extensionless URLs
+  site/                   ← generated output, excluded from git
 ```
 
 ## 1. Edit content
 
-Open `src/content.json` in any text editor (VS Code shows JSON errors as you type).
+Edit `src/content.json` and rebuild. The first four entries in `projects` are selected work. The rest appear when visitors open the full index. Each project keeps its original slug so old links work. The same order drives previous and next links.
 
-- `profile`: name, pitch, email, phone, LinkedIn, citizenship, headshot, About text, hobby photos.
-- `highlights`: the skill/honor chips under the hero.
-- `education`, `skills`, `experience`: newest job first. Keep the wording in line with the resume.
-- `projects`: one entry per project page, in display order (strongest first).
-  - `slug`: the page file name (`projects/<slug>.html`). Don't change it once the site is shared.
-  - `home`: `"featured"` (card on the home page), `"other"` ("Other builds" list) or `"education"` (linked from the Education box).
-  - `card_image`: set to `false` to show the `stat` text on the home-page card instead of the first image.
-  - `card`: the one-line result on the home-page card. `stat`: big text on the card when the project has no images.
-  - `summary`: the bar at the top of the page. Any key/value pair works (`"Problem"`, `"My role"`, `"Tools"`, `"Result"`, `"Duration"`, ...). Leave out what you don't know.
-  - `sections`: `{"heading": "...", "items": [...]}`. An item is a string, or `{"text": "...", "items": [...]}` for sub-bullets.
-  - `images`: `{"src": "assets/img/<slug>/photo.jpg", "alt": "what the image shows", "caption": "..."}`. The first image is the card image. Use full-size originals; the build makes the web sizes.
-  - `videos`: `{"src": "assets/video/name.mp4", "poster": "assets/img/<slug>/poster.jpg", "title": "..."}`.
-  - `video_position` (optional): how many images to show before the videos (default 0, videos first).
-  - `intro` (optional): a highlighted note above the images.
-- `cad_gallery`: the "More CAD & 3D-printed builds" grid on the home page. Each item has `title`, `image` (`src`, `alt`), `size`, `notes`, `purpose` (leave `""` to hide it) and an optional `link` (a project slug).
-- `site.base_url`: the final web address (used for the sitemap and link previews). **Set this before you publish.**
+- `profile` holds the introduction, availability, contact information and photos. `education`, `skills` and `experience` hold the résumé sections. Use a project slug for each skill group's `example`. Each job displays its `highlight` first and keeps the full `bullets` and related project links in a disclosure.
+- The homepage drawing uses the first three images of `animatronic-eye-mech` in assembly, section and gear order. If their framing changes, check the SVG leaders in `drawing()` in `build.py`.
+- Each project uses `title`, `kind` and `card` in the work list. The case study opens with `meta`, `lead`, `result` and `cover`. Add an optional `intro` for a separate note. `story` holds two short explanations with an optional shared `illustration`.
+- Reference images and videos with zero-based positions, e.g. `{"image": 1}` for the second image or `{"video": 0}` for the first video. Covers may instead use `impact` or `readings` for text-only results. Remaining media become a gallery or a single image in Project details.
+- Each image needs `src`, `alt` and `caption`. Each video needs `src`, `poster`, `label`, `title` and a matching caption file in `src/assets/video/`. The share card uses the cover image or the first image for videos. Set `share_image` to choose a different image index. Text-only covers get text-only share cards.
+- The project specification table uses `summary` fields other than Problem, Result and Date, which are covered in the introduction. Each technical section uses its `heading` to generate a stable link and accepts an optional shorter `label` and an `items` list with nested bullets.
+- `cad_gallery` holds the smaller workbench builds. `site.base_url` and `site.og_image` set the production domain and homepage sharing image.
 
 To update the resume, replace `assets/Robert_Kimball_Resume.pdf` (keep the name) and rebuild.
 
@@ -53,10 +46,10 @@ The build writes `site/`: `index.html`, one page per project in `projects/`, `40
 ## 3. Preview locally
 
 ```
-python -m http.server 8000 --directory site
+python preview.py
 ```
 
-Open http://localhost:8000 and press Ctrl+C in the terminal to stop.
+Open http://127.0.0.1:8000/ and press Ctrl+C in the terminal to stop. This server maps clean project addresses such as `/projects/benchpress` to the corresponding HTML file and serves the custom 404 page for missing links. Cloudflare Pages provides those routes in production.
 
 ## 4. Publish for free
 
@@ -65,7 +58,8 @@ Open http://localhost:8000 and press Ctrl+C in the terminal to stop.
 The source lives at https://github.com/rkimball2021-hue/portfolio. Every push to `main` runs `.github/workflows/deploy.yml`, which runs `build.py` and uploads `site/` to Cloudflare Pages (robertlkimball.com). Watch it under the repo's **Actions** tab or with `gh run watch`.
 
 ```
-git add -A
+git add -p
+git status
 git commit -m "Describe the change"
 git push
 ```
