@@ -212,8 +212,8 @@ h1 span, .contact h2 span { color: var(--mark); }
   #more-projects[open]::details-content { order: -1; }
 }
 #more-projects[open] summary { border-top: 1px solid var(--line); }
-#more-projects[open] summary span { display: none; }
-#more-projects[open] summary::before { content: "Show selected work"; }
+#more-projects[open] summary span:first-child,
+#more-projects:not([open]) summary span:nth-child(2) { display: none; }
 #show-all[aria-expanded=true] svg { transform: rotate(-90deg); }
 .bench, #experience, #skills, #about { padding-bottom: var(--gap); }
 .bench { padding-top: var(--gap); }

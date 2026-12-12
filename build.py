@@ -311,7 +311,7 @@ def work():
 <span>All {len(rows)} projects</span>{icon()}</button></header>
 {''.join(rows[:4])}
 <details id="more-projects">
-<summary><span>{len(rows)-4} more projects</span>{icon('plus')}</summary>
+<summary><span>{len(rows)-4} more projects</span><span>Show selected work</span>{icon('plus')}</summary>
 {''.join(rows[4:])}</details></section>"""
     builds = ""
     for g in C["cad_gallery"]["items"]:
