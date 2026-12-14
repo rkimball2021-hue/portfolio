@@ -263,12 +263,10 @@ def figure(p, ref, placement):
     sizes = ("(min-width: 1100px) 435px, (min-width: 741px) 44vw, 92vw"
              if placement == "gallery" else "(min-width: 1500px) 660px, (min-width: 741px) 44vw, 92vw")
     style = "cad" if im["src"].endswith(".png") and "/ai/" not in im["src"] else "photo"
-    if im['src'].endswith('pixel-studio.png'):
-        style += ' editor-view'
     if placement == "cover":
         with Image.open(ROOT / im["src"]) as original:
-            if original.width > original.height * 2:
-                style += " panorama"
+            if original.width > original.height * 2 or im.get("natural_height"):
+                style += " natural-height"
     return (f'<figure class="still {style}">{zoom(im, sizes, placement != "cover")}'
             f'<figcaption>{e(im["caption"])}</figcaption></figure>')
 
@@ -492,7 +490,7 @@ def studio_evidence():
     <div class="vote-key"><p class="small">100 blind comparisons</p>{key}</div>
     <figcaption>Each square represents one pair of sprites. The colors show one reviewer’s preference.</figcaption>
     </figure></div></section>
-    <aside class="feature-link"><a href="/projects/studio-tools" class="link">See the games and Pixel Studio {icon()}</a></aside>"""
+    <aside class="feature-link"><a href="/projects/studio-tools" class="link">See Rack &amp; Ruin and Pixel Studio {icon()}</a></aside>"""
 
 
 def report(p):

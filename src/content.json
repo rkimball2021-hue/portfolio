@@ -137,7 +137,7 @@
       "date": "Dec 2026 – Present",
       "highlight": "My partner and I run our two-person studio from Discord. We can hand work between AI models, review art and manage local training jobs from our phones.",
       "bullets": [
-        "Set gameplay and interaction requirements for Ghost Loop and Beer Maxxing.",
+        "Designed the aiming guide for Rack & Ruin and chose the ten-second replay mechanic for Ghost Loop.",
         "Use Claude, Codex and Gemini to prototype and review game assets. We also train and evaluate LoRAs for pixel art on local hardware."
       ],
       "projects": [
@@ -601,37 +601,37 @@
     },
     {
       "slug": "studio-tools",
-      "title": "Games and Pixel Studio",
+      "title": "Rack & Ruin",
       "kind": "MR Studio",
-      "card": "Pick a sprite in a running game, edit it and see the change in place.",
+      "card": "How much of a pool shot should the aiming guide give away?",
       "meta": "MR Studio LLC / Co-founder / 2026",
-      "lead": "At MR Studio, my partner and I make games and software. We use AI to prototype and generate artwork, then review what actually ends up on screen.",
-      "result": "I wanted to change a sprite while the game was running. Pixel Studio lets us pick it in the scene, edit it and see the update in place.",
+      "lead": "Rack & Ruin is a pool roguelite. You get six shots to reach a target score. Hit it and you can pick one of three upgrades for the next table.",
+      "result": "I designed the aiming guide to show where the first ball will go after contact. You have to read the rest of the shot yourself.",
       "cover": {
         "image": 0
       },
       "story": [
         {
-          "heading": "Start with the frame on screen",
-          "text": "A sprite can look right in isolation and feel wrong in motion. I wanted to start with the exact frame I was looking at. In Pixel Studio, I can pause the game, click the artwork and open the right sheet in the editor."
+          "heading": "A pool table that fights back",
+          "text": "The Classic gives you an open table. On The Chomper, a monster crosses the middle and eats any ball in its path. For Blind Shot, I kept the cue stick visible and took away both the dotted line and the impact marker."
         },
         {
-          "heading": "A 16-pixel test",
-          "text": "In an automated browser test, the editor opened the bartender’s sprite sheet at the selected frame. After the save, the game refreshed and a file comparison showed exactly the 16 intended pixels had changed."
+          "heading": "Editing a frame in Ghost Loop",
+          "text": "My partner and I use AI to prototype art for our games. In Ghost Loop, I wanted to fix a sprite the moment I saw a problem. I designed the workflow in Pixel Studio so I could pause the game, click the character and edit that exact frame."
         }
       ],
       "summary": {
         "Role": "Co-founder, product direction and workflow design",
         "Team": "Two partners",
-        "Projects": "Ghost Loop, Beer Maxxing, Pixel Studio",
-        "Tools": "Claude Code, Codex, Git, browser tests"
+        "Projects": "Rack & Ruin, Ghost Loop, Pixel Studio",
+        "Tools": "Unity, Claude Code, Codex, Git, browser tests"
       },
       "sections": [
         {
           "heading": "My part in the games",
           "items": [
-            "For Ghost Loop, I chose the ten-second replay mechanic. When a loop ends, a ghost repeats your last run.",
-            "For Beer Maxxing, I specified details like the can getting more crushed with each sip. I also defined the in-game workflow for selecting and editing artwork."
+            "For Rack & Ruin, I wanted the tables to get stranger as the run progressed, introducing hazards like wormholes and roaming monsters.",
+            "For Ghost Loop, I chose the ten-second replay mechanic. When a loop ends, a ghost repeats your last run."
           ]
         },
         {
@@ -650,19 +650,20 @@
       ],
       "images": [
         {
-          "src": "assets/img/ai/pixel-studio.png",
-          "alt": "Pixel Studio with a running game at left and a can sprite open in the editor.",
-          "caption": "Pixel Studio editing a can from Beer Maxxing. The live game view sits to the left of the sprite sheet."
+          "src": "assets/img/ai/rack-and-ruin.jpg",
+          "alt": "Two Rack & Ruin tables. A dotted line marks the break on The Classic. A monster waits by the left pocket on The Chomper.",
+          "caption": "Rack & Ruin / Lining up the break on The Classic and facing The Chomper.",
+          "natural_height": true
         },
         {
-          "src": "assets/img/ai/ghost-loop.jpg",
-          "alt": "Artwork from Ghost Loop, a timed replay game.",
-          "caption": "Ghost Loop / The next run plays alongside a replay of the last one."
+          "src": "assets/img/ai/ghost-loop-play.png",
+          "alt": "Ghost Loop title screen and the fifth loop, with four ghosts on the board.",
+          "caption": "Ghost Loop / By the fifth loop, four ghosts retrace your earlier moves."
         },
         {
-          "src": "assets/img/ai/beer-maxxing.jpg",
-          "alt": "Pixel art from Beer Maxxing.",
-          "caption": "Beer Maxxing / A management game set in a pixel-art bar."
+          "src": "assets/img/ai/ghost-loop-editor.png",
+          "alt": "Pixel Studio shows Ghost Loop on the left and a magnified orange sprout character on the right.",
+          "caption": "Pixel Studio / Clicking the character in Ghost Loop selects its 16 × 16 frame on the sprite sheet."
         }
       ],
       "videos": [],

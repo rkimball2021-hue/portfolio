@@ -314,7 +314,7 @@ details .link { color: var(--rust); margin-bottom: 12px; }
 }
 .case figure { width: 100%; min-width: 0; }
 .film video, .intro .zoom img { width: 100%; height: clamp(345px, 34vw, 580px); object-fit: contain; }
-.intro .panorama .zoom img { height: auto; }
+.intro .natural-height .zoom img { height: auto; }
 .film video, .demo video { background: #090f10; }
 .case figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); line-height: 1.45; }
 .note { color: var(--muted); font-size: 16px; padding-bottom: 26px; }
@@ -613,7 +613,6 @@ dialog button:hover { color: var(--rust); }
 .case .drawing #view-2 img { height:69%; }
 .case .drawing figcaption { color:var(--ink); margin-top:14px; }
 .case .drawing .drawing-name { color:var(--ink); }
-.case .intro .photo.editor-view img { height:auto; }
 .sections summary svg,.skills summary svg { margin-right:5px; }
 .row svg { position:relative; right:5px; }
 .row:hover svg { transform:translateX(4px); }
