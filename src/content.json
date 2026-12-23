@@ -265,6 +265,24 @@
           "poster": "assets/img/mr-bot/mr-bot-walk-poster.jpg",
           "title": "Walking",
           "label": "The simulated robot walks eight short steps across a floor marked every 50 mm."
+        },
+        {
+          "src": "assets/video/mr-bot-one-leg.mp4",
+          "poster": "assets/img/mr-bot/mr-bot-one-leg-poster.jpg",
+          "title": "Balancing on one leg",
+          "label": "The simulated robot shifts its weight, lifts its right foot and balances on its left leg."
+        },
+        {
+          "src": "assets/video/mr-bot-squat.mp4",
+          "poster": "assets/img/mr-bot/mr-bot-squat-poster.jpg",
+          "title": "Squatting",
+          "label": "The simulated robot squats with its arms out and stands up again."
+        },
+        {
+          "src": "assets/video/mr-bot-wave.mp4",
+          "poster": "assets/img/mr-bot/mr-bot-wave-poster.jpg",
+          "title": "Waving",
+          "label": "The simulated robot raises its right hand and waves."
         }
       ],
       "illustration": {
@@ -503,6 +521,21 @@
             "video": 0,
             "title": "Walking",
             "text": "Eight 41 mm steps. The floor lines are 50 mm apart."
+          },
+          {
+            "video": 1,
+            "title": "Balancing on one leg",
+            "text": "Shifts its weight and stands on its left leg for about 3.5 seconds."
+          },
+          {
+            "video": 2,
+            "title": "Squatting",
+            "text": "Goes down 75 mm with its arms out and stands up again."
+          },
+          {
+            "video": 3,
+            "title": "Waving",
+            "text": "Raises its right hand, waves and opens the claw."
           }
         ]
       }
