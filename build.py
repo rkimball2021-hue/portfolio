@@ -644,8 +644,6 @@ def profile():
 
 
 def home():
-    eye = BY_SLUG["animatronic-eye-mech"]
-    demo = eye["videos"][0]
     first, last = PRO["name"].split(" ", 1)
     ld = {"@context": "https://schema.org", "@type": "Person", "name": PRO["name"], "jobTitle": PRO["headline"],
           "email": "mailto:" + PRO["email"], "url": BASE + "/", "sameAs": [PRO["linkedin"]],
@@ -656,15 +654,9 @@ def home():
 <p class="small">{e(PRO['location'])} &nbsp; / &nbsp; {e(PRO['available'])}</p>
 <h1>{e(first)}<br>{e(last)}<span>.</span></h1>
 <p class="dek">{e(PRO['pitch'])}</p>
-<div class="actions"><a class="solid" href="#projects">View projects {icon('down')}</a>
-<a class="lineplay" href="/{demo['src']}" id="play">{icon('play')}Play eye demo</a></div></div>
+<div class="actions"><a class="solid" href="#projects">View projects {icon('down')}</a></div></div>
 {drawing(PROJECTS[0])}</section>
-{work()}{experience()}{education()}{profile()}
-<dialog class="demo" aria-labelledby="demo-heading">
-<header><h2 id="demo-heading">{e(eye["title"])}</h2>
-<button type="button" data-close aria-label="Close video">{icon("close", 22)}</button></header>
-{video(demo)}<p>{e(demo["title"])}</p>
-<a class="link" href="{project_link(eye)}">Open the case study {icon()}</a></dialog>"""
+{work()}{experience()}{education()}{profile()}"""
     page("index.html", SITE["title"], SITE["description"], body,
          extra=f'<script type="application/ld+json">{json.dumps(ld)}</script>')
 
