@@ -248,7 +248,8 @@ def video(v, lazy=True):
     name = Path(v["src"]).stem
     shutil.copy2(ROOT / v["src"], OUT / v["src"])
     preload = "none" if lazy else "metadata"
-    return (f'<video controls preload="{preload}" playsinline poster="{poster}" '
+    loop = " loop muted data-loop" if v.get("loop") else ""
+    return (f'<video controls{loop} preload="{preload}" playsinline poster="{poster}" '
             f'width="{r["w"]}" height="{r["h"]}" aria-label="{e(v["label"])}">'
             f'<source src="/{v["src"]}" type="video/mp4">'
             f'<track kind="captions" src="/assets/video/{name}.vtt" srclang="en" label="English">'
@@ -501,6 +502,14 @@ def studio_evidence():
     <aside class="feature-link"><a href="/projects/studio-tools" class="link">See Rack &amp; Ruin and Pixel Studio {icon()}</a></aside>"""
 
 
+def motion(p):
+    """Simulated motions as short silent loops: the first large, the rest in a row."""
+    d = p["motion"]
+    films = "".join(f'<li>{video(dict(p["videos"][v["video"]], loop=True))}<h3>{e(v["title"])}</h3><p>{e(v["text"])}</p></li>' for v in d["films"])
+    return f"""<section class="history motion" id="motion"><header><p class="small">{e(d["label"])}</p><h2>{e(d["heading"])}</h2>
+<p>{e(d["text"])}</p></header><ol class="films">{films}</ol></section>"""
+
+
 def history(p):
     """Design iterations: each version of one part as CAD and as stress, then the whole robot."""
     d = p["history"]
@@ -518,7 +527,7 @@ def history(p):
 
 def report(p):
     if p.get("history"):
-        return history(p)
+        return (motion(p) if p.get("motion") else "") + history(p)
     slug = p['slug']
     if slug == 'studio-discord':
         return studio_evidence()
@@ -718,7 +727,8 @@ def project(i, p):
     title_class = ' class="long-title"' if max(map(len, p["title"].split())) > 13 or p.get("category") == "ai" else ""
     jumps=(f'<div class="jump"><a class="link" href="#fit">Try the fit test {icon("down",15)}</a><a class="link" href="#molding">Inspect an enclosure {icon("down",15)}</a></div>' if p['slug']=='claudesw' else '')
     if p.get("history"):
-        jumps = f'<div class="jump"><a class="link" href="#iterations">See the design iterations {icon("down",15)}</a></div>'
+        watch = f'<a class="link" href="#motion">Watch it walk {icon("down",15)}</a>' if p.get("motion") else ""
+        jumps = f'<div class="jump">{watch}<a class="link" href="#iterations">See the design iterations {icon("down",15)}</a></div>'
     if p["slug"] == "studio-discord":
         jumps = f'<div class="jump"><a class="link" href="#comparison">See the LoRA results {icon("down",15)}</a></div>'
     body = f"""<article class="case bound">

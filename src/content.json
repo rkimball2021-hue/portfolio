@@ -259,7 +259,14 @@
           "caption": "Screen, speaker, microphones and neck servo in the head."
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "src": "assets/video/mr-bot-walk.mp4",
+          "poster": "assets/img/mr-bot/mr-bot-walk-poster.jpg",
+          "title": "Walking",
+          "label": "The simulated robot walks eight short steps across a floor marked every 50 mm."
+        }
+      ],
       "illustration": {
         "image": 1
       },
@@ -486,7 +493,19 @@
             "Getting up from the floor passed on an earlier shape. It is being reworked for the current one."
           ]
         }
-      ]
+      ],
+      "motion": {
+        "label": "Physics simulation / MuJoCo",
+        "heading": "It walks in simulation",
+        "text": "These films replay the physics simulation on the current CAD model. Each motion passed 20 of 20 trials with the weight, floor friction, servo stiffness and servo torque changed at random.",
+        "films": [
+          {
+            "video": 0,
+            "title": "Walking",
+            "text": "Eight 41 mm steps. The floor lines are 50 mm apart."
+          }
+        ]
+      }
     },
     {
       "slug": "animatronic-eye-mech",

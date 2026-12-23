@@ -690,3 +690,21 @@ for(const map of document.querySelectorAll('.station')){
   });
   show(0);
 }
+
+// Silent simulation loops play while they are on screen, unless reduced motion is set or the visitor paused them.
+const loops = document.querySelectorAll("video[data-loop]");
+if (loops.length && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const watcher = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      if (isIntersecting && !target.dataset.held) target.play().catch(() => {});
+      else if (!isIntersecting && !target.paused) { target.dataset.auto = ""; target.pause(); }
+    }
+  }, { threshold: .4 });
+  for (const loop of loops) {
+    loop.addEventListener("pause", () => {
+      if ("auto" in loop.dataset) delete loop.dataset.auto; else loop.dataset.held = "1";
+    });
+    loop.addEventListener("play", () => delete loop.dataset.held);
+    watcher.observe(loop);
+  }
+}
