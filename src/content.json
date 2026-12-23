@@ -3,7 +3,7 @@
     "base_url": "https://robertlkimball.com",
     "title": "Robert Kimball – Mechanical Engineering & Applied AI",
     "description": "Robert Kimball, mechanical engineering student at Northeastern. Animatronics, AI cost estimation at Hasbro and remote AI workflows at MR Studio.",
-    "og_image": "assets/img/cad/eye/eye_assembly_iso.png",
+    "og_image": "assets/img/mr-bot/balance.png",
     "resume_pdf": "assets/Robert_Kimball_Resume.pdf"
   },
   "profile": {
@@ -213,6 +213,281 @@
     }
   ],
   "projects": [
+    {
+      "slug": "mr-bot",
+      "title": "MR Bot",
+      "kind": "Team of two",
+      "featured": true,
+      "category": "mechanical",
+      "card": "A 50 cm humanoid, designed to stand up by itself.",
+      "meta": "Humanoid robot / In design / 2026 to 2027",
+      "lead": "A 50 cm humanoid I’m building with a partner, designed to be 3D printed around 21 identical servos. We set the brief, and Claude produced the CAD, stress analysis and simulations from it.",
+      "result": "It walks and balances in simulation. Nothing has been printed or tested yet.",
+      "cover": {
+        "image": 0
+      },
+      "share_image": 0,
+      "images": [
+        {
+          "src": "assets/img/mr-bot/wave.png",
+          "alt": "MR Bot raising its right hand",
+          "caption": "CAD model in a pose from the waving simulation. Not built yet."
+        },
+        {
+          "src": "assets/img/mr-bot/fork.png",
+          "alt": "Ankle fork",
+          "caption": "The ankle fork carries both ankle servos."
+        },
+        {
+          "src": "assets/img/mr-bot/servos.png",
+          "alt": "The 21 servos inside the outline of the robot, from the front and back",
+          "caption": "Six servos in each leg, four in each arm, one in the neck."
+        },
+        {
+          "src": "assets/img/mr-bot/leg.png",
+          "alt": "One leg taken apart",
+          "caption": "One leg, taken apart."
+        },
+        {
+          "src": "assets/img/mr-bot/claw.png",
+          "alt": "Forearm and claw",
+          "caption": "One servo closes the claw."
+        },
+        {
+          "src": "assets/img/mr-bot/head.png",
+          "alt": "Head opened up",
+          "caption": "Screen, speaker, microphones and neck servo in the head."
+        }
+      ],
+      "videos": [],
+      "illustration": {
+        "image": 1
+      },
+      "story": [
+        {
+          "heading": "The part that failed twice",
+          "text": "The ankle fork joins the shin to the foot, so both ankle servos pull on it. Two of its five versions would have broken. The current one reads 2.82 at its weakest load in one solver and 2.50 in a second, against a target of 2."
+        },
+        {
+          "heading": "What is still unknown",
+          "text": "Every strength, mass and movement figure is a calculation or a simulation. A print and a load test have to confirm them."
+        }
+      ],
+      "drawing": {
+        "name": "Robot",
+        "height": 600,
+        "circle": 262,
+        "views": [
+          {
+            "label": "Balance",
+            "image": {
+              "src": "assets/img/mr-bot/balance.png",
+              "alt": "MR Bot balancing on one leg, arms out",
+              "caption": "Balancing on one leg"
+            },
+            "leaders": [
+              [
+                281,
+                92,
+                205,
+                45,
+                24,
+                "Screen face"
+              ],
+              [
+                538,
+                270,
+                560,
+                200,
+                636,
+                "Claw"
+              ],
+              [
+                349,
+                497,
+                450,
+                470,
+                636,
+                "Ankle fork"
+              ]
+            ]
+          },
+          {
+            "label": "Servos",
+            "image": {
+              "src": "assets/img/mr-bot/balance_servos.png",
+              "alt": "The 21 servos inside the outline of the balancing robot",
+              "caption": "21 servos"
+            },
+            "leaders": [
+              [
+                330,
+                80,
+                450,
+                50,
+                636,
+                "1 in the neck"
+              ],
+              [
+                450,
+                226,
+                520,
+                150,
+                636,
+                "4 in each arm"
+              ],
+              [
+                325,
+                408,
+                450,
+                440,
+                636,
+                "6 in each leg"
+              ]
+            ]
+          },
+          {
+            "label": "Exploded",
+            "image": {
+              "src": "assets/img/mr-bot/exploded.png",
+              "alt": "MR Bot pulled apart into its parts",
+              "caption": "Exploded view"
+            },
+            "leaders": [
+              [
+                355,
+                40,
+                470,
+                60,
+                636,
+                "Head shell"
+              ],
+              [
+                338,
+                254,
+                470,
+                330,
+                636,
+                "Battery"
+              ],
+              [
+                324,
+                494,
+                450,
+                470,
+                636,
+                "Ankle fork"
+              ]
+            ]
+          }
+        ]
+      },
+      "history": {
+        "part": {
+          "label": "Design history / Ankle fork",
+          "name": "Ankle fork",
+          "heading": "Draw it, load it, fix it",
+          "target": 2,
+          "text": "Claude drew the CAD, ran the stress analysis, found the weak spots and redrew the part. The ankle fork took five versions. The number is its strength factor with the ankle servo at full torque: 1 breaks, 2 is the target.",
+          "versions": [
+            {
+              "title": "SolidWorks draft",
+              "factor": "0.25",
+              "text": "All four corners break at about a quarter of full servo torque.",
+              "cad": "assets/img/mr-bot/fork_sw_cad.png",
+              "fea": "assets/img/mr-bot/fork_sw_fea.png"
+            },
+            {
+              "title": "First rebuild",
+              "factor": "1.57",
+              "text": "A rib all round and thicker corners. Much stronger, still short of 2.",
+              "cad": "assets/img/mr-bot/fork_v1_cad.png",
+              "fea": "assets/img/mr-bot/fork_v1_fea.png"
+            },
+            {
+              "title": "Reshaped for looks",
+              "factor": "0.14",
+              "text": "Claude smoothed the outside and thinned the corners again. The next stress run caught it.",
+              "cad": "assets/img/mr-bot/fork_wip_cad.png",
+              "fea": "assets/img/mr-bot/fork_wip_fea.png"
+            },
+            {
+              "title": "Plates overlap",
+              "factor": "2.47",
+              "text": "Two plates now share every corner.",
+              "cad": "assets/img/mr-bot/fork_final_cad.png",
+              "fea": "assets/img/mr-bot/fork_final_fea.png"
+            },
+            {
+              "title": "Taller, full range",
+              "factor": "3.00",
+              "text": "Raised 9 mm so the ankle reaches its full range. Sideways load is its weakest case, at 2.82.",
+              "cad": "assets/img/mr-bot/fork_r2_cad.png",
+              "fea": "assets/img/mr-bot/fork_r2_fea.png"
+            }
+          ]
+        },
+        "whole": {
+          "label": "Design history / Whole robot",
+          "heading": "From first draft to full range",
+          "text": "Stress runs, clearance checks and a look at the model kept sending parts back to be redrawn. All of it is still on the computer. The first print comes next.",
+          "versions": [
+            {
+              "title": "First draft",
+              "text": "Parts overlapped and the ankle was in three pieces.",
+              "src": "assets/img/mr-bot/robot_A.png"
+            },
+            {
+              "title": "Stronger joints",
+              "text": "Ankles, knees and arms rebuilt. Gaps showed at the hinges and the waist.",
+              "src": "assets/img/mr-bot/robot_C.png"
+            },
+            {
+              "title": "Locked shape",
+              "text": "Gaps closed. Hips and shoulders thickened after stress runs.",
+              "src": "assets/img/mr-bot/robot_F.png"
+            },
+            {
+              "title": "Full range",
+              "text": "Every joint reaches its target angle. 14 mm taller.",
+              "src": "assets/img/mr-bot/robot_J.png"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "My role": "One of two partners. We set the requirements and the look, review the design and will build it.",
+        "Made by Claude": "CAD, stress analysis and motion simulation",
+        "Size": "50 cm tall, about 2.9 kg estimated",
+        "Joints": "21 serial bus servos",
+        "Status": "Designed and simulated, not built"
+      },
+      "sections": [
+        {
+          "heading": "Requirements",
+          "items": [
+            "Stand up from any floor position: sitting, on its back, on its front or on its side.",
+            "Walk, and hold a voice conversation.",
+            "Print on a Bambu Lab A1 first, then move to machined metal parts."
+          ]
+        },
+        {
+          "heading": "Stress analysis",
+          "items": [
+            "Load cases: servos at full torque in each direction, a side load and a landing on one leg.",
+            "Properties of printed PLA, weaker across its layers than along them.",
+            "Each part solved on up to three meshes. A second solver checks the deflection."
+          ]
+        },
+        {
+          "heading": "Simulation",
+          "items": [
+            "Standing, waving, squatting, balancing on one leg and walking each pass 20 of 20 trials with changed weight, friction and servo strength.",
+            "Getting up from the floor passed on an earlier shape. It is being reworked for the current one."
+          ]
+        }
+      ]
+    },
     {
       "slug": "animatronic-eye-mech",
       "title": "Animatronic eye",

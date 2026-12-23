@@ -271,35 +271,43 @@ def figure(p, ref, placement):
             f'<figcaption>{e(im["caption"])}</figcaption></figure>')
 
 
-def drawing(eye, *, detail=False):
-    """Registration marks and leaders in the same 660 × 470 coordinate space as the CAD views."""
-    views = [
+EYE_VIEWS = [
         ("Assembly", [(419, 58, 492, 31, 629, "Curved linkage"), (469, 269, 534, 316, 629, "12T gear pair")]),
         ("Section", [(326, 42, 420, 30, 629, "Lid linkage"), (405, 355, 497, 390, 629, "SG90 servo")]),
         ("Gears", [(177, 158, 100, 80, 24, "12 teeth"), (177, 312, 273, 414, 444, "1:1 ratio")]),
-    ]
+]
+
+
+def drawing(p, *, detail=False):
+    """Registration marks and leaders in the same coordinate space as the CAD views: 660 wide, 470 high or the project's own height."""
+    own = p.get("drawing")
+    views = [(v["label"], v["leaders"]) for v in own["views"]] if own else EYE_VIEWS
+    images = [v["image"] for v in own["views"]] if own else p["images"]
+    h = own["height"] if own else 470
+    mid, r = h // 2 if own else 229, own["circle"] if own else 199
+    name = own["name"] if own else "Eye"
     panels, buttons = [], []
     for i, (label, tags) in enumerate(views):
-        im = eye["images"][i]
+        im = images[i]
         pic, _ = picture(im["src"], im["alt"], "/", "(min-width: 1500px) 410px, (min-width: 741px) 29vw, 59vw", lazy=i > 0)
         leaders = ""
         for x, y, bend, base, end, text in tags:
             leaders += (f'<path d="M{x} {y}L{bend} {base}H{end}"/><circle cx="{x}" cy="{y}" r="5"/>'
                         f'<text x="{end}" y="{base - 8}" text-anchor="{"start" if end < bend else "end"}">{text.upper()}</text>')
         panels.append(f'<div id="view-{i}" class="view"{"" if i == 0 else " hidden"}>{pic}'
-                      f'<svg class="leaders" viewBox="0 0 660 470" aria-hidden="true">{leaders}</svg></div>')
+                      f'<svg class="leaders" viewBox="0 0 660 {h}" aria-hidden="true">{leaders}</svg></div>')
         buttons.append(f'<button type="button" aria-pressed="{str(i == 0).lower()}" aria-controls="view-{i}">{label}</button>')
     label = ('<span class="drawing-name">CAD views</span>' if detail else
-             f'<a class="drawing-name" href="{project_link(eye)}"><b>01</b> {e(eye["title"])} {icon(size=15)}</a>')
-    return f"""<figure class="drawing">
+             f'<a class="drawing-name" href="{project_link(p)}"><b>01</b> {e(p["title"])} {icon(size=15)}</a>')
+    return f"""<figure class="drawing{' tall' if own else ''}">
 <div class="sheet" aria-live="polite">
-<svg class="draft" viewBox="0 0 660 470" aria-hidden="true">
-<circle cx="330" cy="229" r="199" stroke-dasharray="5 5"/><circle cx="330" cy="229" r="209"/>
-<path d="M24 229H636M330 0V464" stroke-dasharray="13 4 2 4"/>
-<path d="M8 16h12m-6 -6v12 M640 16h12m-6 -6v12 M8 450h12m-6 -6v12 M640 450h12m-6 -6v12"/>
+<svg class="draft" viewBox="0 0 660 {h}" aria-hidden="true">
+<circle cx="330" cy="{mid}" r="{r}" stroke-dasharray="5 5"/><circle cx="330" cy="{mid}" r="{r + 10}"/>
+<path d="M24 {mid}H636M330 0V{h - 6}" stroke-dasharray="13 4 2 4"/>
+<path d="M8 16h12m-6 -6v12 M640 16h12m-6 -6v12 M8 {h - 20}h12m-6 -6v12 M640 {h - 20}h12m-6 -6v12"/>
 </svg>{''.join(panels)}</div>
 <figcaption>{label}
-<div class="options" role="group" aria-label="Eye drawing view" hidden>{''.join(buttons)}</div></figcaption>
+<div class="options" role="group" aria-label="{e(name)} drawing view" hidden>{''.join(buttons)}</div></figcaption>
 </figure>"""
 
 
@@ -493,7 +501,24 @@ def studio_evidence():
     <aside class="feature-link"><a href="/projects/studio-tools" class="link">See Rack &amp; Ruin and Pixel Studio {icon()}</a></aside>"""
 
 
+def history(p):
+    """Design iterations: each version of one part as CAD and as stress, then the whole robot."""
+    d = p["history"]
+    part, whole = d["part"], d["whole"]
+    small = "(min-width: 741px) 18vw, 44vw"
+    li = "".join(f"""<li>{zoom({"src": v["cad"], "alt": f'{part["name"]}, {v["title"]}, CAD'}, small)}{zoom({"src": v["fea"], "alt": f'{part["name"]}, {v["title"]}, stress at full servo torque'}, small)}
+<p class="factor{' low' if float(v["factor"]) < part["target"] else ''}">{v["factor"]}</p><h3>{e(v["title"])}</h3><p>{e(v["text"])}</p></li>""" for v in part["versions"])
+    ro = "".join(f"""<li>{zoom({"src": v["src"], "alt": f'The whole robot, {v["title"]}'}, "(min-width: 901px) 21vw, 44vw")}<h3>{e(v["title"])}</h3><p>{e(v["text"])}</p></li>""" for v in whole["versions"])
+    return f"""<section class="history" id="iterations"><header><p class="small">{e(part["label"])}</p><h2>{e(part["heading"])}</h2>
+<p>{e(part["text"])}</p></header>
+<ol class="parts">{li}</ol><p class="scale"><span>Unloaded</span><i></i><span>At breaking strength</span></p></section>
+<section class="history"><header><p class="small">{e(whole["label"])}</p><h2>{e(whole["heading"])}</h2>
+<p>{e(whole["text"])}</p></header><ol class="robots">{ro}</ol></section>"""
+
+
 def report(p):
+    if p.get("history"):
+        return history(p)
     slug = p['slug']
     if slug == 'studio-discord':
         return studio_evidence()
@@ -633,7 +658,7 @@ def home():
 <p class="dek">{e(PRO['pitch'])}</p>
 <div class="actions"><a class="solid" href="#projects">View projects {icon('down')}</a>
 <a class="lineplay" href="/{demo['src']}" id="play">{icon('play')}Play eye demo</a></div></div>
-{drawing(eye)}</section>
+{drawing(PROJECTS[0])}</section>
 {work()}{experience()}{education()}{profile()}
 <dialog class="demo" aria-labelledby="demo-heading">
 <header><h2 id="demo-heading">{e(eye["title"])}</h2>
@@ -700,6 +725,8 @@ def project(i, p):
     note = f'<p class="note">{e(p["intro"])}</p>' if p.get("intro") else ""
     title_class = ' class="long-title"' if max(map(len, p["title"].split())) > 13 or p.get("category") == "ai" else ""
     jumps=(f'<div class="jump"><a class="link" href="#fit">Try the fit test {icon("down",15)}</a><a class="link" href="#molding">Inspect an enclosure {icon("down",15)}</a></div>' if p['slug']=='claudesw' else '')
+    if p.get("history"):
+        jumps = f'<div class="jump"><a class="link" href="#iterations">See the design iterations {icon("down",15)}</a></div>'
     if p["slug"] == "studio-discord":
         jumps = f'<div class="jump"><a class="link" href="#comparison">See the LoRA results {icon("down",15)}</a></div>'
     body = f"""<article class="case bound">
