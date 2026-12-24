@@ -502,12 +502,12 @@ def studio_evidence():
     <aside class="feature-link"><a href="/projects/studio-tools" class="link">See Rack &amp; Ruin and Pixel Studio {icon()}</a></aside>"""
 
 
-def motion(p):
-    """Simulated motions as short silent loops: the first large, the rest in a row."""
-    d = p["motion"]
+def motion(p, key="motion"):
+    """Simulated motions as short silent loops: the first large and the rest in a row, or the get-ups two by two."""
+    d = p[key]
     films = "".join(f'<li>{video(dict(p["videos"][v["video"]], loop=True))}<h3>{e(v["title"])}</h3><p>{e(v["text"])}</p></li>' for v in d["films"])
-    return f"""<section class="history motion" id="motion"><header><p class="small">{e(d["label"])}</p><h2>{e(d["heading"])}</h2>
-<p>{e(d["text"])}</p></header><ol class="films">{films}</ol></section>"""
+    return f"""<section class="history motion" id="{key}"><header><p class="small">{e(d["label"])}</p><h2>{e(d["heading"])}</h2>
+<p>{e(d["text"])}</p></header><ol class="films{' pairs' if key == 'getup' else ''}">{films}</ol></section>"""
 
 
 def history(p):
@@ -527,7 +527,7 @@ def history(p):
 
 def report(p):
     if p.get("history"):
-        return (motion(p) if p.get("motion") else "") + history(p)
+        return (motion(p) if p.get("motion") else "") + (motion(p, "getup") if p.get("getup") else "") + history(p)
     slug = p['slug']
     if slug == 'studio-discord':
         return studio_evidence()

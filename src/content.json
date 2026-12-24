@@ -222,7 +222,7 @@
       "card": "A 50 cm humanoid, designed to stand up by itself.",
       "meta": "Humanoid robot / In design / 2026 to 2027",
       "lead": "A 50 cm humanoid I’m building with a partner, designed to be 3D printed around 21 identical servos. We set the brief, and Claude produced the CAD, stress analysis and simulations from it.",
-      "result": "It walks and balances in simulation. Nothing has been printed or tested yet.",
+      "result": "It walks, balances and gets up from the floor in simulation. Nothing has been printed or tested yet.",
       "cover": {
         "image": 0
       },
@@ -283,6 +283,30 @@
           "poster": "assets/img/mr-bot/mr-bot-wave-poster.jpg",
           "title": "Waving",
           "label": "The simulated robot raises its right hand and waves."
+        },
+        {
+          "src": "assets/video/mr-bot-getup-prone.mp4",
+          "poster": "assets/img/mr-bot/mr-bot-getup-prone-poster.jpg",
+          "title": "Getting up from its stomach",
+          "label": "The simulated robot lies face down, pushes up on its hands and stands up."
+        },
+        {
+          "src": "assets/video/mr-bot-getup-back.mp4",
+          "poster": "assets/img/mr-bot/mr-bot-getup-back-poster.jpg",
+          "title": "Getting up from its back",
+          "label": "The simulated robot lies on its back, rolls onto its stomach and stands up."
+        },
+        {
+          "src": "assets/video/mr-bot-getup-side.mp4",
+          "poster": "assets/img/mr-bot/mr-bot-getup-side-poster.jpg",
+          "title": "Getting up from its side",
+          "label": "The simulated robot lies on its side, rolls onto its stomach and stands up."
+        },
+        {
+          "src": "assets/video/mr-bot-getup-sitting.mp4",
+          "poster": "assets/img/mr-bot/mr-bot-getup-sitting-poster.jpg",
+          "title": "Getting up from sitting",
+          "label": "The simulated robot sits, rolls backward onto its stomach and stands up."
         }
       ],
       "illustration": {
@@ -508,14 +532,14 @@
           "heading": "Simulation",
           "items": [
             "Standing, waving, squatting, balancing on one leg and walking each pass 20 of 20 trials with changed weight, friction and servo strength.",
-            "Getting up from the floor passed on an earlier shape. It is being reworked for the current one."
+            "Getting up from its back, stomach, side and from sitting also passes 20 of 20."
           ]
         }
       ],
       "motion": {
         "label": "Physics simulation / MuJoCo",
         "heading": "It walks in simulation",
-        "text": "These films replay the physics simulation on the current CAD model. Each motion passed 20 of 20 trials with the weight, floor friction, servo stiffness and servo torque changed at random.",
+        "text": "These films replay the physics simulation on the CAD model. Each motion passed 20 of 20 trials with the weight, floor friction, servo stiffness and servo torque changed at random.",
         "films": [
           {
             "video": 0,
@@ -536,6 +560,33 @@
             "video": 3,
             "title": "Waving",
             "text": "Raises its right hand, waves and opens the claw."
+          }
+        ]
+      },
+      "getup": {
+        "label": "Physics simulation / MuJoCo",
+        "heading": "It gets up by itself in simulation",
+        "text": "Four starting positions, one goal: standing. These simulations use the newest CAD revision, and each get-up passed 20 of 20 trials with the same random changes. A real robot still has to prove it.",
+        "films": [
+          {
+            "video": 4,
+            "title": "From its stomach",
+            "text": "Pushes up on its hands, pulls its feet in and stands."
+          },
+          {
+            "video": 5,
+            "title": "From its back",
+            "text": "Rolls over first, then gets up the same way."
+          },
+          {
+            "video": 6,
+            "title": "From its side",
+            "text": "Rolls onto its stomach, then pushes up."
+          },
+          {
+            "video": 7,
+            "title": "From sitting",
+            "text": "Rolls back over its head onto its stomach, then pushes up."
           }
         ]
       }
